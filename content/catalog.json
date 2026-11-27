@@ -1,0 +1,1675 @@
+[
+  {
+    "slug": "apparel",
+    "name": "Apparel",
+    "fabric": false,
+    "cover": {
+      "src": "/img/apparel/apparel-cover-540",
+      "srcSmall": "/img/apparel/apparel-cover-320",
+      "width": 540,
+      "height": 540,
+      "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAgCdASoMAAwAA4BaJZwCw7EO/1WMW2AAAP74EESB8puLHV8wIUDfHScX6iGtYp3lS7k13AAAAA=="
+    },
+    "groups": [
+      {
+        "slug": "t-shirts",
+        "name": "T-shirts",
+        "products": [
+          {
+            "slug": "t-shirts-cotton-satin",
+            "name": "Cotton Satin",
+            "group": "t-shirts",
+            "images": [
+              {
+                "src": "/img/apparel/t-shirts-cotton-satin-01-540",
+                "srcSmall": "/img/apparel/t-shirts-cotton-satin-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoMAAwAA4BaJZQAAt0Lgkdi2aAA/vcQ8RMvKR/cpQ+/LOBJzl7mn1HMZnQrJPdOXgugAA=="
+              }
+            ],
+            "source": [
+              "product page/products-tshirts/cotton satin.webp"
+            ]
+          },
+          {
+            "slug": "t-shirts-crew-neck",
+            "name": "Crew Neck",
+            "group": "t-shirts",
+            "images": [
+              {
+                "src": "/img/apparel/t-shirts-crew-neck-01-540",
+                "srcSmall": "/img/apparel/t-shirts-crew-neck-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoMAAwAA4BaJaQAD4PNVPusxNAAAP7ifT77Po43PisfTyMGleeA2bcdw48cv4cYyZX6hu02xcUQEhaMAibYs09Vg1gAAA=="
+              }
+            ],
+            "source": [
+              "product page/products-tshirts/crew neck.webp"
+            ]
+          },
+          {
+            "slug": "t-shirts-dry-fit",
+            "name": "Dry Fit",
+            "group": "t-shirts",
+            "images": [
+              {
+                "src": "/img/apparel/t-shirts-dry-fit-01-540",
+                "srcSmall": "/img/apparel/t-shirts-dry-fit-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoMAAwAA4BaJZQAAtx0eBLQAP7rvPoeVi7Sizhz2QpFoWw3rkSaiNDR3gyHap1hFtWdARtJ3N6y5bH7WqJmBZdTzIN5VNpCtzIAAA=="
+              },
+              {
+                "src": "/img/apparel/t-shirts-dry-fit-02-540",
+                "srcSmall": "/img/apparel/t-shirts-dry-fit-02-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoMAAwAA4BaJZQATgAHiVHQCxgAAP6bno6LqTtlN7ADaTYVPgNebexjxphbTV9iyMwOtR0/rIgIB4DagQ9vVG1ui4wbt4OzeT1+2WK0AexdRkbQAAA="
+              }
+            ],
+            "source": [
+              "product page/products-tshirts/dry fit.png",
+              "product page/products-tshirts/dry fit.webp"
+            ]
+          },
+          {
+            "slug": "t-shirts-henley",
+            "name": "Henley",
+            "group": "t-shirts",
+            "images": [
+              {
+                "src": "/img/apparel/t-shirts-henley-01-540",
+                "srcSmall": "/img/apparel/t-shirts-henley-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoMAAwAA4BaJZQAAtvCx2rE0AD+88linS77qLLHv0GFS+ezJerpH74BZgz1wcHEQ6k2Y6l9EGxMFlNhx9anzQAA"
+              }
+            ],
+            "source": [
+              "product page/products-tshirts/henley.webp"
+            ]
+          },
+          {
+            "slug": "t-shirts-hoody",
+            "name": "Hoody",
+            "group": "t-shirts",
+            "images": [
+              {
+                "src": "/img/apparel/t-shirts-hoody-01-540",
+                "srcSmall": "/img/apparel/t-shirts-hoody-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoMAAwAA4BaJQBOkCYiUn0tvMAA/vdeEI/01yU/bQU+PK/YBske7spm7FsY/7CIh8/ofupelUTC17YHC2WGD2SWcVnbhQdebRZXTJyg80AAAA=="
+              }
+            ],
+            "source": [
+              "product page/products-tshirts/hoody.webp"
+            ]
+          },
+          {
+            "slug": "t-shirts-oversized",
+            "name": "Oversized",
+            "group": "t-shirts",
+            "images": [
+              {
+                "src": "/img/apparel/t-shirts-oversized-01-540",
+                "srcSmall": "/img/apparel/t-shirts-oversized-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoMAAwAA4BaJbACdADbaQ6knAAA/rnhvWyorENcACom4cyjSuI6QLKIH5RdxaM8/OanGEpYJan9rzAA"
+              }
+            ],
+            "source": [
+              "product page/products-tshirts/oversized.webp"
+            ]
+          },
+          {
+            "slug": "t-shirts-prints",
+            "name": "Prints",
+            "group": "t-shirts",
+            "images": [
+              {
+                "src": "/img/apparel/t-shirts-prints-01-540",
+                "srcSmall": "/img/apparel/t-shirts-prints-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAArCtPvcAAAD+88linSx8e7743biLZHEutG7VixmKT40rtzxWMvIzUdx/cheRhrjgAAA="
+              }
+            ],
+            "source": [
+              "product page/products-tshirts/prints.webp"
+            ]
+          },
+          {
+            "slug": "t-shirts-tank-tops",
+            "name": "Tank Tops",
+            "group": "t-shirts",
+            "images": [
+              {
+                "src": "/img/apparel/t-shirts-tank-tops-01-540",
+                "srcSmall": "/img/apparel/t-shirts-tank-tops-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoMAAwAA4BaJaQAAlcqrZwAAP7v1R34jWfb38A9Z4MQaeHc90SIW/RXaMnZRXBfxYTjYZsmKeAAAA=="
+              }
+            ],
+            "source": [
+              "product page/products-tshirts/tank tops.webp"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "shirts",
+        "name": "Shirts",
+        "products": [
+          {
+            "slug": "shirts-cotton",
+            "name": "Cotton",
+            "group": "shirts",
+            "images": [
+              {
+                "src": "/img/apparel/shirts-cotton-01-540",
+                "srcSmall": "/img/apparel/shirts-cotton-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJbAC7AEPCN0rxiAA/vcIfQhLvpJBiUzW3iraNaeecJ1xVgBQc9AQQi1Tmkswz4PBVs6nF8cxvuzAAAA="
+              }
+            ],
+            "source": [
+              "product page/products-shirts/cotton.png"
+            ]
+          },
+          {
+            "slug": "shirts-cotton-satin",
+            "name": "Cotton Satin",
+            "group": "shirts",
+            "images": [
+              {
+                "src": "/img/apparel/shirts-cotton-satin-01-540",
+                "srcSmall": "/img/apparel/shirts-cotton-satin-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMAAwAA4BaJZQAAn/l5wDwAAD+8/ox0Gm7nhPqm3Lsf6leXjSImixPzW+uxNOVQDsbuEqVb8qZq3LjuhMAaH2XLe/79SDOMHs/wAAA"
+              }
+            ],
+            "source": [
+              "product page/products-shirts/cotton satin.png"
+            ]
+          },
+          {
+            "slug": "shirts-giza",
+            "name": "Giza",
+            "group": "shirts",
+            "images": [
+              {
+                "src": "/img/apparel/shirts-giza-01-540",
+                "srcSmall": "/img/apparel/shirts-giza-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACwAQCdASoMAAwAA4BaJaQAAu1/eBfgAP7tWYVZXXYK+P58AAA="
+              }
+            ],
+            "source": [
+              "product page/products-shirts/goza.png"
+            ]
+          },
+          {
+            "slug": "shirts-linen",
+            "name": "Linen",
+            "group": "shirts",
+            "images": [
+              {
+                "src": "/img/apparel/shirts-linen-01-540",
+                "srcSmall": "/img/apparel/shirts-linen-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoMAAwAA4BaJYwCdAD63PB8AAD41sssNiAb0q4Y9+wqebWZSHrJyaGsiVX1Mxg7WlAzAQAA"
+              }
+            ],
+            "source": [
+              "product page/products-shirts/linen.png"
+            ]
+          },
+          {
+            "slug": "shirts-polycotton",
+            "name": "Polycotton",
+            "group": "shirts",
+            "images": [
+              {
+                "src": "/img/apparel/shirts-polycotton-01-540",
+                "srcSmall": "/img/apparel/shirts-polycotton-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoMAAwAA4BaJZQC7AELXlyWQAD+6n4mMJ/WOhaQ4FhHSTlSMS+VIcAA"
+              }
+            ],
+            "source": [
+              "product page/products-shirts/pollycotton.png"
+            ]
+          },
+          {
+            "slug": "shirts-prints",
+            "name": "Prints",
+            "group": "shirts",
+            "images": [
+              {
+                "src": "/img/apparel/shirts-prints-01-540",
+                "srcSmall": "/img/apparel/shirts-prints-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoMAAwAA4BaJYwCdAEViILboGAA9p9XtxZstIPwrHWlNhK5QVnlLdt01GMfc4zer1dXlFswAm6cAAAA"
+              },
+              {
+                "src": "/img/apparel/shirts-prints-02-540",
+                "srcSmall": "/img/apparel/shirts-prints-02-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoMAAwAA4BaJZwAAq8jN6eAAP7yhfTXbXm78P+PqfxVkrHuJqlmHR2BkVV54ynavMEnDUrecSZ85ELsVikQfhSilf7tHD6hAAA="
+              }
+            ],
+            "source": [
+              "product page/products-shirts/prints (2).png",
+              "product page/products-shirts/prints.png"
+            ]
+          },
+          {
+            "slug": "shirts-stripes",
+            "name": "Stripes",
+            "group": "shirts",
+            "images": [
+              {
+                "src": "/img/apparel/shirts-stripes-01-540",
+                "srcSmall": "/img/apparel/shirts-stripes-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoMAAwAA4BaJaACdADp74/aPcYAAP7wQNmuq94XLstzpO85yoYl4X5xntJsH2w+nPMeZ05VoVllflk6UOtVCAAA"
+              }
+            ],
+            "source": [
+              "product page/products-shirts/strips.png"
+            ]
+          },
+          {
+            "slug": "shirts-viscose",
+            "name": "Viscose",
+            "group": "shirts",
+            "images": [
+              {
+                "src": "/img/apparel/shirts-viscose-01-540",
+                "srcSmall": "/img/apparel/shirts-viscose-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoMAAwAA4BaJZACdADzgoHLAAD+8eCdhc2KQNGb9i6ceZuhXLvZCDNAAAA="
+              }
+            ],
+            "source": [
+              "product page/products-shirts/viscose.png"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "mens-innerwear",
+        "name": "Men's innerwear",
+        "products": [
+          {
+            "slug": "mens-innerwear-boxer",
+            "name": "Boxer",
+            "group": "mens-innerwear",
+            "images": [
+              {
+                "src": "/img/apparel/mens-innerwear-boxer-01-540",
+                "srcSmall": "/img/apparel/mens-innerwear-boxer-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoMAAwAA4BaJZQCdAELYwJ7R0AAAP7wtUaYC7YILCz/oN56oP/GxURWI4trdCtdI1oX7rPpZQ1naILlqfaLywwAAAA="
+              }
+            ],
+            "source": [
+              "product page/products-innerwearmen/boxer.webp"
+            ]
+          },
+          {
+            "slug": "mens-innerwear-brief",
+            "name": "Brief",
+            "group": "mens-innerwear",
+            "images": [
+              {
+                "src": "/img/apparel/mens-innerwear-brief-01-540",
+                "srcSmall": "/img/apparel/mens-innerwear-brief-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoMAAwAA4BaJZwAD4QvqudbyxoQAAD+9hPld+WRigPRF8cyVpqES12yzBG/y1PCxTNMeSouzmjSp5gNPYJ4GeOgZcMpoOnNJ4AAAA=="
+              }
+            ],
+            "source": [
+              "product page/products-innerwearmen/brief.webp"
+            ]
+          },
+          {
+            "slug": "mens-innerwear-cotton-boxers",
+            "name": "Cotton Boxers",
+            "group": "mens-innerwear",
+            "images": [
+              {
+                "src": "/img/apparel/mens-innerwear-cotton-boxers-01-540",
+                "srcSmall": "/img/apparel/mens-innerwear-cotton-boxers-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMAAwAA4BaJQBdgCFrnYSoAAD+68XRYkauEUflI/cJek3GiUd0y3/T6e7JMojL3Q8eic+UE7TcC7MYqF4yX++IdXLwAAAA"
+              }
+            ],
+            "source": [
+              "product page/products-innerwearmen/cotton boxers.webp"
+            ]
+          },
+          {
+            "slug": "mens-innerwear-trunks",
+            "name": "Trunks",
+            "group": "mens-innerwear",
+            "images": [
+              {
+                "src": "/img/apparel/mens-innerwear-trunks-01-540",
+                "srcSmall": "/img/apparel/mens-innerwear-trunks-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoMAAwAA4BaJZwAAxboUXc8XAAA/vKEGILBwlAHCGmX8NXI+wM9qnOliVLxBSl3je2NHsP5/RZDQClL/PrUqmST4S4IUUAA"
+              }
+            ],
+            "source": [
+              "product page/products-innerwearmen/trunks.webp"
+            ]
+          },
+          {
+            "slug": "mens-innerwear-vest",
+            "name": "Vest",
+            "group": "mens-innerwear",
+            "images": [
+              {
+                "src": "/img/apparel/mens-innerwear-vest-01-540",
+                "srcSmall": "/img/apparel/mens-innerwear-vest-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoMAAwAA4BaJZQAD4bMoe6QygAA/uBujUjHsVS1ZuwgGDLS1NmO84gpEtmiTGi6BVc0yFirXypUJnsS87hztgJ2jz4AAA=="
+              }
+            ],
+            "source": [
+              "product page/products-innerwearmen/vest.webp"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "womens-innerwear",
+        "name": "Women's innerwear",
+        "products": [
+          {
+            "slug": "womens-innerwear-bikini",
+            "name": "Bikini",
+            "group": "womens-innerwear",
+            "images": [
+              {
+                "src": "/img/apparel/womens-innerwear-bikini-01-540",
+                "srcSmall": "/img/apparel/womens-innerwear-bikini-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoMAAwAA4BaJZQAAjuS7e+cAP7nPs+eReiVbjl2xUUzrrQQIAA="
+              }
+            ],
+            "source": [
+              "product page/products-innerwearwomen/bikini.webp"
+            ]
+          },
+          {
+            "slug": "womens-innerwear-high-cut",
+            "name": "High Cut",
+            "group": "womens-innerwear",
+            "images": [
+              {
+                "src": "/img/apparel/womens-innerwear-high-cut-01-540",
+                "srcSmall": "/img/apparel/womens-innerwear-high-cut-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoMAAwAA4BaJYgCdAEPhy2Ri3xAAP72a3L7KGdQGkBp1HOqTyzLW6zBiLGeXyBHfl/n3vLrZBpRa9bR/H0ePcukIxMBpWpa6tL8WAAA"
+              }
+            ],
+            "source": [
+              "product page/products-innerwearwomen/high cut.webp"
+            ]
+          },
+          {
+            "slug": "womens-innerwear-hipster",
+            "name": "Hipster",
+            "group": "womens-innerwear",
+            "images": [
+              {
+                "src": "/img/apparel/womens-innerwear-hipster-01-540",
+                "srcSmall": "/img/apparel/womens-innerwear-hipster-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoMAAwAA4BaJaQAAvqAhwFAAAD+9VlJ87ARidmyjZD25y/ZP0HYhG5p0Rgf1xrCUh/yIAAAAAA="
+              }
+            ],
+            "source": [
+              "product page/products-innerwearwomen/hipster.webp"
+            ]
+          },
+          {
+            "slug": "womens-innerwear-tank-tops",
+            "name": "Tank Tops",
+            "group": "womens-innerwear",
+            "images": [
+              {
+                "src": "/img/apparel/womens-innerwear-tank-tops-01-540",
+                "srcSmall": "/img/apparel/womens-innerwear-tank-tops-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoMAAwAA4BaJZwAAlsuGMAAAP6bEsE9ldOXy/g43L2y23s5Vq/W8B5J2+9lxXEHhoFks20ifWMAAA=="
+              }
+            ],
+            "source": [
+              "product page/products-innerwearwomen/tank tops.webp"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "socks",
+        "name": "Socks",
+        "products": [
+          {
+            "slug": "socks-casual-socks",
+            "name": "Casual Socks",
+            "group": "socks",
+            "images": [
+              {
+                "src": "/img/apparel/socks-casual-socks-01-540",
+                "srcSmall": "/img/apparel/socks-casual-socks-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJaQAAvohGkqA3AAA/u46Ah+GUu5jyQczHypL77d8rUE3h4lK4wxjgQrj+9VHlDQMuDQ8GqCosYcdgAA="
+              }
+            ],
+            "source": [
+              "product page/products-socks/casual sicks.webp"
+            ]
+          },
+          {
+            "slug": "socks-formal-socks",
+            "name": "Formal Socks",
+            "group": "socks",
+            "images": [
+              {
+                "src": "/img/apparel/socks-formal-socks-01-540",
+                "srcSmall": "/img/apparel/socks-formal-socks-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoMAAwAA4BaJaQAAxf/JF4pkAAA/vf0dYaDxBT0zzl4ApAZwLixuqbD8TrIfR0pOTJf7k/ZKHZBwAAA"
+              }
+            ],
+            "source": [
+              "product page/products-socks/formal socks.webp"
+            ]
+          },
+          {
+            "slug": "socks-performance-socks",
+            "name": "Performance Socks",
+            "group": "socks",
+            "images": [
+              {
+                "src": "/img/apparel/socks-performance-socks-01-540",
+                "srcSmall": "/img/apparel/socks-performance-socks-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoMAAwAA4BaJQBOgMWl4Q1Ru+SMAAD+9ncxS4wUYz5kkfHKTNdOmXbfSvlsCoseeMksrVAoa+bI0oAaD3v6QHUElVlrNgolcYTph4qB4/fXkl4qcYAAAA=="
+              }
+            ],
+            "source": [
+              "product page/products-socks/performance socks.webp"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "gym-wear",
+        "name": "Gym wear",
+        "products": [
+          {
+            "slug": "gym-wear-gym-t-shirt",
+            "name": "Gym T-shirt",
+            "group": "gym-wear",
+            "images": [
+              {
+                "src": "/img/apparel/gym-wear-gym-t-shirt-01-540",
+                "srcSmall": "/img/apparel/gym-wear-gym-t-shirt-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoMAAwAA4BaJYwCdAYrxstOAAD+1bzolcTqkdhgdpBvdzw65Ryk7msFdi58rAx/1atsdguc9XUHEZVT974fIB04mZvu3WDTQ4CbFhAQAAA="
+              }
+            ],
+            "source": [
+              "product page/products-gym wear/gym tshirt.webp"
+            ]
+          },
+          {
+            "slug": "gym-wear-gym-tank-top",
+            "name": "Gym Tank Top",
+            "group": "gym-wear",
+            "images": [
+              {
+                "src": "/img/apparel/gym-wear-gym-tank-top-01-540",
+                "srcSmall": "/img/apparel/gym-wear-gym-tank-top-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoMAAwAA4BaJaQAAtpApLuAAP7ybOXekPwjooWYw9o578T3kS8H3BGyhRP6pJT3TotZ/dTDu7GLBs0OYCAAAA=="
+              }
+            ],
+            "source": [
+              "product page/products-gym wear/gym tank top.webp"
+            ]
+          },
+          {
+            "slug": "gym-wear-poly-cotton-based-underwear",
+            "name": "Poly Cotton Based Underwear",
+            "group": "gym-wear",
+            "images": [
+              {
+                "src": "/img/apparel/gym-wear-poly-cotton-based-underwear-01-540",
+                "srcSmall": "/img/apparel/gym-wear-poly-cotton-based-underwear-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAgCdASoMAAwAA4BaJZQCw7EQ/eVjFDRAAP703j2RaMgVevfoitp18nQxLzOnETQAAA=="
+              }
+            ],
+            "source": [
+              "product page/products-gym wear/Poly Cotton based underwear​.webp"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "loungewear",
+        "name": "Loungewear",
+        "products": [
+          {
+            "slug": "loungewear-lounge-long-bottom",
+            "name": "Lounge Long Bottom",
+            "group": "loungewear",
+            "images": [
+              {
+                "src": "/img/apparel/loungewear-lounge-long-bottom-01-540",
+                "srcSmall": "/img/apparel/loungewear-lounge-long-bottom-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJZwAAtuq+wFpgAD+9hLf7EBUzhfEx8Jxj4oqalIcd2Jkr+Xbw+lqnz0uueG2FXgiAAAA"
+              }
+            ],
+            "source": [
+              "product page/products-lounge wear/lounge long bottom.webp"
+            ]
+          },
+          {
+            "slug": "loungewear-lounge-shorts",
+            "name": "Lounge Shorts",
+            "group": "loungewear",
+            "images": [
+              {
+                "src": "/img/apparel/loungewear-lounge-shorts-01-540",
+                "srcSmall": "/img/apparel/loungewear-lounge-shorts-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoMAAwAA4BaJQBYdiFsNkhPqAD+8/neEh0Zx4jX3n3x3nO7wW6arljKnExN9ly2HAXhWpQHVgGJvZOt26qAWGAA"
+              }
+            ],
+            "source": [
+              "product page/products-lounge wear/lounge shorts.webp"
+            ]
+          },
+          {
+            "slug": "loungewear-lounge-t-shirt",
+            "name": "Lounge T-shirt",
+            "group": "loungewear",
+            "images": [
+              {
+                "src": "/img/apparel/loungewear-lounge-t-shirt-01-540",
+                "srcSmall": "/img/apparel/loungewear-lounge-t-shirt-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAQCdASoMAAwAA4BaJZQAAp3Enq7gAP7wQMGZioV1ksMsp5vTCZtbdtG2an9aZR5KaiYENQsVb8SpY417TXsgWkGSE0JUoASSxN3wFxrEgAAA"
+              }
+            ],
+            "source": [
+              "product page/products-lounge wear/lounge tshirt.webp"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fabrics",
+    "name": "Fabrics",
+    "fabric": true,
+    "cover": {
+      "src": "/img/fabrics/fabrics-cover-540",
+      "srcSmall": "/img/fabrics/fabrics-cover-320",
+      "width": 540,
+      "height": 540,
+      "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJZwCdADdE9NsOAD+9mUIAH6/GqG5vfxPocIQpXlPcLWAhStzCtCA7vH7bJlfQWSwKAAA"
+    },
+    "groups": [
+      {
+        "slug": "knitted",
+        "name": "Knitted",
+        "products": [
+          {
+            "slug": "knitted-cotton-spandex",
+            "name": "Cotton Spandex",
+            "group": "knitted",
+            "images": [
+              {
+                "src": "/img/fabrics/knitted-cotton-spandex-01-540",
+                "srcSmall": "/img/fabrics/knitted-cotton-spandex-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoMAAwAA4BaJQBOgB08l9J/4AD+sfe9pBm+apbtqI+c3l4o2ELXxSBOA9U4ee5qQcoR5l0dOj9ifzWECdkNSAAA"
+              }
+            ],
+            "source": [
+              "apparel/knitted/Cotton Spandex​.webp"
+            ]
+          },
+          {
+            "slug": "knitted-dry-fit-polycot",
+            "name": "Dry-Fit Polycot",
+            "group": "knitted",
+            "images": [
+              {
+                "src": "/img/fabrics/knitted-dry-fit-polycot-01-540",
+                "srcSmall": "/img/fabrics/knitted-dry-fit-polycot-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoMAAwAA4BaJagCdAC8JDAKWKAA/LOhUhkz7+QaOjbiq0colUshqinyOwhaWr+cNzexJgAA"
+              }
+            ],
+            "source": [
+              "apparel/knitted/Dry-Fit- Polycot​.webp"
+            ]
+          },
+          {
+            "slug": "knitted-micro-modal",
+            "name": "Micro Modal",
+            "group": "knitted",
+            "images": [
+              {
+                "src": "/img/fabrics/knitted-micro-modal-01-540",
+                "srcSmall": "/img/fabrics/knitted-micro-modal-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoMAAwAA4BaJagCdAELY9lnS7AA/rnB1F/eaMEMl54NhUKQp+wvt/mb8KPUl7AA"
+              }
+            ],
+            "source": [
+              "apparel/knitted/micro modal.webp"
+            ]
+          },
+          {
+            "slug": "knitted-polyester-curtain-upholstery",
+            "name": "Polyester Curtain Upholstery",
+            "group": "knitted",
+            "images": [
+              {
+                "src": "/img/fabrics/knitted-polyester-curtain-upholstery-01-540",
+                "srcSmall": "/img/fabrics/knitted-polyester-curtain-upholstery-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoMAAwAA4BaJYwCdADbEGtwAP6PGcRN6aA+G77P9EdIK5R52Ofqa+MTZo3PlKfStv8jTO7f4Yz1zR4jtekMYvChRb8qRp95VAAAAA=="
+              }
+            ],
+            "source": [
+              "apparel/knitted/Polyester curtain upholstery​.webp"
+            ]
+          },
+          {
+            "slug": "knitted-single-jersey-cotton",
+            "name": "Single Jersey Cotton",
+            "group": "knitted",
+            "images": [
+              {
+                "src": "/img/fabrics/knitted-single-jersey-cotton-01-540",
+                "srcSmall": "/img/fabrics/knitted-single-jersey-cotton-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABwAgCdASoMAAwAA4BaJbACdAYu5wn6qk8SO6AAAP0AzprbxnT9VVWkqB/9YSEMJkIMZE7KyqYwSssiOCILbYfUt/pPxk+iUV2z8EqTBJE67QDiFn+vOVA8FDqsplzwC/9WlV5gAAA="
+              }
+            ],
+            "source": [
+              "apparel/knitted/Single Jersey Cotton​.webp"
+            ]
+          },
+          {
+            "slug": "knitted-tencel-spandex",
+            "name": "Tencel Spandex",
+            "group": "knitted",
+            "images": [
+              {
+                "src": "/img/fabrics/knitted-tencel-spandex-01-540",
+                "srcSmall": "/img/fabrics/knitted-tencel-spandex-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJbACdAELJ3cFZgAA/swbg54YBzpnYMA6EQL43m0doOOPWtB4bME1hjDrklUhkflhzb7jqMmFw2T/FvpvHh4wUzVIAAAA"
+              }
+            ],
+            "source": [
+              "apparel/knitted/Tencel Spandex​.webp"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "woven",
+        "name": "Woven",
+        "products": [
+          {
+            "slug": "woven-canvas-prints",
+            "name": "Canvas Prints",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-canvas-prints-01-540",
+                "srcSmall": "/img/fabrics/woven-canvas-prints-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoMAAwAA4BaJQBOgCFpY0MAAP3hsRt46Ev/2cL7VF61fvUdKqud/XPq0ZsQGuH/FCSAAA=="
+              }
+            ],
+            "source": [
+              "apparel/woven/Canvas Prints.webp"
+            ]
+          },
+          {
+            "slug": "woven-checks",
+            "name": "Checks",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-checks-01-540",
+                "srcSmall": "/img/fabrics/woven-checks-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoMAAwAA4BaJYgCdADIoPgAAP4/lD3I4Z+OmysjpxFhx8RVxa7Z31UBs0fKxEnP+ZFwuaDesx/E7AD2QaGncID93ijT939pc1GAAA=="
+              }
+            ],
+            "source": [
+              "apparel/woven/checks.webp"
+            ]
+          },
+          {
+            "slug": "woven-cotton",
+            "name": "Cotton",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-cotton-01-540",
+                "srcSmall": "/img/fabrics/woven-cotton-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoMAAwAA4BaJQBOgB5uRFpAAAD+86xjcJWuV6FQ3KtjB6KaeTAzf4t7rKaXyfZlF5tKIEHf+UrY2OaLN2AAAA=="
+              }
+            ],
+            "source": [
+              "apparel/woven/cotton.webp"
+            ]
+          },
+          {
+            "slug": "woven-cotton-fabric",
+            "name": "Cotton Fabric",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-cotton-fabric-01-540",
+                "srcSmall": "/img/fabrics/woven-cotton-fabric-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoMAAwAA4BaJZQC7ADdE+SeeAD+9RzQwwfh+V6p+v/5sMQNDRHltoe1nAMCi254yTpjI0brvQq3cYw9ZAAAAA=="
+              }
+            ],
+            "source": [
+              "apparel/woven/cotton fabric.webp"
+            ]
+          },
+          {
+            "slug": "woven-cotton-linen",
+            "name": "Cotton Linen",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-cotton-linen-01-540",
+                "srcSmall": "/img/fabrics/woven-cotton-linen-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoMAAwAA4BaJbACdEf/geiG8OL8AAD+2E/A3hSWJs1jcbhLcSNldil2l5wcspFns15D8U0oeJBcpOyHG4T2jDyV419mAAAA"
+              }
+            ],
+            "source": [
+              "apparel/woven/cotton linen.webp"
+            ]
+          },
+          {
+            "slug": "woven-cotton-satin",
+            "name": "Cotton Satin",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-cotton-satin-01-540",
+                "srcSmall": "/img/fabrics/woven-cotton-satin-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAwAgCdASoMAAwAA4BaJYwCdAD6K1Z1lqREAADeVrlU0ABFNWxUw8DScaNh+/JXeuLCTMcdM8yMLfBVmLZmgAAA"
+              }
+            ],
+            "source": [
+              "apparel/woven/cotton satin.png"
+            ]
+          },
+          {
+            "slug": "woven-digital-prints",
+            "name": "Digital Prints",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-digital-prints-01-540",
+                "srcSmall": "/img/fabrics/woven-digital-prints-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAAwAA4BaJQBOiP/wNujUHgAA/mhVJVwOgfDmwpoEUWCAaPhaGRipj86sOhTcn8Q2F0/T0iX1gky1hoQPkAxQQIHqgWecgAA="
+              }
+            ],
+            "source": [
+              "apparel/woven/digital prints.webp"
+            ]
+          },
+          {
+            "slug": "woven-giza",
+            "name": "Giza",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-giza-01-540",
+                "srcSmall": "/img/fabrics/woven-giza-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoMAAwAA4BaJZgCdADcpKS2QAD8gw+r2dN3xOexLCOBFB9N0luU6RxvEA59tuAeq8NVudIyvr1SywHVeKAAAA=="
+              }
+            ],
+            "source": [
+              "apparel/woven/giza.webp"
+            ]
+          },
+          {
+            "slug": "woven-linen",
+            "name": "Linen",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-linen-01-540",
+                "srcSmall": "/img/fabrics/woven-linen-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoMAAwAA4BaJZACdADcSwQMCAAA/vARGP3PyznX4uKRdfD9wZw74tzlqcsaVB1yEfKuDgHKWT0Y1oyT+QRHJHXuuMl6o7rKeFYrn4hQROrljmocJAAAAA=="
+              }
+            ],
+            "source": [
+              "apparel/woven/linen.webp"
+            ]
+          },
+          {
+            "slug": "woven-polycotton",
+            "name": "Polycotton",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-polycotton-01-540",
+                "srcSmall": "/img/fabrics/woven-polycotton-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoMAAwAA4BaJQBOgCHfMapgAP7uZAT73j8FXFHLsC5eHfYzyBBqOLL1HpmtXmbq2sZbCHx1HVuwDGAA"
+              }
+            ],
+            "source": [
+              "apparel/woven/pollycotton.webp"
+            ]
+          },
+          {
+            "slug": "woven-prints",
+            "name": "Prints",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-prints-01-540",
+                "srcSmall": "/img/fabrics/woven-prints-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoMAAwAA4BaJZQC7AELz3ZiuwAA/u3gMS6Y4FgFkPcF92jWa88eYSBL25hvf0+fPQdQPYOzY19/zpKQBOm5RAHN/AAAAA=="
+              }
+            ],
+            "source": [
+              "apparel/woven/prints.webp"
+            ]
+          },
+          {
+            "slug": "woven-stripes",
+            "name": "Stripes",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-stripes-01-540",
+                "srcSmall": "/img/fabrics/woven-stripes-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoMAAwAA4BaJQBOgBBSfKgAAPWZhzUd9nh69eyu7+JY9sU8eRz13dp7YtldzYaPpeHqIhkusLSIQPyqAAA="
+              }
+            ],
+            "source": [
+              "apparel/woven/stipes.webp"
+            ]
+          },
+          {
+            "slug": "woven-viscose",
+            "name": "Viscose",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-viscose-01-540",
+                "srcSmall": "/img/fabrics/woven-viscose-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJYgAAvh39dlf4AD+7ABOk5G+9cHzZqShc1LHSD0NxlqlUAoggn5DDXQrw/73LRV+hwAA"
+              }
+            ],
+            "source": [
+              "apparel/woven/viscose.webp"
+            ]
+          },
+          {
+            "slug": "woven-woven-elastics",
+            "name": "Woven Elastics",
+            "group": "woven",
+            "images": [
+              {
+                "src": "/img/fabrics/woven-woven-elastics-01-540",
+                "srcSmall": "/img/fabrics/woven-woven-elastics-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoMAAwAA4BaJagCdADcHgriLgAA1pXXdT5kZxWGFh14o6veJpiUU81DNCQYRMeitf2p9ir9vPgAAA=="
+              }
+            ],
+            "source": [
+              "apparel/woven/Woven Elastics ​.webp"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "belts",
+    "name": "Belts",
+    "fabric": false,
+    "cover": {
+      "src": "/img/belts/belts-cover-540",
+      "srcSmall": "/img/belts/belts-cover-320",
+      "width": 540,
+      "height": 540,
+      "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoMAAwAA4BaJYgCdAEQFI7HfR0AAP7YI+EO9KY7s3HYMgJb7CtcXMBtz263Cvn4XKw73HlvZiUPIEwuvCO/G5bdL5f0Cwj1PhY8jIaXnSXe88Pj22VFRAAA"
+    },
+    "groups": [
+      {
+        "slug": "leather",
+        "name": "Leather belts",
+        "products": [
+          {
+            "slug": "leather-casual",
+            "name": "Casual",
+            "group": "leather",
+            "images": [
+              {
+                "src": "/img/belts/leather-casual-01-540",
+                "srcSmall": "/img/belts/leather-casual-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoMAAwAA4BaJQBOgCF58b9tAAD+8LVeemXVWxVS72piyBwYiYxcSIBp9vd5cmbxUu3FWMbV/zoxtn1e0TUhWFdhOLVVTQ5jwl7+s6rgAAA="
+              }
+            ],
+            "source": [
+              "home page/belts/leather/casual.webp"
+            ]
+          },
+          {
+            "slug": "leather-italian-reversible",
+            "name": "Italian Reversible",
+            "group": "leather",
+            "images": [
+              {
+                "src": "/img/belts/leather-italian-reversible-01-540",
+                "srcSmall": "/img/belts/leather-italian-reversible-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoMAAwAA4BaJaQAAtyVfqqgAP73+62TFgORjYqyfV59n+GUOimAo5z/9pVgYoBlZ+eoAAAA"
+              }
+            ],
+            "source": [
+              "home page/belts/leather/italian reversible.webp"
+            ]
+          },
+          {
+            "slug": "leather-reversible",
+            "name": "Reversible",
+            "group": "leather",
+            "images": [
+              {
+                "src": "/img/belts/leather-reversible-01-540",
+                "srcSmall": "/img/belts/leather-reversible-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoMAAwAA4BaJZwAAiaFhQogAP739MXje+58F3kscyXrDalI3391xSFi1sVIEs0CrqsfwkMAXkul3vzYa/A4AA=="
+              }
+            ],
+            "source": [
+              "home page/belts/leather/reversible.webp"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "non-leather",
+        "name": "Non-leather belts",
+        "products": [
+          {
+            "slug": "non-leather-elastic",
+            "name": "Elastic",
+            "group": "non-leather",
+            "images": [
+              {
+                "src": "/img/belts/non-leather-elastic-01-540",
+                "srcSmall": "/img/belts/non-leather-elastic-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJZwC7ADw21fYYsNQAP74GeeAEi7by8derJi1FROjdxw802NFvnEXSZSNbEXnz7GnL5d6yXpoppzw0tPuBHTAAAA="
+              }
+            ],
+            "source": [
+              "home page/belts/non leather/elastic.webp"
+            ]
+          },
+          {
+            "slug": "non-leather-nylon",
+            "name": "Nylon",
+            "group": "non-leather",
+            "images": [
+              {
+                "src": "/img/belts/non-leather-nylon-01-540",
+                "srcSmall": "/img/belts/non-leather-nylon-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoMAAwAA4BaJZwAD4lvsldxwMcAAP71WTAjR3hBFqt90BKvz381fwZq1tx5RGGptDpZ08pKZ6d4FO+fFDcQOWX3loJ1lgAA"
+              }
+            ],
+            "source": [
+              "home page/belts/non leather/nylon.webp"
+            ]
+          },
+          {
+            "slug": "non-leather-pu",
+            "name": "PU",
+            "group": "non-leather",
+            "images": [
+              {
+                "src": "/img/belts/non-leather-pu-01-540",
+                "srcSmall": "/img/belts/non-leather-pu-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoMAAwAA4BaJZwAD42QeFXRRNAAAP74GeA+D0klOVnj3oCR8g7kTkgSrJJq8JSpbWMpryPP30328sa2lQdeApWdDQ1gRhPNO3FAAA=="
+              }
+            ],
+            "source": [
+              "home page/belts/non leather/pu.webp"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "leather-goods",
+    "name": "Bags & leather goods",
+    "fabric": false,
+    "cover": {
+      "src": "/img/leather-goods/leather-goods-cover-540",
+      "srcSmall": "/img/leather-goods/leather-goods-cover-320",
+      "width": 540,
+      "height": 540,
+      "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoMAAwAA4BaJQBYdhPTl2lyAAD+914Qj/SpML2ayOidtNV1lP/lQXO79fnSqV9LcAK64Wh/lJSsbldrbzF4Q3DiL6Zjzr76Q2k4QT/LUbybAAAA"
+    },
+    "groups": [
+      {
+        "slug": "bags",
+        "name": "Bags",
+        "products": [
+          {
+            "slug": "bags-backpacks",
+            "name": "Backpacks",
+            "group": "bags",
+            "images": [
+              {
+                "src": "/img/leather-goods/bags-backpacks-01-540",
+                "srcSmall": "/img/leather-goods/bags-backpacks-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoMAAwAA4BaJQBYdhPTl2lyAAD+914Qj/SpML2ayOidtNV1lP/lQXO79fnSqV9LcAK64Wh/lJSsbldrbzF4Q3DiL6Zjzr76Q2k4QT/LUbybAAAA"
+              }
+            ],
+            "source": [
+              "home page/belts/bags/backpacks.webp"
+            ]
+          },
+          {
+            "slug": "bags-carry-on",
+            "name": "Carry-On",
+            "group": "bags",
+            "images": [
+              {
+                "src": "/img/leather-goods/bags-carry-on-01-540",
+                "srcSmall": "/img/leather-goods/bags-carry-on-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoMAAwAA4BaJQBOj+ACuOn02F8CwAD++LpoE2uch4tPiW6rZRiQEhXQ7hRTefUJJv7KsE7jTagTw4fnfmKExw0NgOr7fAAA"
+              }
+            ],
+            "source": [
+              "home page/belts/bags/Carry-on.webp"
+            ]
+          },
+          {
+            "slug": "bags-crossbody",
+            "name": "Crossbody",
+            "group": "bags",
+            "images": [
+              {
+                "src": "/img/leather-goods/bags-crossbody-01-540",
+                "srcSmall": "/img/leather-goods/bags-crossbody-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoMAAwAA4BaJZgCdIExGAd8WhfAAAD++LBVV7jSXiHE+9Lly/1RbPPOpv8Zfd8kyH2FjnBMix4kgeg8jAbl2z4AAAA="
+              }
+            ],
+            "source": [
+              "home page/belts/bags/crossbody.webp"
+            ]
+          },
+          {
+            "slug": "bags-duffle",
+            "name": "Duffle",
+            "group": "bags",
+            "images": [
+              {
+                "src": "/img/leather-goods/bags-duffle-01-540",
+                "srcSmall": "/img/leather-goods/bags-duffle-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJaQAD4Ntayo129AAAP74umhld0wsSR+X/ufUXTXoUQ/bjk0aWEMRsETdxvuH7QP9t0qC8Ti1VlE5dGKdukQwAAA="
+              }
+            ],
+            "source": [
+              "home page/belts/bags/duffle.webp"
+            ]
+          },
+          {
+            "slug": "bags-purse",
+            "name": "Purse",
+            "group": "bags",
+            "images": [
+              {
+                "src": "/img/leather-goods/bags-purse-01-540",
+                "srcSmall": "/img/leather-goods/bags-purse-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAudvOu4UwAD+9mgy+T9muIFiUx7i8Rybh0je3a38L4SXL9X3ckRc07VLWJ91P2vQAAA="
+              }
+            ],
+            "source": [
+              "home page/belts/bags/purse.webp"
+            ]
+          },
+          {
+            "slug": "bags-sling",
+            "name": "Sling",
+            "group": "bags",
+            "images": [
+              {
+                "src": "/img/leather-goods/bags-sling-01-540",
+                "srcSmall": "/img/leather-goods/bags-sling-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoMAAwAA4BaJZQAAuddOZ26AAD++BMVpKWdcCRGBajGpglocgV3lN8eIV1wH4AA"
+              }
+            ],
+            "source": [
+              "home page/belts/bags/sling.webp"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "wallets",
+        "name": "Wallets",
+        "products": [
+          {
+            "slug": "wallets-wallet",
+            "name": "Wallet",
+            "group": "wallets",
+            "images": [
+              {
+                "src": "/img/leather-goods/wallets-wallet-01-540",
+                "srcSmall": "/img/leather-goods/wallets-wallet-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoMAAwAA4BaJZQC7AYpluKAN8vkAAD+8LOdjcnCjP86PJWCTqYP3ZNNFkwa1DAc1QvdSFtfPHfquiz/IsEVjfy2DivF+GB8AAA="
+              }
+            ],
+            "source": [
+              "home page/belts/wallet/money.webp"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "jackets",
+        "name": "Jackets",
+        "products": [
+          {
+            "slug": "jackets-jacket",
+            "name": "Jacket",
+            "group": "jackets",
+            "images": [
+              {
+                "src": "/img/leather-goods/jackets-jacket-01-540",
+                "srcSmall": "/img/leather-goods/jackets-jacket-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABQAgCdASoMAAwAA4BaJaQAD43xfEdpmUlZCAAA/vZqVAYaC0nTx2geLWmuoSSZ/N69uQVXTekPpNua/P1jjzRPRRjYg7SW10xC+nZvwAAAAA=="
+              }
+            ],
+            "source": [
+              "home page/belts/jackets/jacket.webp"
+            ]
+          },
+          {
+            "slug": "jackets-sport",
+            "name": "Sport",
+            "group": "jackets",
+            "images": [
+              {
+                "src": "/img/leather-goods/jackets-sport-01-540",
+                "srcSmall": "/img/leather-goods/jackets-sport-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoMAAwAA4BaJZwAAn/6zgZ24AD++BnngA+yPstaakey8Z6r25L+QwQs98JOdbj07gvC+XIIwSVhD3nqNRjqK/1UsAAAAA=="
+              }
+            ],
+            "source": [
+              "home page/belts/jackets/sport.webp"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "corporate-gifting",
+    "name": "Corporate gifting",
+    "fabric": false,
+    "cover": {
+      "src": "/img/corporate-gifting/corporate-gifting-cover-540",
+      "srcSmall": "/img/corporate-gifting/corporate-gifting-cover-320",
+      "width": 540,
+      "height": 540,
+      "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoMAAwAA4BaJbACdAERH0RyrqH8AAD+4o2SX5aLpbNt12eQjJftDXaMrPkIhoqhkD0qNkkvt/79J//bFQw3bjqGNZQFK7a5lqPZ4gWjMJidowpx05Wi7NGm0ggAAA=="
+    },
+    "groups": [
+      {
+        "slug": "gifting",
+        "name": "Corporate gifting",
+        "products": [
+          {
+            "slug": "gifting-cm-furnishing",
+            "name": "CM Furnishing",
+            "group": "gifting",
+            "images": [
+              {
+                "src": "/img/corporate-gifting/gifting-cm-furnishing-01-540",
+                "srcSmall": "/img/corporate-gifting/gifting-cm-furnishing-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoMAAwAA4BaJaQAD4WPADfO9sptQAD+2GfIhOcwZkwGG4CdGAzYmhpVb7gjkstjndjpBfe3wX2ni74RCyJnKSAu+wKr3oz6Xg7zEPl/orXHAAAA"
+              }
+            ],
+            "source": [
+              "home page/belts/corporate gifting/cm furnishing.jpg"
+            ]
+          },
+          {
+            "slug": "gifting-cm-knitted",
+            "name": "CM Knitted",
+            "group": "gifting",
+            "images": [
+              {
+                "src": "/img/corporate-gifting/gifting-cm-knitted-01-540",
+                "srcSmall": "/img/corporate-gifting/gifting-cm-knitted-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoMAAwAA4BaJQBOgBufBfygOAD+9mgNiDj+2vGH3BjFZTANKmCy+lMkyfj0FqWjoMbyzIvn/SeWTthJfgplaTTRQAA="
+              }
+            ],
+            "source": [
+              "home page/belts/corporate gifting/cm knitted.jpg"
+            ]
+          },
+          {
+            "slug": "gifting-cm-woven",
+            "name": "CM Woven",
+            "group": "gifting",
+            "images": [
+              {
+                "src": "/img/corporate-gifting/gifting-cm-woven-01-540",
+                "srcSmall": "/img/corporate-gifting/gifting-cm-woven-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMAAwAA4BaJZQCdH8AgqyJ3ltAAP7ws1UQaKfzhvH94iTF43uIcg8F6zyeOKCXBdpYm4CICHB87SmJZcrM2YRR8bEK5VZKgx/ZOUyP+R0xQAAA"
+              }
+            ],
+            "source": [
+              "home page/belts/corporate gifting/cm woven.jpg"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "promotional",
+        "name": "Promotional products",
+        "products": [
+          {
+            "slug": "promotional-promo-bag",
+            "name": "Promo Bag",
+            "group": "promotional",
+            "images": [
+              {
+                "src": "/img/corporate-gifting/promotional-promo-bag-01-540",
+                "srcSmall": "/img/corporate-gifting/promotional-promo-bag-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoMAAwAA4BaJZQC7AELVZ5fhUAA/vgT65FA5DMziLRkNDxVXkYwq3jcNMVM/daeQ4DL06SbYOdk24oELgAAAA=="
+              }
+            ],
+            "source": [
+              "home page/belts/promotional/promo bag.jpg"
+            ]
+          },
+          {
+            "slug": "promotional-promo-belt",
+            "name": "Promo Belt",
+            "group": "promotional",
+            "images": [
+              {
+                "src": "/img/corporate-gifting/promotional-promo-belt-01-540",
+                "srcSmall": "/img/corporate-gifting/promotional-promo-belt-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoMAAwAA4BaJZgAAwFuUnEJRoIuAP7zyPC6yOuD4dKQ39OcISvzfF/KUHYQxvSYwhEWgGdQ4PAwC8q6kpxEoa4D96C+YGqTWnyg3Vm8y/v0rgk6cERgAAAA"
+              }
+            ],
+            "source": [
+              "home page/belts/promotional/promo belt.jpg"
+            ]
+          },
+          {
+            "slug": "promotional-promo-cardholder",
+            "name": "Promo Cardholder",
+            "group": "promotional",
+            "images": [
+              {
+                "src": "/img/corporate-gifting/promotional-promo-cardholder-01-540",
+                "srcSmall": "/img/corporate-gifting/promotional-promo-cardholder-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoMAAwAA4BaJZgCdH8AGBplfrUCTAAA/uAL3q/fD6Gbylr32DIXFv7+6ky5g1/L79wdntYqwlkXqMNxm047vvS9DwwFvzT6Fr0JXHedFoHPSXEOAAA="
+              }
+            ],
+            "source": [
+              "home page/belts/promotional/promo cardholder.jpg"
+            ]
+          },
+          {
+            "slug": "promotional-promo-folder",
+            "name": "Promo Folder",
+            "group": "promotional",
+            "images": [
+              {
+                "src": "/img/corporate-gifting/promotional-promo-folder-01-540",
+                "srcSmall": "/img/corporate-gifting/promotional-promo-folder-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJZwAAsf3qGfLfQAA/vZqaMvPVzmnZBINkjNS4xg/E9lLcEt73fKYYuC/MdbH3HBTOUHuNnmj742l6AA="
+              }
+            ],
+            "source": [
+              "home page/belts/promotional/promo folder.jpg"
+            ]
+          },
+          {
+            "slug": "promotional-promo-id-holder",
+            "name": "Promo ID Holder",
+            "group": "promotional",
+            "images": [
+              {
+                "src": "/img/corporate-gifting/promotional-promo-id-holder-01-540",
+                "srcSmall": "/img/corporate-gifting/promotional-promo-id-holder-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAgCdASoMAAwAA4BaJZACdAYulyeFkQIsESgA/rhCpz+Gaky/KFSSMLFg9w8NCWdnaO5rZ5vYKo2hIJct9duioIvgOeIaUijxzKBbifBLDszf32wlOmh1DadBbEDcic491JdV3EgAAA=="
+              }
+            ],
+            "source": [
+              "home page/belts/promotional/promo idholder.jpg"
+            ]
+          },
+          {
+            "slug": "promotional-promo-keychain",
+            "name": "Promo Keychain",
+            "group": "promotional",
+            "images": [
+              {
+                "src": "/img/corporate-gifting/promotional-promo-keychain-01-540",
+                "srcSmall": "/img/corporate-gifting/promotional-promo-keychain-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoMAAwAA4BaJZQC7ADw3CU9M+AAAP7g12A2Tr9p0ePTLoi448pzyAs0qT6XmAZWnS59j6iM4EJ2LJ/fwAuuwAWQAAA="
+              }
+            ],
+            "source": [
+              "home page/belts/promotional/promo keychain.jpg"
+            ]
+          },
+          {
+            "slug": "promotional-promo-wallet",
+            "name": "Promo Wallet",
+            "group": "promotional",
+            "images": [
+              {
+                "src": "/img/corporate-gifting/promotional-promo-wallet-01-540",
+                "srcSmall": "/img/corporate-gifting/promotional-promo-wallet-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAwAA4BaJaQAAujbzLd3OsAA/thyEsv45yZwHobQItN2IVeyTnYxAyxBBBdNub1f7hCdObJmUblMHxrtoAAA"
+              }
+            ],
+            "source": [
+              "home page/belts/promotional/promo wallet.jpg"
+            ]
+          },
+          {
+            "slug": "promotional-promo-watch-case",
+            "name": "Promo Watch Case",
+            "group": "promotional",
+            "images": [
+              {
+                "src": "/img/corporate-gifting/promotional-promo-watch-case-01-540",
+                "srcSmall": "/img/corporate-gifting/promotional-promo-watch-case-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoMAAwAA4BaJZQAAlxVuAkuAAD+C8t5iumxRlMkTfjqfpCpUBAVWywlFqv9kt47Vbbx9ksDNnEUAA=="
+              }
+            ],
+            "source": [
+              "home page/belts/promotional/promo watch case.jpg"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "trims-labels",
+    "name": "Trims & labels",
+    "fabric": false,
+    "cover": {
+      "src": "/img/trims-labels/trims-labels-cover-540",
+      "srcSmall": "/img/trims-labels/trims-labels-cover-320",
+      "width": 540,
+      "height": 540,
+      "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAgCdASoMAAwAA4BaJbACdDiAAUpDLE1HzAAA/vI+W06OlTPSjKcrLuPuh//aLncG0dd7cXK+HPsi9fe0NeR1NiJfgIo+othKOEPAAAA="
+    },
+    "groups": [
+      {
+        "slug": "trims-labels",
+        "name": "Trims & labels",
+        "products": [
+          {
+            "slug": "buttons",
+            "name": "Buttons",
+            "group": "trims-labels",
+            "images": [
+              {
+                "src": "/img/trims-labels/buttons-01-540",
+                "srcSmall": "/img/trims-labels/buttons-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJaQAAsaQ/gA3iAAA/vi6Pql5MjG+QfUKeRAeBZFI+7owPu+4XWpl40ZHzw/RtEYDpZEdvIzMAgAAAAA="
+              }
+            ],
+            "source": [
+              "home page/belts/trims & labels/bottus.jpg"
+            ]
+          },
+          {
+            "slug": "jacron-label",
+            "name": "Jacron Label",
+            "group": "trims-labels",
+            "images": [
+              {
+                "src": "/img/trims-labels/jacron-label-01-540",
+                "srcSmall": "/img/trims-labels/jacron-label-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoMAAwAA4BaJYwCdAEPQIRKAAD+6G4/cfAONWRzCUlvYKhADTzTaiF6k+xsF/NMXa7aeZNM1gAL2u9O8sgr9lXHz8b2VRVgAAA="
+              }
+            ],
+            "source": [
+              "home page/belts/trims & labels/jacron label.jpg"
+            ]
+          },
+          {
+            "slug": "jeans-label",
+            "name": "Jeans Label",
+            "group": "trims-labels",
+            "images": [
+              {
+                "src": "/img/trims-labels/jeans-label-01-540",
+                "srcSmall": "/img/trims-labels/jeans-label-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAgCdASoMAAwAA4BaJbACdDiAAUpDLE1HzAAA/vI+W06OlTPSjKcrLuPuh//aLncG0dd7cXK+HPsi9fe0NeR1NiJfgIo+othKOEPAAAA="
+              }
+            ],
+            "source": [
+              "home page/belts/trims & labels/jeans label.jpg"
+            ]
+          },
+          {
+            "slug": "leather-trims",
+            "name": "Leather Trims",
+            "group": "trims-labels",
+            "images": [
+              {
+                "src": "/img/trims-labels/leather-trims-01-540",
+                "srcSmall": "/img/trims-labels/leather-trims-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwAgCdASoMAAwAA4BaJQBOgMUt4Q3xI6BRgAD+8K/hQ1W7epHGKhl97S4DZv5VoGHN24VW423JBuas0igFZkMGokgn2Z8zbpDrP2Mb5l+X7e3G0313RGEYz+Ex+IAA"
+              }
+            ],
+            "source": [
+              "home page/belts/trims & labels/leather trims.jpg"
+            ]
+          },
+          {
+            "slug": "woven-label",
+            "name": "Woven Label",
+            "group": "trims-labels",
+            "images": [
+              {
+                "src": "/img/trims-labels/woven-label-01-540",
+                "srcSmall": "/img/trims-labels/woven-label-01-320",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoMAAwAA4BaJaQAAvrfe6VCkoAA/vVHKmoKdAkpIiwVedCbs+hD/A2EJEn737qKQ53gIgNtn7lVkVri+IAAAA=="
+              }
+            ],
+            "source": [
+              "home page/belts/trims & labels/woven label.jpg"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ceramics",
+    "name": "Ceramics",
+    "fabric": false,
+    "cover": {
+      "src": "/img/ceramics/ceramics-cover-540",
+      "srcSmall": "/img/ceramics/ceramics-cover-320",
+      "width": 540,
+      "height": 540,
+      "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoMAAwAA4BaJYwCdAdasnP+HrBW1gD+6K1Jcuw4R0qTjFrDw3foNURToyZVhqtumTm3nMjyrJFSV+34UE41okpF7TMWWe4x0QCy2L5kCKsyvCsjwAA="
+    },
+    "groups": []
+  },
+  {
+    "slug": "paints",
+    "name": "Paints",
+    "fabric": false,
+    "cover": {
+      "src": "/img/paints/paints-cover-540",
+      "srcSmall": "/img/paints/paints-cover-320",
+      "width": 540,
+      "height": 540,
+      "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAQAgCdASoMAAwAA4BaJZwAD4AO68Nx3CYAAP738Wb5Fihg5dkgd0rECXgDkcByqvSBwAAA"
+    },
+    "groups": []
+  }
+]

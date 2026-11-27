@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colours taken from the BTH Global logo */
+  --color-paper: #f7f4ee;
+  --color-sand: #ece6db;
+  --color-line: #ddd5c8;
+  --color-ink: #23292d;
+  --color-slate: #343c42;
+  --color-muted: #5c6469;
+  --color-teal: #308998;
+  --color-teal-deep: #1f6c78;
+
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-jost), "Jost", system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-teal-deep);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  background: var(--color-ink);
+  color: #fff;
+  padding: 0.75rem 1rem;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Staging only: marks draft copy awaiting client approval */
+[data-staging="1"] [data-draft] {
+  outline: 1px dashed #c2410c;
+  outline-offset: 4px;
+  position: relative;
+}
+[data-staging="1"] [data-draft]::after {
+  content: "DRAFT";
+  position: absolute;
+  top: -0.9rem;
+  right: 0;
+  font: 500 10px/1 var(--font-sans);
+  letter-spacing: 0.08em;
+  color: #fff;
+  background: #c2410c;
+  padding: 2px 4px;
+}
+
+/* Fabric swatch zoom: the one interactive highlight */
+.swatch img {
+  transition: transform 0.35s ease;
+  transform-origin: var(--zx, 50%) var(--zy, 50%);
+}
+.swatch[data-zoom="1"] img {
+  transform: scale(2.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

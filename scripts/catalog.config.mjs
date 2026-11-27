@@ -1,0 +1,94 @@
+// Maps the client's photo folders (D:\bth global) to site categories.
+// File and folder names are the product names. `fix` corrects obvious
+// spelling only; products are never renamed. Add a photo to a folder and
+// re-run `npm run images` to add it to the site.
+
+export const categories = [
+  {
+    slug: "apparel",
+    name: "Apparel",
+    cover: "home page/apparel.jpg",
+    groups: [
+      { slug: "t-shirts", name: "T-shirts", dir: "product page/products-tshirts" },
+      { slug: "shirts", name: "Shirts", dir: "product page/products-shirts" },
+      { slug: "mens-innerwear", name: "Men's innerwear", dir: "product page/products-innerwearmen" },
+      { slug: "womens-innerwear", name: "Women's innerwear", dir: "product page/products-innerwearwomen" },
+      { slug: "socks", name: "Socks", dir: "product page/products-socks" },
+      { slug: "gym-wear", name: "Gym wear", dir: "product page/products-gym wear" },
+      { slug: "loungewear", name: "Loungewear", dir: "product page/products-lounge wear" },
+    ],
+  },
+  {
+    slug: "fabrics",
+    name: "Fabrics",
+    cover: "home page/fabrics.jpg",
+    fabric: true,
+    groups: [
+      { slug: "knitted", name: "Knitted", dir: "apparel/knitted" },
+      { slug: "woven", name: "Woven", dir: "apparel/woven" },
+    ],
+  },
+  {
+    slug: "belts",
+    name: "Belts",
+    cover: "home page/leather.jpg",
+    groups: [
+      { slug: "leather", name: "Leather belts", dir: "home page/belts/leather" },
+      { slug: "non-leather", name: "Non-leather belts", dir: "home page/belts/non leather" },
+    ],
+  },
+  {
+    slug: "leather-goods",
+    name: "Bags & leather goods",
+    cover: "home page/belts/bags/backpacks.webp",
+    groups: [
+      { slug: "bags", name: "Bags", dir: "home page/belts/bags" },
+      { slug: "wallets", name: "Wallets", dir: "home page/belts/wallet" },
+      { slug: "jackets", name: "Jackets", dir: "home page/belts/jackets" },
+    ],
+  },
+  {
+    slug: "corporate-gifting",
+    name: "Corporate gifting",
+    cover: "home page/corp gift.jpg",
+    groups: [
+      { slug: "gifting", name: "Corporate gifting", dir: "home page/belts/corporate gifting" },
+      { slug: "promotional", name: "Promotional products", dir: "home page/belts/promotional" },
+    ],
+  },
+  {
+    slug: "trims-labels",
+    name: "Trims & labels",
+    cover: "home page/belts/trims & labels/jeans label.jpg",
+    groups: [{ slug: "trims-labels", name: "Trims & labels", dir: "home page/belts/trims & labels" }],
+  },
+  { slug: "ceramics", name: "Ceramics", cover: "home page/ceramics.jpg", groups: [] },
+  { slug: "paints", name: "Paints", cover: "home page/paints.jpg", groups: [] },
+];
+
+// Spelling fixes keyed by the file name without extension (lower case).
+export const fix = {
+  goza: "Giza",
+  pollycotton: "Polycotton",
+  strips: "Stripes",
+  stipes: "Stripes",
+  "casual sicks": "Casual Socks",
+  bottus: "Buttons",
+  money: "Wallet",
+  pu: "PU",
+  "gym tank top": "Gym Tank Top",
+  "poly cotton based underwear": "Poly Cotton Based Underwear",
+  "dry-fit- polycot": "Dry-Fit Polycot",
+  "prints (2)": "Prints",
+  "gym tshirt": "Gym T-shirt",
+  "lounge tshirt": "Lounge T-shirt",
+  "cm furnishing": "CM Furnishing",
+  "cm knitted": "CM Knitted",
+  "cm woven": "CM Woven",
+  "promo idholder": "Promo ID Holder",
+};
+
+// Files left out, with the reason (see docs/LOG.md).
+export const skip = {
+  "home page/belts/trims & labels/images.jpg": "225px with a generic file name; too small to use",
+};
