@@ -3,17 +3,17 @@
 import { useEffect, useRef, useState } from "react";
 import { withBase } from "@/lib/catalog";
 
-// Poster is the LCP image; the video starts after load and never plays
-// for visitors who ask for reduced motion or save data.
+// Poster is the LCP image; the video starts after load. It autoplays even
+// with "reduce motion" on (Windows turns this on with animation effects off),
+// and always has a pause button. Skipped only when the visitor saves data.
 export default function HeroVideo() {
   const ref = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
   const [canPlay, setCanPlay] = useState(false);
 
   useEffect(() => {
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
-    if (reduce || saveData) return;
+    if (saveData) return;
     setCanPlay(true);
   }, []);
 
@@ -21,6 +21,7 @@ export default function HeroVideo() {
     if (!canPlay || !ref.current) return;
     const v = ref.current;
     const src = window.matchMedia("(min-width: 768px)").matches ? "/media/hero-weaving-1280.mp4" : "/media/hero-weaving-720.mp4";
+    v.muted = true;
     v.src = withBase(src);
     v.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
   }, [canPlay]);
