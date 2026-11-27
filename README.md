@@ -4,7 +4,7 @@ The site for bthglobalindia.com. Built with Next.js (App Router), TypeScript and
 
 ## Staging
 
-Every push to `main` or `claude/project-thread-q2i9ro` builds the site and publishes it to the `gh-pages` branch, served by GitHub Pages at https://faddzi.github.io/bth-global/ . Staging is marked `noindex` and shows a **DRAFT** tag on copy waiting for approval.
+Every push to `main` or `claude/project-thread-q2i9ro` builds the site and publishes it to the `gh-pages` branch, served by GitHub Pages at https://faddzi.github.io/bth-global/ . Staging is marked `noindex`.
 
 ## Products and photos
 

@@ -44,24 +44,6 @@ body {
   top: 1rem;
 }
 
-/* Staging only: marks draft copy awaiting client approval */
-[data-staging="1"] [data-draft] {
-  outline: 1px dashed #c2410c;
-  outline-offset: 4px;
-  position: relative;
-}
-[data-staging="1"] [data-draft]::after {
-  content: "DRAFT";
-  position: absolute;
-  top: -0.9rem;
-  right: 0;
-  font: 500 10px/1 var(--font-sans);
-  letter-spacing: 0.08em;
-  color: #fff;
-  background: #c2410c;
-  padding: 2px 4px;
-}
-
 /* Fabric swatch zoom: the one interactive highlight */
 .swatch img {
   transition: transform 0.35s ease;
