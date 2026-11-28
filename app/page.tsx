@@ -3,7 +3,7 @@ import Draft from "@/components/Draft";
 import HeroVideo from "@/components/HeroVideo";
 import Picture from "@/components/Picture";
 import Swatch from "@/components/Swatch";
-import { catalog, findProduct, getCategory, productCount, withBase } from "@/lib/catalog";
+import { catalog, findProduct, getCategory, withBase } from "@/lib/catalog";
 
 const featured = [
   ["apparel", "t-shirts-oversized"],
@@ -46,7 +46,6 @@ export default function Home() {
         </h2>
         <ul className="mt-8 grid grid-cols-2 gap-x-4 gap-y-8 md:mt-12 md:gap-x-6 lg:grid-cols-4 lg:gap-y-12">
           {catalog.map((c) => {
-            const n = productCount(c);
             return (
               <li key={c.slug}>
                 <Link href={`/products/${c.slug}/`} className="group block">
@@ -59,7 +58,6 @@ export default function Home() {
                     />
                   </div>
                   <h3 className="mt-3 font-display text-2xl font-semibold leading-tight group-hover:text-teal-deep md:text-[1.75rem]">{c.name}</h3>
-                  <p className="mt-0.5 text-[15px] text-muted">{n > 0 ? `${n} products` : "Range on request"}</p>
                 </Link>
               </li>
             );
