@@ -6,10 +6,10 @@ All from Pexels. Pexels licence: free for commercial use, no attribution require
 
 | Used for | File | Source |
 |---|---|---|
-| Home hero video and poster | `public/media/hero-weaving-*.mp4`, `hero-poster-*` | https://www.pexels.com/video/high-speed-textile-weaving-machine-in-action-30183333/ |
+| Home hero montage (`public/media/hero-montage-*.mp4`, `hero-poster-*`), 15 cuts, 33.6s loop, graded | Pexels videos 5419081 (yarn), 13923463 (loom), 5514239 (knit fabric), 4162842 (sewing), 8580881 (garment rack), 6764156 (denim), 14888408 (leather cutting), 5759073 (leather stitching), 5758667 (belt making), 8735228 (gift boxes), 12171874 (pottery), 9736771 (glazing), 9177401 (paint pour), 8251885 (paint mixing). Pages: https://www.pexels.com/video/<id>/ |
 | Home "About" image | `public/media/about-textile-rolls-*` | https://www.pexels.com/photo/rolled-textile-lot-in-shallow-photo-236748/ |
 
-Downloaded but not used yet (in `D:\bth global\stock`): Pexels videos 32244741, 32268481, 35469651 and photos 4452516, 4614202, 9824794.
+Downloaded but not used yet: `D:\bth global\stock` (weaving clips, photos) and `D:\bth global\stock\montage` (48 candidate clips).
 
 ## DRAFT copy awaiting approval
 

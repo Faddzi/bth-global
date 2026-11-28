@@ -20,7 +20,7 @@ export default function HeroVideo() {
   useEffect(() => {
     if (!canPlay || !ref.current) return;
     const v = ref.current;
-    const src = window.matchMedia("(min-width: 768px)").matches ? "/media/hero-weaving-1280.mp4" : "/media/hero-weaving-720.mp4";
+    const src = window.matchMedia("(min-width: 768px)").matches ? "/media/hero-montage-1280.mp4" : "/media/hero-montage-720.mp4";
     v.muted = true;
     v.src = withBase(src);
     v.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
@@ -37,7 +37,7 @@ export default function HeroVideo() {
   };
 
   const poster = (ext: string) =>
-    `${withBase("/media/hero-poster-720")}.${ext} 720w, ${withBase("/media/hero-poster-1280")}.${ext} 1280w, ${withBase("/media/hero-poster-1920")}.${ext} 1920w`;
+    `${withBase("/media/hero-poster-720")}.${ext} 720w, ${withBase("/media/hero-poster-1280")}.${ext} 1280w`;
 
   return (
     <>
