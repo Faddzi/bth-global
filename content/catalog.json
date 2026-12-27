@@ -2735,31 +2735,13 @@
       "srcLarge": "/img/leather-goods/leather-goods-cover-800",
       "width": 540,
       "height": 540,
-      "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMAAwAA4BaJQBOgMWR7avkxvvoAP7z+jGef0Apn86qhfYeVkBiFAtEWOKO8Xqpfn5ntIn+2ePMviVp5jQ32P1RMCuBM/whEanflrnJsAAAAA=="
+      "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAwAA4BaJQBOgBulD/4QuYAA/vQLyjJ3UuRXGwnj17KlzYRdpU+CEkGDXDeVE5CzC6JZDk3xVkJQcNK8wAAA"
     },
     "groups": [
       {
         "slug": "bags",
         "name": "Bags",
         "products": [
-          {
-            "slug": "bags-black-leather-laptop-bag",
-            "name": "Black Leather Laptop Bag",
-            "group": "bags",
-            "images": [
-              {
-                "src": "/img/leather-goods/bags-black-leather-laptop-bag-01-540",
-                "srcSmall": "/img/leather-goods/bags-black-leather-laptop-bag-01-320",
-                "srcLarge": "/img/leather-goods/bags-black-leather-laptop-bag-01-800",
-                "width": 540,
-                "height": 540,
-                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAQCdASoMAAwAA4BaJaQAAhZnhogA/vPQUikcFGSj5aBqTIdsHV8UOhna7kIxptt+ZXtjdquKlx1cVx6YEyriNAbGsxwAAAA="
-              }
-            ],
-            "source": [
-              "refined/leather-goods/bags/Black Leather Laptop Bag__1.jpg"
-            ]
-          },
           {
             "slug": "bags-carry-on-trolley-bag",
             "name": "Carry-On Trolley Bag",
@@ -2779,60 +2761,6 @@
             ]
           },
           {
-            "slug": "bags-grey-leather-laptop-bag",
-            "name": "Grey Leather Laptop Bag",
-            "group": "bags",
-            "images": [
-              {
-                "src": "/img/leather-goods/bags-grey-leather-laptop-bag-01-540",
-                "srcSmall": "/img/leather-goods/bags-grey-leather-laptop-bag-01-320",
-                "srcLarge": "/img/leather-goods/bags-grey-leather-laptop-bag-01-800",
-                "width": 540,
-                "height": 540,
-                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoMAAwAA4BaJaQATgAGjFPIwAAA/vZGsCmDZv0Yv75V3guXf1y4oD7b7pSHTV++XE+XlPhTf1EKdxjIzd1xCqbTpGiIAAAA"
-              }
-            ],
-            "source": [
-              "refined/leather-goods/bags/Grey Leather Laptop Bag__1.jpg"
-            ]
-          },
-          {
-            "slug": "bags-leather-backpack",
-            "name": "Leather Backpack",
-            "group": "bags",
-            "images": [
-              {
-                "src": "/img/leather-goods/bags-leather-backpack-01-540",
-                "srcSmall": "/img/leather-goods/bags-leather-backpack-01-320",
-                "srcLarge": "/img/leather-goods/bags-leather-backpack-01-800",
-                "width": 540,
-                "height": 540,
-                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMAAwAA4BaJQBOgMWR7avkxvvoAP7z+jGef0Apn86qhfYeVkBiFAtEWOKO8Xqpfn5ntIn+2ePMviVp5jQ32P1RMCuBM/whEanflrnJsAAAAA=="
-              }
-            ],
-            "source": [
-              "refined/leather-goods/bags/Leather Backpack__1.jpg"
-            ]
-          },
-          {
-            "slug": "bags-leather-backpacks",
-            "name": "Leather Backpacks",
-            "group": "bags",
-            "images": [
-              {
-                "src": "/img/leather-goods/bags-leather-backpacks-01-540",
-                "srcSmall": "/img/leather-goods/bags-leather-backpacks-01-320",
-                "srcLarge": "/img/leather-goods/bags-leather-backpacks-01-800",
-                "width": 540,
-                "height": 540,
-                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMAAwAA4BaJZwAAudCbSQgAAD+8oY+NpkJYxf37TPcmymZ1KZwI+Aar2BN02F4jjpr7E0rs9zjySz+9Ce+sqEsXsGOC0uQ969M4EAA"
-              }
-            ],
-            "source": [
-              "refined/leather-goods/bags/Leather Backpacks__1.jpg"
-            ]
-          },
-          {
             "slug": "bags-leather-duffle-bag",
             "name": "Leather Duffle Bag",
             "group": "bags",
@@ -2848,24 +2776,6 @@
             ],
             "source": [
               "refined/leather-goods/bags/Leather Duffle Bag__1.jpg"
-            ]
-          },
-          {
-            "slug": "bags-leather-messenger-bags",
-            "name": "Leather Messenger Bags",
-            "group": "bags",
-            "images": [
-              {
-                "src": "/img/leather-goods/bags-leather-messenger-bags-01-540",
-                "srcSmall": "/img/leather-goods/bags-leather-messenger-bags-01-320",
-                "srcLarge": "/img/leather-goods/bags-leather-messenger-bags-01-800",
-                "width": 540,
-                "height": 540,
-                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoMAAwAA4BaJZwAD4fwaWFRSFAA/vYXtTlb/xva93+V4hM7IUpqf8+JKPVsghe8oW509dbePsqCFAAA"
-              }
-            ],
-            "source": [
-              "refined/leather-goods/bags/Leather Messenger Bags__1.jpg"
             ]
           },
           {

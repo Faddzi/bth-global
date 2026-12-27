@@ -17,8 +17,8 @@ Downloaded but not used yet: `D:\bth global\stock` (weaving clips, photos) and `
 ## DRAFT copy awaiting approval
 
 Home
-- Hero headline: "Manufacturers and exporters of apparel, fabrics and leather goods"
-- Hero line: "Also belts, corporate gifts, trims and labels, ceramics and paints, for buyers around the world."
+- Hero headline: "Manufacturers & exporters" (option 1, picked by the person 2026-12-27)
+- Hero line: "Apparel, fabrics, leather goods and more."
 - Knitted fabrics intro: the list of knitted fabric names
 - About teaser: "BTH Global manufactures, exports and trades apparel, fabrics, belts, bags and leather goods, corporate gifts, trims and labels, ceramics and paints. We work with buyers around the world."
 - Enquiry band: "Send us the products, quantities and any reference images. You can enquire about one item or a full range."
@@ -50,7 +50,7 @@ Other categories
 
 Client photos for finished pages are cleaned before use and kept in `refined/<category>/<group>/<Name>__N.jpg` in the project folder (`__N` = Nth photo of the same product). Each one has its background replaced with an even #f4f2ee backdrop and a soft shadow, and is centred on a 1200px square. Printed labels on the Italian reversible photos are removed, and so is the NOAH maker's stamp on the formal belts (copied leather or inpainting).
 
-Left out (belts): blurry or cluttered shots on blue tarp, shots with a hand or person, a framed collage, a belt with a cK logo, green-backdrop shots with text over the belts, and close-ups that couldn't be cut out cleanly. Left out (leather goods): a handbag with a designer logo plate, a laptop bag held by a hand, a cluttered wallet shot, two shots that couldn't be cut out cleanly, clutch fronts with a branded clasp and NOAH text, and a wallet with a NOAH card inside. Left out (other categories): casual socks with a brand name, the printed "Bag" tote, the ID holder with text, the woven label with brand text, and the 225px trims image. Fabrics are cropped and kept as close-ups; the Giza fabric is cropped above its printed selvedge. Brand names (Crocodile, Samsonite, NOAH) were removed from the bags and wallets used. Never used anywhere: a handwritten accounts page, a supplier invoice and a gym equipment quotation found in `photos/randoms`.
+Left out (belts): blurry or cluttered shots on blue tarp, shots with a hand or person, a framed collage, a belt with a cK logo, green-backdrop shots with text over the belts, and close-ups that couldn't be cut out cleanly. Left out (leather goods): a handbag with a designer logo plate, a laptop bag held by a hand, a cluttered wallet shot, two shots that couldn't be cut out cleanly, clutch fronts with a branded clasp and NOAH text, and a wallet with a NOAH card inside. Left out (other categories): casual socks with a brand name, the printed "Bag" tote, the ID holder with text, the woven label with brand text, and the 225px trims image. Fabrics are cropped and kept as close-ups; the Giza fabric is cropped above its printed selvedge. Brand names (Crocodile, Samsonite, NOAH) were removed from the bags and wallets used. On 2026-12-27 the five bags whose originals carried Samsonite or Crocodile (Leather Backpack, Leather Backpacks, Leather Messenger Bags, Black and Grey Leather Laptop Bags) were hidden; see `hidden` in scripts/catalog.config.mjs. Never used anywhere: a handwritten accounts page, a supplier invoice and a gym equipment quotation found in `photos/randoms`.
 
 ## Placeholders and gaps
 

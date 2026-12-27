@@ -29,10 +29,10 @@ export default function Home() {
         <div className="absolute inset-0 bg-[rgba(20,25,28,0.5)]" aria-hidden="true" />
         <div className="relative mx-auto w-full max-w-[1440px] px-4 pb-14 pt-32 md:px-8 md:pb-20">
           <h1 className="max-w-4xl font-display text-[2.6rem] font-semibold leading-[1.02] text-white sm:text-6xl lg:text-[5.25rem]">
-            <Draft>Manufacturers and exporters of apparel, fabrics and leather goods</Draft>
+            <Draft>Manufacturers &amp; exporters</Draft>
           </h1>
           <p className="mt-5 max-w-xl text-lg text-white/85 md:text-xl">
-            <Draft>Also belts, corporate gifts, trims and labels, ceramics and paints, for buyers around the world.</Draft>
+            <Draft>Apparel, fabrics, leather goods and more.</Draft>
           </p>
           <Link href="/contact/" className="mt-8 inline-block bg-white px-7 py-4 text-base font-medium text-ink hover:bg-sand">
             Send an enquiry

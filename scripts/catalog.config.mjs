@@ -44,7 +44,7 @@ export const categories = [
   {
     slug: "leather-goods",
     name: "Bags & leather goods",
-    cover: "refined/leather-goods/bags/Leather Backpack__1.jpg",
+    cover: "refined/leather-goods/bags/Tan Leather Laptop Bag__1.jpg",
     groups: [
       { slug: "bags", name: "Bags", dir: "refined/leather-goods/bags" },
       { slug: "wallets", name: "Men's wallets", dir: "refined/leather-goods/wallets" },
@@ -96,4 +96,14 @@ export const fix = {
 // Files left out, with the reason (see docs/LOG.md).
 export const skip = {
   "home page/belts/trims & labels/images.jpg": "225px with a generic file name; too small to use",
+};
+
+// Hidden for now: the original photos carried another company's brand name (Samsonite, Crocodile),
+// which was edited out. Files are kept; delete a line here and re-run `npm run images` to restore.
+export const hidden = {
+  "refined/leather-goods/bags/Leather Backpack__1.jpg": "Samsonite logo in the original photo",
+  "refined/leather-goods/bags/Leather Backpacks__1.jpg": "Crocodile logo in the original photo",
+  "refined/leather-goods/bags/Black Leather Laptop Bag__1.jpg": "Crocodile logo in the original photo",
+  "refined/leather-goods/bags/Grey Leather Laptop Bag__1.jpg": "Crocodile logo in the original photo",
+  "refined/leather-goods/bags/Leather Messenger Bags__1.jpg": "Crocodile logo in the original photo",
 };

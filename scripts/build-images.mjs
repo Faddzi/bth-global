@@ -5,7 +5,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
-import { categories, fix, skip } from "./catalog.config.mjs";
+import { categories, fix, skip, hidden } from "./catalog.config.mjs";
 
 const SOURCE = process.env.SOURCE_DIR || "/mnt/project-files/bth global";
 const OUT = "public/img";
@@ -61,7 +61,7 @@ async function main() {
       const products = new Map();
       for (const f of files) {
         const rel = `${g.dir}/${f}`;
-        if (skip[rel]) continue;
+        if (skip[rel] || hidden[rel]) continue;
         const name = productName(f);
         const slug = `${g.slug === cat.slug ? "" : g.slug + "-"}${slugify(name)}`;
         if (!products.has(slug)) products.set(slug, { slug, name, group: g.slug, images: [], source: [] });
