@@ -3,5 +3,5 @@
 // 'from' must be a mailbox that exists on bthglobalindia.com, or Hostinger rejects the mail.
 return [
     'to'   => 'bthglobalindia@gmail.com',
-    'from' => 'website@bthglobalindia.com',
+    'from' => 'MAILBOX@bthglobalindia.com', // real file: project files, website/deploy/enquiry-config.php
 ];

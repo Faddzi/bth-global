@@ -54,7 +54,7 @@ Left out (belts): blurry or cluttered shots on blue tarp, shots with a hand or p
 
 ## Placeholders and gaps
 
-- Enquiry form recipient: bthglobalindia@gmail.com (client, 2026-12-27). Config file ready in `deploy/enquiry-config.php`. `public/enquiry.php` reads `enquiry-config.php` from the folder above public_html on Hostinger (`<?php return ['to' => '...', 'from' => 'website@bthglobalindia.com'];`). The `from` mailbox must exist on the domain. On the GitHub staging site the form shows a "preview can't send" message instead of posting.
+- Enquiry form recipient: bthglobalindia@gmail.com (client, 2026-12-27). Config file ready in `deploy/enquiry-config.php`. `public/enquiry.php` reads `enquiry-config.php` from the folder above public_html on Hostinger . The `from` mailbox is an existing mailbox on the domain chosen by the client (2026-12-27); the filled-in file is kept in the project files at `website/deploy/enquiry-config.php`, not in this public repo. On the GitHub staging site the form shows a "preview can't send" message instead of posting.
 
 - Phone, WhatsApp, email, address, social links: not supplied. The site uses the enquiry form only; the mobile bar shows "Send an enquiry" until numbers are confirmed.
 - Ceramics and paints: one cover photo each, no products ("Range on request").
