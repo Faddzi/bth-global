@@ -8,6 +8,20 @@ export default function Header() {
   const [menu, setMenu] = useState(false); // desktop products menu
   const [drawer, setDrawer] = useState(false); // mobile drawer
   const menuRef = useRef<HTMLDivElement>(null);
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const lastPointer = useRef("");
+
+  // Desktop: the menu opens on hover too. A short delay lets the pointer
+  // cross the gap between the button and the panel without it closing.
+  const hoverOpen = (e: React.PointerEvent) => {
+    if (e.pointerType !== "mouse") return;
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    setMenu(true);
+  };
+  const hoverClose = (e: React.PointerEvent) => {
+    if (e.pointerType !== "mouse") return;
+    closeTimer.current = setTimeout(() => setMenu(false), 250);
+  };
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -39,12 +53,18 @@ export default function Header() {
         </Link>
 
         <nav aria-label="Main" className="hidden items-center gap-8 lg:flex">
-          <div ref={menuRef} className="relative">
+          <div ref={menuRef} className="relative" onPointerEnter={hoverOpen} onPointerLeave={hoverClose}>
             <button
               type="button"
               aria-expanded={menu}
               aria-controls="products-menu"
-              onClick={() => setMenu((v) => !v)}
+              onPointerDown={(e) => (lastPointer.current = e.pointerType)}
+              onClick={() => {
+                // With a mouse, hover already opened it, so a click keeps it open.
+                if (lastPointer.current === "mouse") setMenu(true);
+                else setMenu((v) => !v);
+                lastPointer.current = "";
+              }}
               className="flex items-center gap-1.5 py-2 text-[15px] font-medium text-ink hover:text-teal-deep"
             >
               Products
