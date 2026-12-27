@@ -16,6 +16,11 @@ const intro: Record<string, { title: string; description: string; lead: string }
     description: "Italian reversible, formal and casual leather belts, women's belts and elastic, nylon and PU belts from BTH Global.",
     lead: "Italian reversible, formal and casual leather belts, women's belts and non-leather belts in elastic, nylon and PU.",
   },
+  "leather-goods": {
+    title: "Leather bags, wallets and jackets",
+    description: "Leather backpacks, laptop and messenger bags, duffles, men's and women's wallets and jackets from BTH Global.",
+    lead: "Leather backpacks, laptop and messenger bags, duffles and travel bags, men's and women's wallets, and jackets.",
+  },
 };
 
 type Params = { params: Promise<{ category: string }> };

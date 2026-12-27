@@ -35,11 +35,15 @@ Belts
 - Product page line: "Tell us the quantity, sizes and colours you need, and we will come back to you with details and pricing."
 - Formal and casual belt names are descriptive (colour, finish), written from the photos. Italian reversible names come from the client's files.
 
+Bags & leather goods
+- Intro: "Leather backpacks, laptop and messenger bags, duffles and travel bags, men's and women's wallets, and jackets."
+- Product names are descriptive, written from the photos.
+
 ## Cleaned-up client photos (refined/)
 
 Client photos for finished pages are cleaned before use and kept in `refined/<category>/<group>/<Name>__N.jpg` in the project folder (`__N` = Nth photo of the same product). Each one has its background replaced with an even #f4f2ee backdrop and a soft shadow, and is centred on a 1200px square. Printed labels on the Italian reversible photos are removed, and so is the NOAH maker's stamp on the formal belts (copied leather or inpainting).
 
-Left out (belts): blurry or cluttered shots on blue tarp, shots with a hand or person, a framed collage, a belt with a cK logo, green-backdrop shots with text over the belts, and close-ups that couldn't be cut out cleanly. Never used anywhere: a handwritten accounts page, a supplier invoice and a gym equipment quotation found in `photos/randoms`.
+Left out (belts): blurry or cluttered shots on blue tarp, shots with a hand or person, a framed collage, a belt with a cK logo, green-backdrop shots with text over the belts, and close-ups that couldn't be cut out cleanly. Left out (leather goods): a handbag with a designer logo plate, a laptop bag held by a hand, a cluttered wallet shot, two shots that couldn't be cut out cleanly, clutch fronts with a branded clasp and NOAH text, and a wallet with a NOAH card inside. Brand names (Crocodile, Samsonite, NOAH) were removed from the bags and wallets used. Never used anywhere: a handwritten accounts page, a supplier invoice and a gym equipment quotation found in `photos/randoms`.
 
 ## Placeholders and gaps
 

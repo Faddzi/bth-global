@@ -44,11 +44,12 @@ export const categories = [
   {
     slug: "leather-goods",
     name: "Bags & leather goods",
-    cover: "home page/belts/bags/backpacks.webp",
+    cover: "refined/leather-goods/bags/Leather Backpack__1.jpg",
     groups: [
-      { slug: "bags", name: "Bags", dir: "home page/belts/bags" },
-      { slug: "wallets", name: "Wallets", dir: "home page/belts/wallet" },
-      { slug: "jackets", name: "Jackets", dir: "home page/belts/jackets" },
+      { slug: "bags", name: "Bags", dir: "refined/leather-goods/bags" },
+      { slug: "wallets", name: "Men's wallets", dir: "refined/leather-goods/wallets" },
+      { slug: "womens-wallets", name: "Women's wallets", dir: "refined/leather-goods/womens-wallets" },
+      { slug: "jackets", name: "Jackets", dir: "refined/leather-goods/jackets" },
     ],
   },
   {

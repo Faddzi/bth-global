@@ -2714,9 +2714,10 @@
     "cover": {
       "src": "/img/leather-goods/leather-goods-cover-540",
       "srcSmall": "/img/leather-goods/leather-goods-cover-320",
+      "srcLarge": "/img/leather-goods/leather-goods-cover-800",
       "width": 540,
       "height": 540,
-      "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoMAAwAA4BaJQBYdhPTl2lyAAD+914Qj/SpML2ayOidtNV1lP/lQXO79fnSqV9LcAK64Wh/lJSsbldrbzF4Q3DiL6Zjzr76Q2k4QT/LUbybAAAA"
+      "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMAAwAA4BaJQBOgMWR7avkxvvoAP7z+jGef0Apn86qhfYeVkBiFAtEWOKO8Xqpfn5ntIn+2ePMviVp5jQ32P1RMCuBM/whEanflrnJsAAAAA=="
     },
     "groups": [
       {
@@ -2724,128 +2725,411 @@
         "name": "Bags",
         "products": [
           {
-            "slug": "bags-backpacks",
-            "name": "Backpacks",
+            "slug": "bags-black-leather-laptop-bag",
+            "name": "Black Leather Laptop Bag",
             "group": "bags",
             "images": [
               {
-                "src": "/img/leather-goods/bags-backpacks-01-540",
-                "srcSmall": "/img/leather-goods/bags-backpacks-01-320",
+                "src": "/img/leather-goods/bags-black-leather-laptop-bag-01-540",
+                "srcSmall": "/img/leather-goods/bags-black-leather-laptop-bag-01-320",
+                "srcLarge": "/img/leather-goods/bags-black-leather-laptop-bag-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoMAAwAA4BaJQBYdhPTl2lyAAD+914Qj/SpML2ayOidtNV1lP/lQXO79fnSqV9LcAK64Wh/lJSsbldrbzF4Q3DiL6Zjzr76Q2k4QT/LUbybAAAA"
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAQCdASoMAAwAA4BaJaQAAhZnhogA/vPQUikcFGSj5aBqTIdsHV8UOhna7kIxptt+ZXtjdquKlx1cVx6YEyriNAbGsxwAAAA="
               }
             ],
             "source": [
-              "home page/belts/bags/backpacks.webp"
+              "refined/leather-goods/bags/Black Leather Laptop Bag__1.jpg"
             ]
           },
           {
-            "slug": "bags-carry-on",
-            "name": "Carry-on",
+            "slug": "bags-carry-on-trolley-bag",
+            "name": "Carry-On Trolley Bag",
             "group": "bags",
             "images": [
               {
-                "src": "/img/leather-goods/bags-carry-on-01-540",
-                "srcSmall": "/img/leather-goods/bags-carry-on-01-320",
+                "src": "/img/leather-goods/bags-carry-on-trolley-bag-01-540",
+                "srcSmall": "/img/leather-goods/bags-carry-on-trolley-bag-01-320",
+                "srcLarge": "/img/leather-goods/bags-carry-on-trolley-bag-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoMAAwAA4BaJQBOj+ACuOn02F8CwAD++LpoE2uch4tPiW6rZRiQEhXQ7hRTefUJJv7KsE7jTagTw4fnfmKExw0NgOr7fAAA"
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoMAAwAA4BaJYgCdADcQ+j8xQFQAP73ESxY3jUOTXdtTzEG9W9m1itPt6CUkTLMKzU+23tIyZNdhewAB8+B23h3hHz0taCyXfoq9gAA"
               }
             ],
             "source": [
-              "home page/belts/bags/Carry-on.webp"
+              "refined/leather-goods/bags/Carry-On Trolley Bag__1.jpg"
             ]
           },
           {
-            "slug": "bags-crossbody",
-            "name": "Crossbody",
+            "slug": "bags-grey-leather-laptop-bag",
+            "name": "Grey Leather Laptop Bag",
             "group": "bags",
             "images": [
               {
-                "src": "/img/leather-goods/bags-crossbody-01-540",
-                "srcSmall": "/img/leather-goods/bags-crossbody-01-320",
+                "src": "/img/leather-goods/bags-grey-leather-laptop-bag-01-540",
+                "srcSmall": "/img/leather-goods/bags-grey-leather-laptop-bag-01-320",
+                "srcLarge": "/img/leather-goods/bags-grey-leather-laptop-bag-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoMAAwAA4BaJZgCdIExGAd8WhfAAAD++LBVV7jSXiHE+9Lly/1RbPPOpv8Zfd8kyH2FjnBMix4kgeg8jAbl2z4AAAA="
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoMAAwAA4BaJaQATgAGjFPIwAAA/vZGsCmDZv0Yv75V3guXf1y4oD7b7pSHTV++XE+XlPhTf1EKdxjIzd1xCqbTpGiIAAAA"
               }
             ],
             "source": [
-              "home page/belts/bags/crossbody.webp"
+              "refined/leather-goods/bags/Grey Leather Laptop Bag__1.jpg"
             ]
           },
           {
-            "slug": "bags-duffle",
-            "name": "Duffle",
+            "slug": "bags-leather-backpack",
+            "name": "Leather Backpack",
             "group": "bags",
             "images": [
               {
-                "src": "/img/leather-goods/bags-duffle-01-540",
-                "srcSmall": "/img/leather-goods/bags-duffle-01-320",
+                "src": "/img/leather-goods/bags-leather-backpack-01-540",
+                "srcSmall": "/img/leather-goods/bags-leather-backpack-01-320",
+                "srcLarge": "/img/leather-goods/bags-leather-backpack-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJaQAD4Ntayo129AAAP74umhld0wsSR+X/ufUXTXoUQ/bjk0aWEMRsETdxvuH7QP9t0qC8Ti1VlE5dGKdukQwAAA="
+                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMAAwAA4BaJQBOgMWR7avkxvvoAP7z+jGef0Apn86qhfYeVkBiFAtEWOKO8Xqpfn5ntIn+2ePMviVp5jQ32P1RMCuBM/whEanflrnJsAAAAA=="
               }
             ],
             "source": [
-              "home page/belts/bags/duffle.webp"
+              "refined/leather-goods/bags/Leather Backpack__1.jpg"
             ]
           },
           {
-            "slug": "bags-purse",
-            "name": "Purse",
+            "slug": "bags-leather-backpacks",
+            "name": "Leather Backpacks",
             "group": "bags",
             "images": [
               {
-                "src": "/img/leather-goods/bags-purse-01-540",
-                "srcSmall": "/img/leather-goods/bags-purse-01-320",
+                "src": "/img/leather-goods/bags-leather-backpacks-01-540",
+                "srcSmall": "/img/leather-goods/bags-leather-backpacks-01-320",
+                "srcLarge": "/img/leather-goods/bags-leather-backpacks-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAudvOu4UwAD+9mgy+T9muIFiUx7i8Rybh0je3a38L4SXL9X3ckRc07VLWJ91P2vQAAA="
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMAAwAA4BaJZwAAudCbSQgAAD+8oY+NpkJYxf37TPcmymZ1KZwI+Aar2BN02F4jjpr7E0rs9zjySz+9Ce+sqEsXsGOC0uQ969M4EAA"
               }
             ],
             "source": [
-              "home page/belts/bags/purse.webp"
+              "refined/leather-goods/bags/Leather Backpacks__1.jpg"
             ]
           },
           {
-            "slug": "bags-sling",
-            "name": "Sling",
+            "slug": "bags-leather-duffle-bag",
+            "name": "Leather Duffle Bag",
             "group": "bags",
             "images": [
               {
-                "src": "/img/leather-goods/bags-sling-01-540",
-                "srcSmall": "/img/leather-goods/bags-sling-01-320",
+                "src": "/img/leather-goods/bags-leather-duffle-bag-01-540",
+                "srcSmall": "/img/leather-goods/bags-leather-duffle-bag-01-320",
+                "srcLarge": "/img/leather-goods/bags-leather-duffle-bag-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoMAAwAA4BaJZQAAuddOZ26AAD++BMVpKWdcCRGBajGpglocgV3lN8eIV1wH4AA"
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJaQATgAH3C+WUAAA/vcPsiQqt+QYvpRM52HlyTVRuWhPfR45VhUPMFJrwyvHunVOSSJCjV6qVb2hFbYTAp08atWESBAA"
               }
             ],
             "source": [
-              "home page/belts/bags/sling.webp"
+              "refined/leather-goods/bags/Leather Duffle Bag__1.jpg"
+            ]
+          },
+          {
+            "slug": "bags-leather-messenger-bags",
+            "name": "Leather Messenger Bags",
+            "group": "bags",
+            "images": [
+              {
+                "src": "/img/leather-goods/bags-leather-messenger-bags-01-540",
+                "srcSmall": "/img/leather-goods/bags-leather-messenger-bags-01-320",
+                "srcLarge": "/img/leather-goods/bags-leather-messenger-bags-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoMAAwAA4BaJZwAD4fwaWFRSFAA/vYXtTlb/xva93+V4hM7IUpqf8+JKPVsghe8oW509dbePsqCFAAA"
+              }
+            ],
+            "source": [
+              "refined/leather-goods/bags/Leather Messenger Bags__1.jpg"
+            ]
+          },
+          {
+            "slug": "bags-leather-waist-bag",
+            "name": "Leather Waist Bag",
+            "group": "bags",
+            "images": [
+              {
+                "src": "/img/leather-goods/bags-leather-waist-bag-01-540",
+                "srcSmall": "/img/leather-goods/bags-leather-waist-bag-01-320",
+                "srcLarge": "/img/leather-goods/bags-leather-waist-bag-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoMAAwAA4BaJZACdAEM+4CGAP72RrAjzrKVeA0rrYG1u3QXpfBcDc0Jf90ZADHtYYe1+6PpWieeWsobLSlEilleJAAAAA=="
+              }
+            ],
+            "source": [
+              "refined/leather-goods/bags/Leather Waist Bag__1.jpg"
+            ]
+          },
+          {
+            "slug": "bags-sling-bag",
+            "name": "Sling Bag",
+            "group": "bags",
+            "images": [
+              {
+                "src": "/img/leather-goods/bags-sling-bag-01-540",
+                "srcSmall": "/img/leather-goods/bags-sling-bag-01-320",
+                "srcLarge": "/img/leather-goods/bags-sling-bag-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoMAAwAA4BaJQBOgCFryuxiAAD+9xDp7EAp84abZRdCnP+0iDutk82prbEm/LvqDduUgAAA"
+              }
+            ],
+            "source": [
+              "refined/leather-goods/bags/Sling Bag__1.jpg"
+            ]
+          },
+          {
+            "slug": "bags-tan-leather-laptop-bag",
+            "name": "Tan Leather Laptop Bag",
+            "group": "bags",
+            "images": [
+              {
+                "src": "/img/leather-goods/bags-tan-leather-laptop-bag-01-540",
+                "srcSmall": "/img/leather-goods/bags-tan-leather-laptop-bag-01-320",
+                "srcLarge": "/img/leather-goods/bags-tan-leather-laptop-bag-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAwAA4BaJQBOgBulD/4QuYAA/vQLyjJ3UuRXGwnj17KlzYRdpU+CEkGDXDeVE5CzC6JZDk3xVkJQcNK8wAAA"
+              }
+            ],
+            "source": [
+              "refined/leather-goods/bags/Tan Leather Laptop Bag__1.jpg"
             ]
           }
         ]
       },
       {
         "slug": "wallets",
-        "name": "Wallets",
+        "name": "Men's wallets",
         "products": [
           {
-            "slug": "wallets-wallet",
-            "name": "Wallet",
+            "slug": "wallets-assorted-leather-wallets",
+            "name": "Assorted Leather Wallets",
             "group": "wallets",
             "images": [
               {
-                "src": "/img/leather-goods/wallets-wallet-01-540",
-                "srcSmall": "/img/leather-goods/wallets-wallet-01-320",
+                "src": "/img/leather-goods/wallets-assorted-leather-wallets-01-540",
+                "srcSmall": "/img/leather-goods/wallets-assorted-leather-wallets-01-320",
+                "srcLarge": "/img/leather-goods/wallets-assorted-leather-wallets-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoMAAwAA4BaJZQC7AYpluKAN8vkAAD+8LOdjcnCjP86PJWCTqYP3ZNNFkwa1DAc1QvdSFtfPHfquiz/IsEVjfy2DivF+GB8AAA="
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMAAwAA4BaJZQC7AEN0QbfIAD+2HdFhxb88B+X9GpyyaNFHyWLdGgbHGf4TmeLKBWBguJEpktlujFTGtlzkos6hytXjq2BfuEQAA=="
               }
             ],
             "source": [
-              "home page/belts/wallet/money.webp"
+              "refined/leather-goods/wallets/Assorted Leather Wallets__1.jpg"
+            ]
+          },
+          {
+            "slug": "wallets-brown-leather-organiser-wallet",
+            "name": "Brown Leather Organiser Wallet",
+            "group": "wallets",
+            "images": [
+              {
+                "src": "/img/leather-goods/wallets-brown-leather-organiser-wallet-01-540",
+                "srcSmall": "/img/leather-goods/wallets-brown-leather-organiser-wallet-01-320",
+                "srcLarge": "/img/leather-goods/wallets-brown-leather-organiser-wallet-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoMAAwAA4BaJZQCdAERHsUBdhQAAP64WUQTcvr2IfUv7sHAtuQct3UnJ3/ZtKjckPT0R+Za3RuyFNfsxLAAAA=="
+              },
+              {
+                "src": "/img/leather-goods/wallets-brown-leather-organiser-wallet-02-540",
+                "srcSmall": "/img/leather-goods/wallets-brown-leather-organiser-wallet-02-320",
+                "srcLarge": "/img/leather-goods/wallets-brown-leather-organiser-wallet-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAwAA4BaJZQCdAELz4Q7mAAA/th8UuSZON4pK8p6m48jeMeZKvg8TVM6fWQsr1WcNvW26oo1IUqfQHvDYAAA"
+              }
+            ],
+            "source": [
+              "refined/leather-goods/wallets/Brown Leather Organiser Wallet__1.jpg",
+              "refined/leather-goods/wallets/Brown Leather Organiser Wallet__2.jpg"
+            ]
+          },
+          {
+            "slug": "wallets-dark-brown-leather-organiser-wallet",
+            "name": "Dark Brown Leather Organiser Wallet",
+            "group": "wallets",
+            "images": [
+              {
+                "src": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-01-540",
+                "srcSmall": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-01-320",
+                "srcLarge": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAtz3cUzHgAD+uFlEE3L5hjuFyGzcDn/PtgUQmHZ/N4lYe+jrnUUSoPw78V5e/OyrbAA="
+              },
+              {
+                "src": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-02-540",
+                "srcSmall": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-02-320",
+                "srcLarge": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoMAAwAA4BaJZwAAtz3cVTsAP7KusbkHUPkoDdCMfBnbTR2L4ipaMEMTIXM0sie103PjB2NSsypNatsAAA="
+              }
+            ],
+            "source": [
+              "refined/leather-goods/wallets/Dark Brown Leather Organiser Wallet__1.jpg",
+              "refined/leather-goods/wallets/Dark Brown Leather Organiser Wallet__2.jpg"
+            ]
+          },
+          {
+            "slug": "wallets-leather-bifold-wallets",
+            "name": "Leather Bifold Wallets",
+            "group": "wallets",
+            "images": [
+              {
+                "src": "/img/leather-goods/wallets-leather-bifold-wallets-01-540",
+                "srcSmall": "/img/leather-goods/wallets-leather-bifold-wallets-01-320",
+                "srcLarge": "/img/leather-goods/wallets-leather-bifold-wallets-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJYwCsAEfUo3bCoAA/vP53dEorTINkFj6SMf8Utd6bgtPEAf9I5PaAc5ejdHvZ/HWGONcFlY/qCwDAAA="
+              }
+            ],
+            "source": [
+              "refined/leather-goods/wallets/Leather Bifold Wallets__1.jpg"
+            ]
+          },
+          {
+            "slug": "wallets-money-clip-card-wallet",
+            "name": "Money Clip Card Wallet",
+            "group": "wallets",
+            "images": [
+              {
+                "src": "/img/leather-goods/wallets-money-clip-card-wallet-01-540",
+                "srcSmall": "/img/leather-goods/wallets-money-clip-card-wallet-01-320",
+                "srcLarge": "/img/leather-goods/wallets-money-clip-card-wallet-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMAAwAA4BaJZQCw82gDYuqDAwuAP7YchbY63ahl4711sdaCdUq/j1BiZYF3NvG8sueXbLqtjM4uDvulha6m4Wn95HjCiqES+YLATpaQWkcIAAA"
+              }
+            ],
+            "source": [
+              "refined/leather-goods/wallets/Money Clip Card Wallet__1.jpg"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "womens-wallets",
+        "name": "Women's wallets",
+        "products": [
+          {
+            "slug": "womens-wallets-cream-croc-clutch-wallet",
+            "name": "Cream Croc Clutch Wallet",
+            "group": "womens-wallets",
+            "images": [
+              {
+                "src": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-01-540",
+                "srcSmall": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-01-320",
+                "srcLarge": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZQAAujcZxKywAD+9QTXD+5AJVzUHHnJy/36Cj1hrStkQfo9vp0P4AA="
+              },
+              {
+                "src": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-02-540",
+                "srcSmall": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-02-320",
+                "srcLarge": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoMAAwAA4BaJZQAAudZiLigAP7yO2D+xA5yxHATA+GFp9tPivPXuVTQH56Lxt+ZJbjKnP2zMCQvPdXfgAA="
+              }
+            ],
+            "source": [
+              "refined/leather-goods/womens-wallets/Cream Croc Clutch Wallet__1.jpg",
+              "refined/leather-goods/womens-wallets/Cream Croc Clutch Wallet__2.jpg"
+            ]
+          },
+          {
+            "slug": "womens-wallets-floral-print-wallet",
+            "name": "Floral Print Wallet",
+            "group": "womens-wallets",
+            "images": [
+              {
+                "src": "/img/leather-goods/womens-wallets-floral-print-wallet-01-540",
+                "srcSmall": "/img/leather-goods/womens-wallets-floral-print-wallet-01-320",
+                "srcLarge": "/img/leather-goods/womens-wallets-floral-print-wallet-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoMAAwAA4BaJZQCw7EMkHaqYAD+89BR/MvRY1FN2UlX3cNs8cfTAjZaYFct+P/EbPC+equot7GZQAQTUoMkbyBKkAA="
+              },
+              {
+                "src": "/img/leather-goods/womens-wallets-floral-print-wallet-02-540",
+                "srcSmall": "/img/leather-goods/womens-wallets-floral-print-wallet-02-320",
+                "srcLarge": "/img/leather-goods/womens-wallets-floral-print-wallet-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMAAwAA4BaJQBOgCGvKuWgAAD+9SMLtNIJXPqKK4h4d1h76nKRFeUUoJWuIcrfKVaqiuYtz6AfsOaECxmfuDDwKAFDqYaODAAAAA=="
+              }
+            ],
+            "source": [
+              "refined/leather-goods/womens-wallets/Floral Print Wallet__1.jpg",
+              "refined/leather-goods/womens-wallets/Floral Print Wallet__2.jpg"
+            ]
+          },
+          {
+            "slug": "womens-wallets-purple-croc-clutch-wallet",
+            "name": "Purple Croc Clutch Wallet",
+            "group": "womens-wallets",
+            "images": [
+              {
+                "src": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-01-540",
+                "srcSmall": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-01-320",
+                "srcLarge": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoMAAwAA4BaJZwAAudV87/AAP7wj5sIpiNYCOlrR5+IgOvpVipI/g7nwU6/0SvWZ3BsPVUCONDNY4AA"
+              },
+              {
+                "src": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-02-540",
+                "srcSmall": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-02-320",
+                "srcLarge": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJZwAAusomlyfQAAA/sqekxZL0IkAdxVVzK0p+/HvZjD5hH9OlIbn6qn4+iUCxb9fQSPTriGaBRQAAAA="
+              }
+            ],
+            "source": [
+              "refined/leather-goods/womens-wallets/Purple Croc Clutch Wallet__1.jpg",
+              "refined/leather-goods/womens-wallets/Purple Croc Clutch Wallet__2.jpg"
+            ]
+          },
+          {
+            "slug": "womens-wallets-red-croc-clutch-wallet",
+            "name": "Red Croc Clutch Wallet",
+            "group": "womens-wallets",
+            "images": [
+              {
+                "src": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-01-540",
+                "srcSmall": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-01-320",
+                "srcLarge": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJYgCdAEO/Juw4QAA/vI+Lz8zxFBKdbK7QvenJgrW66bWKRcNHtv/tQO9JYwqZ3oq05HJnf14UspgAAA="
+              },
+              {
+                "src": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-02-540",
+                "srcSmall": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-02-320",
+                "srcLarge": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoMAAwAA4BaJaACdAEO/IshXjaAAP7KnoFpw0rQhS/T3SaBTxO4Rh3tFuwtyql6Pz4hpt/NFLRAzQoiNIxS+be79C8HMsgA"
+              }
+            ],
+            "source": [
+              "refined/leather-goods/womens-wallets/Red Croc Clutch Wallet__1.jpg",
+              "refined/leather-goods/womens-wallets/Red Croc Clutch Wallet__2.jpg"
             ]
           }
         ]
@@ -2855,37 +3139,39 @@
         "name": "Jackets",
         "products": [
           {
-            "slug": "jackets-jacket",
-            "name": "Jacket",
+            "slug": "jackets-leather-jacket",
+            "name": "Leather Jacket",
             "group": "jackets",
             "images": [
               {
-                "src": "/img/leather-goods/jackets-jacket-01-540",
-                "srcSmall": "/img/leather-goods/jackets-jacket-01-320",
+                "src": "/img/leather-goods/jackets-leather-jacket-01-540",
+                "srcSmall": "/img/leather-goods/jackets-leather-jacket-01-320",
+                "srcLarge": "/img/leather-goods/jackets-leather-jacket-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABQAgCdASoMAAwAA4BaJaQAD43xfEdpmUlZCAAA/vZqVAYaC0nTx2geLWmuoSSZ/N69uQVXTekPpNua/P1jjzRPRRjYg7SW10xC+nZvwAAAAA=="
+                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoMAAwAA4BaJaQAD4xxeiHRdvlQAP7wr51t5gec8CNHUf5uPBGBF5N7rbnAIByKG80+77csrPseCDnZvv2AlmC6lX8mFSeDn/SMYld1lMOzWYUCAAA="
               }
             ],
             "source": [
-              "home page/belts/jackets/jacket.webp"
+              "refined/leather-goods/jackets/Leather Jacket__1.jpg"
             ]
           },
           {
-            "slug": "jackets-sport",
-            "name": "Sport",
+            "slug": "jackets-sport-jacket",
+            "name": "Sport Jacket",
             "group": "jackets",
             "images": [
               {
-                "src": "/img/leather-goods/jackets-sport-01-540",
-                "srcSmall": "/img/leather-goods/jackets-sport-01-320",
+                "src": "/img/leather-goods/jackets-sport-jacket-01-540",
+                "srcSmall": "/img/leather-goods/jackets-sport-jacket-01-320",
+                "srcLarge": "/img/leather-goods/jackets-sport-jacket-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoMAAwAA4BaJZwAAn/6zgZ24AD++BnngA+yPstaakey8Z6r25L+QwQs98JOdbj07gvC+XIIwSVhD3nqNRjqK/1UsAAAAA=="
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMAAwAA4BaJZwAAsf+++1J6AD+9kazHK4JNpwrZowliyWkG/wlIT/JKqMSbvXLavH7baGgmOQEWjsiQSpAVlmt7vVIQAAA"
               }
             ],
             "source": [
-              "home page/belts/jackets/sport.webp"
+              "refined/leather-goods/jackets/Sport Jacket__1.jpg"
             ]
           }
         ]
