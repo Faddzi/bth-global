@@ -61,16 +61,23 @@ Each page targets one group, so no two pages compete for the same query. Product
   - Product page: performance 94.
   - SEO 100 and accessibility 99 to 100 on all pages tested.
 
+### Added on 27 December 2026 (second pass)
+
+- 301 redirects in .htaccess for common old WordPress addresses (about-us, contact-us, privacy-policy, shop, product and product-category pages mapped to the matching category by keyword), 410 Gone for wp-admin, wp-content, feeds and xmlrpc. Tested on Apache: every page returns 200, no redirect loops. The real old URL list is still needed (action 3).
+- Category pages: a 100 to 200 word section about each range, and a one-line description under every range heading.
+- Product pages: the range description added to every product.
+- Contact page: six common questions with answers, marked up as FAQPage, also listed in llms.txt.
+
 ## 4. Priority actions
 
 | Priority | Page / query | Issue | Exact fix | Effort |
 |---|---|---|---|---|
 | 1 | Whole site | Not live, so nothing can rank | Launch on Hostinger, check that https://bthglobalindia.com/robots.txt allows crawling | S |
 | 2 | Whole site | No Search Console or Bing data | Verify the domain in Search Console (DNS TXT record in Cloudflare) and Bing Webmaster Tools. Submit https://bthglobalindia.com/sitemap.xml | S |
-| 3 | Whole site | Old WordPress URLs may still be in Google and return 404 | Export the old URLs from Search Console (Pages report), then add 301 redirects in .htaccess to the closest new page | M |
+| 3 | Whole site | Old WordPress URLs may still be in Google | Pattern redirects are in place. After launch, export the old URLs from Search Console (Pages report, "Not found") and add exact 301s for any that still 404 | S |
 | 4 | Home | H1 "Manufacturers & exporters" carries no product keyword | Keep the H1 the client chose. The title and description carry the keywords. If rankings for the home page stay weak, add the product types to the H1 | S |
 | 5 | Product pages | Little text per page (thin content) | Add real details per product: material, sizes, colours, finishes, MOQ, packing. Only facts BTH Global confirms | L |
-| 6 | Category pages | Short intros | Add 150 to 300 words per category: what you make, materials, customisation, who you supply. Only confirmed facts | M |
+| 6 | Category pages | General copy only | Category text is in place. Replace general wording with confirmed facts (materials, customisation, minimum order, lead times) when the client supplies them | M |
 | 7 | Whole site | No business details for trust and local search | Add a company address, phone or WhatsApp and a Google Business Profile once the client is ready to publish them | M |
 | 8 | Whole site | No backlinks yet | List the business on trade directories the client already uses (IndiaMART, TradeIndia, Alibaba and similar), linking to the matching category page | M |
 | 9 | Ceramics, Paints | No product photos or products | Add real product photos and named products. Stock photos are placeholders for these two pages | M |

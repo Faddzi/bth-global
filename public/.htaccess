@@ -13,11 +13,38 @@ ErrorDocument 404 /404.html
   # One host: www -> bare domain
   RewriteCond %{HTTP_HOST} ^www\.bthglobalindia\.com$ [NC]
   RewriteRule ^ https://bthglobalindia.com%{REQUEST_URI} [L,R=301]
+  # Old WordPress addresses (the old site's URL list wasn't available, so common WordPress patterns are mapped)
+  RewriteRule ^(about-us|who-we-are)/?$ https://bthglobalindia.com/about/ [L,R=301,NC]
+  RewriteRule ^(contact-us|enquiry|inquiry|get-a-quote|request-a-quote)/?$ https://bthglobalindia.com/contact/ [L,R=301,NC]
+  RewriteRule ^(privacy-policy)/?$ https://bthglobalindia.com/privacy/ [L,R=301,NC]
+  RewriteRule ^(shop|store|products?|catalog|catalogue|our-products)/?$ https://bthglobalindia.com/ [L,R=301,NC]
+  RewriteCond %{REQUEST_URI} ^/(shop|product|product-category|product-tag|category|portfolio)/ [NC]
+  RewriteRule belt https://bthglobalindia.com/products/belts/ [L,R=301,NC]
+  RewriteCond %{REQUEST_URI} ^/(shop|product|product-category|product-tag|category|portfolio)/ [NC]
+  RewriteRule (wallet|bag|leather|jacket) https://bthglobalindia.com/products/leather-goods/ [L,R=301,NC]
+  RewriteCond %{REQUEST_URI} ^/(shop|product|product-category|product-tag|category|portfolio)/ [NC]
+  RewriteRule (fabric|textile|knit|woven) https://bthglobalindia.com/products/fabrics/ [L,R=301,NC]
+  RewriteCond %{REQUEST_URI} ^/(shop|product|product-category|product-tag|category|portfolio)/ [NC]
+  RewriteRule (gift|promotion|corporate) https://bthglobalindia.com/products/corporate-gifting/ [L,R=301,NC]
+  RewriteCond %{REQUEST_URI} ^/(shop|product|product-category|product-tag|category|portfolio)/ [NC]
+  RewriteRule (trim|label|button) https://bthglobalindia.com/products/trims-labels/ [L,R=301,NC]
+  RewriteCond %{REQUEST_URI} ^/(shop|product|product-category|product-tag|category|portfolio)/ [NC]
+  RewriteRule ceramic https://bthglobalindia.com/products/ceramics/ [L,R=301,NC]
+  RewriteCond %{REQUEST_URI} ^/(shop|product|product-category|product-tag|category|portfolio)/ [NC]
+  RewriteRule paint https://bthglobalindia.com/products/paints/ [L,R=301,NC]
+  RewriteCond %{REQUEST_URI} ^/(shop|product|product-category|product-tag|category|portfolio)/ [NC]
+  RewriteRule (apparel|garment|shirt|t-shirt|innerwear|sock|gym|lounge|cloth) https://bthglobalindia.com/products/apparel/ [L,R=301,NC]
+  RewriteRule ^(shop|product|product-category|product-tag|category|portfolio)/ https://bthglobalindia.com/ [L,R=301,NC]
+  # WordPress system addresses no longer exist
+  RewriteRule ^(wp-admin|wp-content|wp-includes|wp-json|feed|comments/feed|xmlrpc\.php|wp-login\.php)(/.*)?$ - [G,NC]
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id|product|product_cat)= [NC]
+  RewriteRule ^$ https://bthglobalindia.com/? [L,R=301]
+
   # Folder URLs end in a slash, matching the canonical links
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteCond %{REQUEST_URI} !/$
-  RewriteRule ^(.*)$ /$1/ [L,R=301]
+  RewriteRule ^(.*)$ https://bthglobalindia.com/$1/ [L,R=301]
 </IfModule>
 
 <IfModule mod_deflate.c>

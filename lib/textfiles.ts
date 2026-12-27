@@ -1,5 +1,6 @@
 import { READY, getCategory } from "@/lib/catalog";
 import { SITE, categorySeo, productLabel } from "@/lib/seo";
+import { faqs } from "@/lib/copy";
 
 export const text = (body: string) => new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 
@@ -28,5 +29,7 @@ export function llms(full: boolean) {
   } else {
     lines.push("", "## Optional", "", `- [Full product list](${SITE}/llms-full.txt): every product page on the site`, `- [Privacy policy](${SITE}/privacy/)`);
   }
+  lines.push("", "## Common questions", "");
+  for (const f of faqs) lines.push(`- ${f.q} ${f.a}`);
   return lines.join("\n") + "\n";
 }

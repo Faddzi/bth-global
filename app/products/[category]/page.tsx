@@ -9,6 +9,7 @@ import Picture from "@/components/Picture";
 import StockImage from "@/components/StockImage";
 import { READY, getCategory, isReady } from "@/lib/catalog";
 import JsonLd from "@/components/JsonLd";
+import { categoryAbout, groupAbout } from "@/lib/copy";
 import { abs, breadcrumbs, categorySeo, pageMeta, productLabel } from "@/lib/seo";
 
 // Categories without product photos: the client's cover plus stock photos (logged in docs/LOG.md).
@@ -148,6 +149,7 @@ export default async function CategoryPage({ params }: Params) {
       {groups.map((g, gi) => (
         <section key={g.slug} id={g.slug} aria-labelledby={`${g.slug}-h`} className="mx-auto max-w-[1440px] scroll-mt-36 px-4 py-14 md:scroll-mt-40 md:px-8 md:py-20">
           <h2 id={`${g.slug}-h`} className={groups.length === 1 && g.name === c.name ? "sr-only" : "font-display text-4xl font-semibold md:text-5xl"}>{g.name}</h2>
+          {groupAbout[g.slug] && <p className="mt-3 max-w-2xl text-lg leading-relaxed text-muted">{groupAbout[g.slug]}</p>}
           <ul className="mt-8 grid grid-cols-2 gap-x-4 gap-y-8 md:mt-10 md:grid-cols-3 md:gap-x-6 lg:grid-cols-4 lg:gap-y-12">
             {g.products.map((p, i) => (
               <li key={p.slug}>
@@ -157,6 +159,19 @@ export default async function CategoryPage({ params }: Params) {
           </ul>
         </section>
       ))}
+
+      {categoryAbout[c.slug] && (
+        <section aria-labelledby="about-h" className="border-t border-line">
+          <div className="mx-auto max-w-[1440px] px-4 py-14 md:px-8 md:py-20">
+            <h2 id="about-h" className="font-display text-4xl font-semibold md:text-5xl">{categoryAbout[c.slug].heading}</h2>
+            <div className="mt-6 max-w-3xl space-y-5 text-lg leading-relaxed text-muted">
+              {categoryAbout[c.slug].body.map((t) => (
+                <p key={t}>{t}</p>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <EnquiryBand href={`/contact/?category=${c.slug}`} />
     </>

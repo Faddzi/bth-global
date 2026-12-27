@@ -66,3 +66,7 @@ Left out (belts): blurry or cluttered shots on blue tarp, shots with a hand or p
 ## Name fixes from file names
 
 goza → Giza, pollycotton → Polycotton, strips/stipes → Stripes, casual sicks → Casual Socks, bottus → Buttons, money → Wallet, pu → PU, Dry-Fit- Polycot → Dry-Fit Polycot. "prints (2)" is a second photo of Shirts / Prints; the two Dry Fit T-shirt files are one product with two photos.
+
+## SEO copy (draft, 2026-12-27)
+
+Longer category text, one line per product range and the common questions on the contact page live in `lib/copy.ts`. They use only general product facts and what the client confirmed (manufacture, export and trade; buyers around the world; enquiries by form). Replace with confirmed details (materials, sizes, minimum order, packing) when the client supplies them.

@@ -6,6 +6,7 @@ import Gallery from "@/components/Gallery";
 import ProductCard from "@/components/ProductCard";
 import { READY, findProduct, getCategory, isReady } from "@/lib/catalog";
 import JsonLd from "@/components/JsonLd";
+import { groupAbout } from "@/lib/copy";
 import { breadcrumbs, categorySeo, productLabel, productMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -48,6 +49,7 @@ export default async function ProductPage({ params }: Params) {
             <h1 className="mt-2 font-display text-5xl font-semibold leading-[1.05] md:text-6xl">{label}</h1>
             <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">
               {label} is part of the {g.name} range from BTH Global, manufacturer and exporter of {categorySeo[c.slug]?.noun ?? c.name.toLowerCase()}.
+              {groupAbout[g.slug] && <> {groupAbout[g.slug]}</>}
             </p>
             <p className="mt-4 max-w-md text-lg leading-relaxed text-muted">
               Tell us the quantity, sizes and colours you need, and we will come back to you with details and pricing.
