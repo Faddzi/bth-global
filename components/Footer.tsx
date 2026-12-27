@@ -49,7 +49,7 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} BTH Global</p>
           <p>
             Developed &amp; maintained by{" "}
-            <a href="https://seven72.com" className="underline underline-offset-2 hover:text-white">
+            <a href="https://seven72.com/?ref=bthglobal" className="underline underline-offset-2 hover:text-white">
               seven72.com
             </a>
           </p>
