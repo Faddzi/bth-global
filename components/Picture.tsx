@@ -11,7 +11,8 @@ type Props = {
 // Images are pre-optimised to AVIF and WebP by scripts/build-images.mjs,
 // because a static export can't run the next/image optimiser.
 export default function Picture({ img, alt, sizes, className, priority }: Props) {
-  const set = (ext: string) => `${withBase(img.srcSmall)}.${ext} 320w, ${withBase(img.src)}.${ext} 540w`;
+  const set = (ext: string) =>
+    `${withBase(img.srcSmall)}.${ext} 320w, ${withBase(img.src)}.${ext} 540w` + (img.srcLarge ? `, ${withBase(img.srcLarge)}.${ext} 800w` : "");
   return (
     <picture>
       <source type="image/avif" srcSet={set("avif")} sizes={sizes} />

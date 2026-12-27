@@ -31,10 +31,14 @@ export const categories = [
   {
     slug: "belts",
     name: "Belts",
-    cover: "home page/leather.jpg",
+    cover: "refined/belts/italian-reversible/Alaska__1.jpg",
+    // Cleaned-up photos (background replaced, labels and maker's stamps removed); see docs/LOG.md.
     groups: [
-      { slug: "leather", name: "Leather belts", dir: "home page/belts/leather" },
-      { slug: "non-leather", name: "Non-leather belts", dir: "home page/belts/non leather" },
+      { slug: "italian-reversible", name: "Italian reversible belts", dir: "refined/belts/italian-reversible" },
+      { slug: "formal", name: "Formal leather belts", dir: "refined/belts/formal" },
+      { slug: "casual", name: "Casual leather belts", dir: "refined/belts/casual" },
+      { slug: "womens", name: "Women's belts", dir: "refined/belts/womens" },
+      { slug: "non-leather", name: "Non-leather belts", dir: "refined/belts/non-leather" },
     ],
   },
   {

@@ -30,6 +30,17 @@ Contact
 - Intro: "Tell us what you are looking for and we will get back to you. You can ask about a single product or a full range."
 - "What helps us reply": 4 tips (products, quantities, date, reference files)
 
+Belts
+- Intro: "Italian reversible, formal and casual leather belts, women's belts and non-leather belts in elastic, nylon and PU."
+- Product page line: "Tell us the quantity, sizes and colours you need, and we will come back to you with details and pricing."
+- Formal and casual belt names are descriptive (colour, finish), written from the photos. Italian reversible names come from the client's files.
+
+## Cleaned-up client photos (refined/)
+
+Client photos for finished pages are cleaned before use and kept in `refined/<category>/<group>/<Name>__N.jpg` in the project folder (`__N` = Nth photo of the same product). Each one has its background replaced with an even #f4f2ee backdrop and a soft shadow, and is centred on a 1200px square. Printed labels on the Italian reversible photos are removed, and so is the NOAH maker's stamp on the formal belts (copied leather or inpainting).
+
+Left out (belts): blurry or cluttered shots on blue tarp, shots with a hand or person, a framed collage, a belt with a cK logo, green-backdrop shots with text over the belts, and close-ups that couldn't be cut out cleanly. Never used anywhere: a handwritten accounts page, a supplier invoice and a gym equipment quotation found in `photos/randoms`.
+
 ## Placeholders and gaps
 
 - Enquiry form recipient: bthglobalindia@gmail.com (client, 2026-12-27). Config file ready in `deploy/enquiry-config.php`. `public/enquiry.php` reads `enquiry-config.php` from the folder above public_html on Hostinger (`<?php return ['to' => '...', 'from' => 'website@bthglobalindia.com'];`). The `from` mailbox must exist on the domain. On the GitHub staging site the form shows a "preview can't send" message instead of posting.

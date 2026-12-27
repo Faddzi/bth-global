@@ -9,7 +9,7 @@ import { categories, fix, skip } from "./catalog.config.mjs";
 
 const SOURCE = process.env.SOURCE_DIR || "/mnt/project-files/bth global";
 const OUT = "public/img";
-const WIDTHS = [320, 540];
+const WIDTHS = [320, 540, 800];
 const EXT = /\.(jpe?g|png|webp|avif)$/i;
 
 const clean = (s) => s.replace(/[\u200b\u200c\u200d\ufeff]/g, "").replace(/\s+/g, " ").trim();
@@ -17,9 +17,11 @@ const slugify = (s) => clean(s).toLowerCase().replace(/&/g, "and").replace(/[^a-
 const titleCase = (s) => s.replace(/(^|[\s(-])([a-z])/g, (_, a, b) => a + b.toUpperCase());
 
 function productName(file) {
-  const base = clean(path.parse(file).name);
+  // "Parma__2.jpg" is the second photo of Parma (refined folders).
+  const base = clean(path.parse(file).name).replace(/__\d+$/, "");
   const key = base.toLowerCase();
   if (fix[key]) return fix[key];
+  if (/[A-Z]/.test(base)) return base; // already named properly
   return titleCase(base.replace(/\s*-\s*/g, "-"));
 }
 
@@ -28,6 +30,7 @@ async function exportImage(src, outBase) {
   const meta = await img.metadata();
   const files = {};
   for (const w of WIDTHS) {
+    if (w > 540 && meta.width < w) continue; // only make the large size from big sources
     const width = Math.min(w, meta.width);
     const pipe = sharp(src).rotate().resize({ width, withoutEnlargement: true }).flatten({ background: "#ffffff" });
     await pipe.clone().avif({ quality: 55 }).toFile(`${outBase}-${w}.avif`);
@@ -38,6 +41,7 @@ async function exportImage(src, outBase) {
   return {
     src: files[540],
     srcSmall: files[320],
+    ...(files[800] ? { srcLarge: files[800] } : {}),
     width: Math.min(540, meta.width),
     height: Math.round((Math.min(540, meta.width) / meta.width) * meta.height),
     blur: `data:image/webp;base64,${blur.toString("base64")}`,

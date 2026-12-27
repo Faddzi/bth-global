@@ -718,7 +718,7 @@
           },
           {
             "slug": "knitted-polyester-curtain-upholstery",
-            "name": "Polyester Curtain Upholstery",
+            "name": "Polyester curtain upholstery",
             "group": "knitted",
             "images": [
               {
@@ -1022,64 +1022,1607 @@
     "cover": {
       "src": "/img/belts/belts-cover-540",
       "srcSmall": "/img/belts/belts-cover-320",
+      "srcLarge": "/img/belts/belts-cover-800",
       "width": 540,
       "height": 540,
-      "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoMAAwAA4BaJYgCdAEQFI7HfR0AAP7YI+EO9KY7s3HYMgJb7CtcXMBtz263Cvn4XKw73HlvZiUPIEwuvCO/G5bdL5f0Cwj1PhY8jIaXnSXe88Pj22VFRAAA"
+      "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoMAAwAA4BaJYwCdAEXuU6kX3wIAAD+9xERzcO8/f7t2bN3/ZJzI+2kZH1vnwW+py9M872QpCQAW52XfG06thQloRpCDzjzxcFuPPw96BOAAA=="
     },
     "groups": [
       {
-        "slug": "leather",
-        "name": "Leather belts",
+        "slug": "italian-reversible",
+        "name": "Italian reversible belts",
         "products": [
           {
-            "slug": "leather-casual",
-            "name": "Casual",
-            "group": "leather",
+            "slug": "italian-reversible-alaska",
+            "name": "Alaska",
+            "group": "italian-reversible",
             "images": [
               {
-                "src": "/img/belts/leather-casual-01-540",
-                "srcSmall": "/img/belts/leather-casual-01-320",
+                "src": "/img/belts/italian-reversible-alaska-01-540",
+                "srcSmall": "/img/belts/italian-reversible-alaska-01-320",
+                "srcLarge": "/img/belts/italian-reversible-alaska-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoMAAwAA4BaJQBOgCF58b9tAAD+8LVeemXVWxVS72piyBwYiYxcSIBp9vd5cmbxUu3FWMbV/zoxtn1e0TUhWFdhOLVVTQ5jwl7+s6rgAAA="
+                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoMAAwAA4BaJYwCdAEXuU6kX3wIAAD+9xERzcO8/f7t2bN3/ZJzI+2kZH1vnwW+py9M872QpCQAW52XfG06thQloRpCDzjzxcFuPPw96BOAAA=="
               }
             ],
             "source": [
-              "home page/belts/leather/casual.webp"
+              "refined/belts/italian-reversible/Alaska__1.jpg"
             ]
           },
           {
-            "slug": "leather-italian-reversible",
-            "name": "Italian Reversible",
-            "group": "leather",
+            "slug": "italian-reversible-bellini",
+            "name": "Bellini",
+            "group": "italian-reversible",
             "images": [
               {
-                "src": "/img/belts/leather-italian-reversible-01-540",
-                "srcSmall": "/img/belts/leather-italian-reversible-01-320",
+                "src": "/img/belts/italian-reversible-bellini-01-540",
+                "srcSmall": "/img/belts/italian-reversible-bellini-01-320",
+                "srcLarge": "/img/belts/italian-reversible-bellini-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoMAAwAA4BaJaQAAtyVfqqgAP73+62TFgORjYqyfV59n+GUOimAo5z/9pVgYoBlZ+eoAAAA"
+                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoMAAwAA4BaJZwC7AYuvagsg9+HAAD+9kJhWDqLyrnatQwLuVQ7dt2v3U353lH/cbIWPXehuwT4Vrj3GvXsWGu8w1tFMOfEl30UEV0ybKGIBOAAAAA="
+              },
+              {
+                "src": "/img/belts/italian-reversible-bellini-02-540",
+                "srcSmall": "/img/belts/italian-reversible-bellini-02-320",
+                "srcLarge": "/img/belts/italian-reversible-bellini-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAAwAA4BaJZwAAueJB0SJyAAA/uvEd6AO+Mar8QT+i9ZDpuLDYPmgozb3Fih5sLA4GXnpqJEcSh0dNujwJ1oLfs8iMvDgAAA="
               }
             ],
             "source": [
-              "home page/belts/leather/italian reversible.webp"
+              "refined/belts/italian-reversible/Bellini__1.jpg",
+              "refined/belts/italian-reversible/Bellini__2.jpg"
             ]
           },
           {
-            "slug": "leather-reversible",
-            "name": "Reversible",
-            "group": "leather",
+            "slug": "italian-reversible-braid",
+            "name": "Braid",
+            "group": "italian-reversible",
             "images": [
               {
-                "src": "/img/belts/leather-reversible-01-540",
-                "srcSmall": "/img/belts/leather-reversible-01-320",
+                "src": "/img/belts/italian-reversible-braid-01-540",
+                "srcSmall": "/img/belts/italian-reversible-braid-01-320",
+                "srcLarge": "/img/belts/italian-reversible-braid-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoMAAwAA4BaJZwAAiaFhQogAP739MXje+58F3kscyXrDalI3391xSFi1sVIEs0CrqsfwkMAXkul3vzYa/A4AA=="
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoMAAwAA4BaJZwAD4tQ9nUbM7VAAAD+9wkz7I4ACekqJl3TSc92gVwE3Mmf7i34xirqWdbPpY4ONBNfRSqWTf/52KDfEX+nSI4AAA=="
               }
             ],
             "source": [
-              "home page/belts/leather/reversible.webp"
+              "refined/belts/italian-reversible/Braid__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-court",
+            "name": "Court",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-court-01-540",
+                "srcSmall": "/img/belts/italian-reversible-court-01-320",
+                "srcLarge": "/img/belts/italian-reversible-court-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAAwAA4BaJZwAAqH+/y4eJgAA/vQKxoqCw+JoZh7UJ2JzdasyRyaNXqvM5wl1TJFyzsZxius3kJXMLEk4JihKmie0aA8AAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Court__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-dhurrie",
+            "name": "Dhurrie",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-dhurrie-01-540",
+                "srcSmall": "/img/belts/italian-reversible-dhurrie-01-320",
+                "srcLarge": "/img/belts/italian-reversible-dhurrie-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMAAwAA4BaJZwAAttNraVXKAD+8oziaS1c8fHFZJh1XrhbAOkke3OCVMLZOzAVxP9GMt5+yY/f6LXxNtQ7rQeVJSD9WAJzqdyfAAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Dhurrie__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-dune",
+            "name": "Dune",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-dune-01-540",
+                "srcSmall": "/img/belts/italian-reversible-dune-01-320",
+                "srcLarge": "/img/belts/italian-reversible-dune-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoMAAwAA4BaJYwCdAEXu3xffZ4wAP72Dmx1EmsXi1IsYH7RdueP/ukT5nYJvomCEEcP8KotbYbYVPMGxsVUVWNQ9JKAAA=="
+              },
+              {
+                "src": "/img/belts/italian-reversible-dune-02-540",
+                "srcSmall": "/img/belts/italian-reversible-dune-02-320",
+                "srcLarge": "/img/belts/italian-reversible-dune-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABwAgCdASoMAAwAA4BaJZwC7AYtV09927gJupQAAP71HZjabUXwLRiVf96BNU6iJqBX0xqT6Y7LPZz0tog0EcKfilY4tyq8oKX6xBzR4LTzDn040AA="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Dune__1.jpg",
+              "refined/belts/italian-reversible/Dune__2.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-evolution",
+            "name": "Evolution",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-evolution-01-540",
+                "srcSmall": "/img/belts/italian-reversible-evolution-01-320",
+                "srcLarge": "/img/belts/italian-reversible-evolution-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoMAAwAA4BaJZwAD45RAZzXkddOQAD+9gtJ+Hu9mH/DNae+ZeJDsMoYesdZEkzQwH9SnDYfBmEt2koe8AMHbOj2uKwBL7t93Zy/rsgA"
+              },
+              {
+                "src": "/img/belts/italian-reversible-evolution-02-540",
+                "srcSmall": "/img/belts/italian-reversible-evolution-02-320",
+                "srcLarge": "/img/belts/italian-reversible-evolution-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAgCdASoMAAwAA4BaJZQCdH8GJ/gbt8tBTwI0AAD+9R2Y+muSr3eOyqMarzE+ux7L/q5hWVa8+abf60jjVoSJxTGDeQ94i2clGQ2X9iWRaIOsaXNDFRQW2d41AAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Evolution__1.jpg",
+              "refined/belts/italian-reversible/Evolution__2.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-force",
+            "name": "Force",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-force-01-540",
+                "srcSmall": "/img/belts/italian-reversible-force-01-320",
+                "srcLarge": "/img/belts/italian-reversible-force-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoMAAwAA4BaJZwAAuXN/rDIAP7orUvWynwLKiLHUiyeYCaOR6/sG7aVM3Kmof8ujLZ2oaQHrUmcIDPyH58O+JjCrc91WdKgQAA="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Force__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-gemini",
+            "name": "Gemini",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-gemini-01-540",
+                "srcSmall": "/img/belts/italian-reversible-gemini-01-320",
+                "srcLarge": "/img/belts/italian-reversible-gemini-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJZwC7AEOfqI3h9XAAP7yhCeU+M4qNzrsdxPUSdsMLj9oIWIgYhL6Nw45BX6rjNHZ1nQWm6lW9uul66iR2uQAAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Gemini__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-globe",
+            "name": "Globe",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-globe-01-540",
+                "srcSmall": "/img/belts/italian-reversible-globe-01-320",
+                "srcLarge": "/img/belts/italian-reversible-globe-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoMAAwAA4BaJZwAAt4/3dKwQn4AAP70CrmmylypB33p7QOib5DG8IGqOfIOEMGKtt+jo2KpAbeESZV7OYqCr39aE+y3pftZaTmT4AAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Globe__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-harvard",
+            "name": "Harvard",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-harvard-01-540",
+                "srcSmall": "/img/belts/italian-reversible-harvard-01-320",
+                "srcLarge": "/img/belts/italian-reversible-harvard-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoMAAwAA4BaJZQCdAELVkMXqAAA/uKVJaLDxd8YevKj9CK0TbEcsfjrgc3wNuU1p03KM9B+iOEbT/XXIgw0ACvokEc9PxTPlowrCLKTxQAAAA=="
+              },
+              {
+                "src": "/img/belts/italian-reversible-harvard-02-540",
+                "srcSmall": "/img/belts/italian-reversible-harvard-02-320",
+                "srcLarge": "/img/belts/italian-reversible-harvard-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMAAwAA4BaJZwAAueG/LIuAAD+9ArHEcivcvlgECbbhGp1Mu5pNnLzC+CJSN4AAz5Z9hkyvVAmQ8h7UCt3wjhwrnXsIAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Harvard__1.jpg",
+              "refined/belts/italian-reversible/Harvard__2.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-honey",
+            "name": "Honey",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-honey-01-540",
+                "srcSmall": "/img/belts/italian-reversible-honey-01-320",
+                "srcLarge": "/img/belts/italian-reversible-honey-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoMAAwAA4BaJZwAAlz2llJJRoAA/vcRbx5Zf+wPLLjga8EncZ8Y1D13y7DakA1Ztf/RMIm3FrTqw9BS3Hn1UaFYMkgJJ5m6VqZPZxwPAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Honey__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-inception",
+            "name": "Inception",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-inception-01-540",
+                "srcSmall": "/img/belts/italian-reversible-inception-01-320",
+                "srcLarge": "/img/belts/italian-reversible-inception-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMAAwAA4BaJZwAAui+lSlGgAD+9UcG6Cz3dvIksJ4uyMMv4buqRCHXA8eM8UZx2SskE8HkEKBz46oB3N+xDWsbtRPsJfuHQMIAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Inception__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-itaca",
+            "name": "Itaca",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-itaca-01-540",
+                "srcSmall": "/img/belts/italian-reversible-itaca-01-320",
+                "srcLarge": "/img/belts/italian-reversible-itaca-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMAAwAA4BaJZwAAlz9H9YFUAD+9AutLlTZY39EOoEsitSHAigbxw6EPODbMnxiAnjFSyAOodO8cgxeWVw+U8T0Cw3EeBrsucCAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Itaca__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-knot",
+            "name": "Knot",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-knot-01-540",
+                "srcSmall": "/img/belts/italian-reversible-knot-01-320",
+                "srcLarge": "/img/belts/italian-reversible-knot-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJZwAAwBOdz6UAjAA/vcPTOxp+2FQFo1qD7OR/rkVWCzXl2EI1PTjUDw47jGD9vYf8cSNkAo3KH/6tlpaBFyyOigUAAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Knot__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-laura",
+            "name": "Laura",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-laura-01-540",
+                "srcSmall": "/img/belts/italian-reversible-laura-01-320",
+                "srcLarge": "/img/belts/italian-reversible-laura-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoMAAwAA4BaJZwAAwkJ0etjIAAA/vVHK7daxFp+6CtlWs1cQQ/MOgg5dP5Vtsi8oyXL53Qlq5jZcWUBD/jdnEMG2/Qo/4dzf5Odrw4AAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Laura__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-lipari",
+            "name": "Lipari",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-lipari-01-540",
+                "srcSmall": "/img/belts/italian-reversible-lipari-01-320",
+                "srcLarge": "/img/belts/italian-reversible-lipari-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoMAAwAA4BaJZwAD5AxeHUthVmZgAD+9karBLbghEfix1epdN9els3E5rikRy+bUH+W6mTYsQx4MDcDacqcevQ7IZq/VSE8X2iuvBsGAgA="
+              },
+              {
+                "src": "/img/belts/italian-reversible-lipari-02-540",
+                "srcSmall": "/img/belts/italian-reversible-lipari-02-320",
+                "srcLarge": "/img/belts/italian-reversible-lipari-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZwAAt0IwOpeAAD+86xqHwrhQ+yrgIX2FNMOOeo0jvlXEzm4uXGEAAA="
+              },
+              {
+                "src": "/img/belts/italian-reversible-lipari-03-540",
+                "srcSmall": "/img/belts/italian-reversible-lipari-03-320",
+                "srcLarge": "/img/belts/italian-reversible-lipari-03-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJZwAD4/O1IQn4nlgAP70Csbn7HbWAcZt1CShbEtZHp/Y8fib1tI8KV8XBuL+nwKUanLPNaVSunG2iIgLsDlrsgA="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Lipari__1.jpg",
+              "refined/belts/italian-reversible/Lipari__2.jpg",
+              "refined/belts/italian-reversible/Lipari__3.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-lizard",
+            "name": "Lizard",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-lizard-01-540",
+                "srcSmall": "/img/belts/italian-reversible-lizard-01-320",
+                "srcLarge": "/img/belts/italian-reversible-lizard-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMAAwAA4BaJZwAAuzX4nJQXPYAAPl9ILBbmIe+qDkgq1Njgh/f0NdEFh8jl+jwKLPKyESXt2U7ohaHAmpf0KBfmanzglkiNA7a8FiemsAAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Lizard__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-lux",
+            "name": "Lux",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-lux-01-540",
+                "srcSmall": "/img/belts/italian-reversible-lux-01-320",
+                "srcLarge": "/img/belts/italian-reversible-lux-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMAAwAA4BaJZwAAl257N8fgAD+8oza94IM2cS6/JQ6GbqWDcMM1JkiTmYvEPg8gNxdY2lsjmL8vR0hf++7Im1bO053VgAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Lux__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-malibu",
+            "name": "Malibu",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-malibu-01-540",
+                "srcSmall": "/img/belts/italian-reversible-malibu-01-320",
+                "srcLarge": "/img/belts/italian-reversible-malibu-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoMAAwAA4BaJZwAAwjsplUzPAAA/vUdmPcv/TiQ9ncFHrvhErqTxD/eDm7cfGk6IuoaHwNyv1djM/uO5eF28WSwR7GkXXNTKCgAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Malibu__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-marque",
+            "name": "Marque",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-marque-01-540",
+                "srcSmall": "/img/belts/italian-reversible-marque-01-320",
+                "srcLarge": "/img/belts/italian-reversible-marque-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoMAAwAA4BaJZwCdAYrdt/BhjvQAP7yjG3egnfErUElyR3iKfW1cDgqQbUZjvlumULMtr4gSDvD7HCVuD1sZtiGiOPJrUWlJQJdeK0+AAA="
+              },
+              {
+                "src": "/img/belts/italian-reversible-marque-02-540",
+                "srcSmall": "/img/belts/italian-reversible-marque-02-320",
+                "srcLarge": "/img/belts/italian-reversible-marque-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoMAAwAA4BaJZwAAqr8thhrQAD+9hPkL80WbUWOWQRaeDbaVA1f8ofyUt+kveE1Zq4tw7g2lRed41zmT06sX8lg5QUAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Marque__1.jpg",
+              "refined/belts/italian-reversible/Marque__2.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-melody",
+            "name": "Melody",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-melody-01-540",
+                "srcSmall": "/img/belts/italian-reversible-melody-01-320",
+                "srcLarge": "/img/belts/italian-reversible-melody-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMAAwAA4BaJZwAD43wdLPG4+AAAP7yjNrcMMYT6AC2zbgUTdl43m0M8JB1l6KdWEM1re13ZHWjycOd1qiL09pnDAlr+kgFmc0/4IzUBC8IAA=="
+              },
+              {
+                "src": "/img/belts/italian-reversible-melody-02-540",
+                "srcSmall": "/img/belts/italian-reversible-melody-02-320",
+                "srcLarge": "/img/belts/italian-reversible-melody-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABQAgCdASoMAAwAA4BaJZQCw7Yt91Efqkw2NfAA/vYRzvpmi5/Y4WUgn8FFwcDvglV0pUgLLd3XGTQla+xsVIeR3EbBp+t4N/xkDbXc5tvJIeAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Melody__1.jpg",
+              "refined/belts/italian-reversible/Melody__2.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-milos",
+            "name": "Milos",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-milos-01-540",
+                "srcSmall": "/img/belts/italian-reversible-milos-01-320",
+                "srcLarge": "/img/belts/italian-reversible-milos-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoMAAwAA4BaJZwAAu1/k5AxAAAA/vCvQWGkM0atyUTEPcNPW+ZeIw4zO4d85XsdCne1DRzubRS1XeR5zRNgqVFeJ/qTwEAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Milos__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-nett",
+            "name": "Nett",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-nett-01-540",
+                "srcSmall": "/img/belts/italian-reversible-nett-01-320",
+                "srcLarge": "/img/belts/italian-reversible-nett-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoMAAwAA4BaJZwAD4wO6+PY61ZoAAD+8oU4HnLt+D9OJMzdbDcVwgGZdf/+Re1gtLqYGCldrcR+zgq0/aCWBU35gFP2VezZ6tHAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Nett__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-parma",
+            "name": "Parma",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-parma-01-540",
+                "srcSmall": "/img/belts/italian-reversible-parma-01-320",
+                "srcLarge": "/img/belts/italian-reversible-parma-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABwAgCdASoMAAwAA4BaJZwC7AYtV09927gJupQAAP71HZjabUXwLRiVf96BNU6iJqBX0xqT6Y7LPZz0tog0EcKfilY4tyq8oKX6xBzR4LTzDn040AA="
+              },
+              {
+                "src": "/img/belts/italian-reversible-parma-02-540",
+                "srcSmall": "/img/belts/italian-reversible-parma-02-320",
+                "srcLarge": "/img/belts/italian-reversible-parma-02-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABwAgCdASoMAAwAA4BaJZQCdH8GJ/gbjRF120oAAP71RwboLOn75X8i/8e2j1pQiuW29WHPVPj31oKiWNLX/K71u2SzP3VTJ4XLBazvXMRLlfB2WjqkcAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Parma__1.jpg",
+              "refined/belts/italian-reversible/Parma__2.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-rivet",
+            "name": "Rivet",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-rivet-01-540",
+                "srcSmall": "/img/belts/italian-reversible-rivet-01-320",
+                "srcLarge": "/img/belts/italian-reversible-rivet-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoMAAwAA4BaJZwAD5GwPPsghLdO8AD+yrPqdrsszlTd15HzafBiYlK6gvKtJt9n7rMMp7E4A1/RmADIGpXsrPGkQvnJ6+Opym9OZ4/wafAHgAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Rivet__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-rondo",
+            "name": "Rondo",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-rondo-01-540",
+                "srcSmall": "/img/belts/italian-reversible-rondo-01-320",
+                "srcLarge": "/img/belts/italian-reversible-rondo-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoMAAwAA4BaJZQCdADp+RuY3AAA/vP3SnT5Qud3toIVmp7w410SxaKv9WGVlGhhdvTn+kqiqh3gMxyFP9HvvVkmjuJUwuhW2aI9HdfjF+8RAAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Rondo__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-spotty",
+            "name": "Spotty",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-spotty-01-540",
+                "srcSmall": "/img/belts/italian-reversible-spotty-01-320",
+                "srcLarge": "/img/belts/italian-reversible-spotty-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoMAAwAA4BaJZwATgAH79qkcAAA/vY/wc+mnDTvSjWfzb+L4g4YuA14q6y7hCbOIdXkD2HFYfkbowC2k69ffT8wc0I0D4nbQXRwAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Spotty__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-thrill",
+            "name": "Thrill",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-thrill-01-540",
+                "srcSmall": "/img/belts/italian-reversible-thrill-01-320",
+                "srcLarge": "/img/belts/italian-reversible-thrill-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoMAAwAA4BaJZwAAuyScnNDxpwAAP7uaoL03aAcn8EsBFqT/9Q9+Vk09ZkifUDoPVrCYLUX36yu1uT49/Vo/YdNky4ylzz7X+gCgAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Thrill__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-turf",
+            "name": "Turf",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-turf-01-540",
+                "srcSmall": "/img/belts/italian-reversible-turf-01-320",
+                "srcLarge": "/img/belts/italian-reversible-turf-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoMAAwAA4BaJZwAD4xwjNlChxrHygAA/sq3zq5Ib8uDFBctXdIZXTc70CsyTb4z2wTO4KpKtuS54Jp5RByDB4QPdi7HbixpSbNkx7h7dW8wnc1gAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Turf__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-tweet",
+            "name": "Tweet",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-tweet-01-540",
+                "srcSmall": "/img/belts/italian-reversible-tweet-01-320",
+                "srcLarge": "/img/belts/italian-reversible-tweet-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMAAwAA4BaJZQCdAYrTE+4CysAAP72E+QvzQ9cLz9zXhm3xbVJUg3scLmyD7YqnduUSsifayxis7PCKHYKuqv9/sIlNsrdQBPYqFcsskgAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Tweet__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-vector",
+            "name": "Vector",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-vector-01-540",
+                "srcSmall": "/img/belts/italian-reversible-vector-01-320",
+                "srcLarge": "/img/belts/italian-reversible-vector-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoMAAwAA4BaJZwAD5AsAiAuV4AA/sq32uAPKMKmAPBRpHpqp+lLXecsu0bdU+ObCJ2wfWOTXP84V/Y4utP7wSUU2vpUWzMUh/QPk6gwHNWgc+a771NZQUAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Vector__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-vibration",
+            "name": "Vibration",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-vibration-01-540",
+                "srcSmall": "/img/belts/italian-reversible-vibration-01-320",
+                "srcLarge": "/img/belts/italian-reversible-vibration-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoMAAwAA4BaJZwAAl25bQyWgAD+9UcG5xru1D7QZ6j/zWPBvme2WPTokalIieXDa2ESq9kTAAPoJRKq/SUInlrbCvNTp8V5+brsta0pAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Vibration__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-vicenza",
+            "name": "Vicenza",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-vicenza-01-540",
+                "srcSmall": "/img/belts/italian-reversible-vicenza-01-320",
+                "srcLarge": "/img/belts/italian-reversible-vicenza-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoMAAwAA4BaJZQC7AD0QnKXUAD+9kYuQ6QJFVCPy/ayIEO9YNo949cJesJ5KfOr/dZjjMcaZmjLvNv/lLWk/xFTFuY12K88v+j1pu3rdqIAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Vicenza__1.jpg"
+            ]
+          },
+          {
+            "slug": "italian-reversible-wiggle",
+            "name": "Wiggle",
+            "group": "italian-reversible",
+            "images": [
+              {
+                "src": "/img/belts/italian-reversible-wiggle-01-540",
+                "srcSmall": "/img/belts/italian-reversible-wiggle-01-320",
+                "srcLarge": "/img/belts/italian-reversible-wiggle-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMAAwAA4BaJZwAD4qQPPkRmp5gAP7Ks+p2kC5iy7RvHfyzEhBGul10XPSbvcM8sl6M4JJz91i/xHHfiGS9eEoEk/m8dcadmXVQNkQWAnTxwAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/italian-reversible/Wiggle__1.jpg"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "formal",
+        "name": "Formal leather belts",
+        "products": [
+          {
+            "slug": "formal-black-belt-with-tan-edge",
+            "name": "Black Belt with Tan Edge",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-black-belt-with-tan-edge-01-540",
+                "srcSmall": "/img/belts/formal-black-belt-with-tan-edge-01-320",
+                "srcLarge": "/img/belts/formal-black-belt-with-tan-edge-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoMAAwAA4BaJZwAAubK40AAAP72BqehMV/2L291LGAa2mN+/fA+mgMW362JcYaqKiAgAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Black Belt with Tan Edge__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-black-classic-belt",
+            "name": "Black Classic Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-black-classic-belt-01-540",
+                "srcSmall": "/img/belts/formal-black-classic-belt-01-320",
+                "srcLarge": "/img/belts/formal-black-classic-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoMAAwAA4BaJZwAAu1zjQlwAAD+9iVHAlXw8Df9yNk18DmrrcT9WgQNsUVNN5f6OVqWvjJ7hhAAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Black Classic Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-black-croc-embossed-belt",
+            "name": "Black Croc-Embossed Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-black-croc-embossed-belt-01-540",
+                "srcSmall": "/img/belts/formal-black-croc-embossed-belt-01-320",
+                "srcLarge": "/img/belts/formal-black-croc-embossed-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoMAAwAA4BaJZwAAuYdwrcAAP72CjcjNO2v+W/3I2TXyIgzPjlXyKFww6w/PyH/8RqBWjgW/nEBAAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Black Croc-Embossed Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-black-fine-grain-belt",
+            "name": "Black Fine-Grain Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-black-fine-grain-belt-01-540",
+                "srcSmall": "/img/belts/formal-black-fine-grain-belt-01-320",
+                "srcLarge": "/img/belts/formal-black-fine-grain-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoMAAwAA4BaJZwAAubUCAdgAAD+9wVdXJD+p8xzQQTqcYzeWiub2iEofiOXlhAA"
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Black Fine-Grain Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-black-leather-belt",
+            "name": "Black Leather Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-black-leather-belt-01-540",
+                "srcSmall": "/img/belts/formal-black-leather-belt-01-320",
+                "srcLarge": "/img/belts/formal-black-leather-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAQCdASoMAAwAA4BaJZwAAuGQkQAA/vYlRv881utv1/685cW0OcCVg7sVmF1Wu8b6d992Tduib6B8qIS24QAA"
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Black Leather Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-black-pebbled-belt",
+            "name": "Black Pebbled Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-black-pebbled-belt-01-540",
+                "srcSmall": "/img/belts/formal-black-pebbled-belt-01-320",
+                "srcLarge": "/img/belts/formal-black-pebbled-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoMAAwAA4BaJZwAAujUCymr4AAA/vT1I1wWPikWK//Rtk17nKC7jNygGAHIj2xyP/gSvqgv9YIOY0LCAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Black Pebbled Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-black-smooth-belt",
+            "name": "Black Smooth Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-black-smooth-belt-01-540",
+                "srcSmall": "/img/belts/formal-black-smooth-belt-01-320",
+                "srcLarge": "/img/belts/formal-black-smooth-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAtzLtbcgAAD+9iVHBfqEAaqgb/5JxQni6dnrsK9uBsIWTFkRMP+7LQ96EvsIEdayEAA="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Black Smooth Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-black-woven-embossed-belt",
+            "name": "Black Woven-Embossed Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-black-woven-embossed-belt-01-540",
+                "srcSmall": "/img/belts/formal-black-woven-embossed-belt-01-320",
+                "srcLarge": "/img/belts/formal-black-woven-embossed-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoMAAwAA4BaJZwAAudw6eLHQAD+9wTmA3+ZO3upYwL+9ZZbEhLrKUPkKEWEt4QA"
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Black Woven-Embossed Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-brown-belt-with-brass-buckle",
+            "name": "Brown Belt with Brass Buckle",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-brown-belt-with-brass-buckle-01-540",
+                "srcSmall": "/img/belts/formal-brown-belt-with-brass-buckle-01-320",
+                "srcLarge": "/img/belts/formal-brown-belt-with-brass-buckle-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoMAAwAA4BaJZwC7AEOo28hYAD+9wVZPKHPkOj9QS0xb+zVNgbCdpvp0SfkEHgA"
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Brown Belt with Brass Buckle__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-brown-box-weave-belt",
+            "name": "Brown Box-Weave Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-brown-box-weave-belt-01-540",
+                "srcSmall": "/img/belts/formal-brown-box-weave-belt-01-320",
+                "srcLarge": "/img/belts/formal-brown-box-weave-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoMAAwAA4BaJZwCw7ERGndqQAAA/vYlCgJonPj//f6ezVoh+fd76M9x7tAPm/+zmagmbCS7oCCFcAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Brown Box-Weave Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-brown-leather-belt",
+            "name": "Brown Leather Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-brown-leather-belt-01-540",
+                "srcSmall": "/img/belts/formal-brown-leather-belt-01-320",
+                "srcLarge": "/img/belts/formal-brown-leather-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQAgCdASoMAAwAA4BaJZwCsAYtBuKSP3vr8AAA/th6O3+u/TVx7w9TAQrIT94yvySrvNqtaYS2pN00RaQAZIfe5q2db1Vdcrp8kMU+xRjdEJ/dhAAAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Brown Leather Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-brown-smooth-belt",
+            "name": "Brown Smooth Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-brown-smooth-belt-01-540",
+                "srcSmall": "/img/belts/formal-brown-smooth-belt-01-320",
+                "srcLarge": "/img/belts/formal-brown-smooth-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZwCw7DdGPrKsAD+9kEWRPn1j+Bd5IsmrsGnOclcy9ybTHcbyK1AAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Brown Smooth Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-brown-woven-embossed-belt",
+            "name": "Brown Woven-Embossed Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-brown-woven-embossed-belt-01-540",
+                "srcSmall": "/img/belts/formal-brown-woven-embossed-belt-01-320",
+                "srcLarge": "/img/belts/formal-brown-woven-embossed-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJZQCdAEPg7qiAAD+9iVG/0ZrueDP+Lp7NVmMEIg7fnLbYEEXxy963bbSE0eJEMMYAAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Brown Woven-Embossed Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-charcoal-stitched-belt",
+            "name": "Charcoal Stitched Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-charcoal-stitched-belt-01-540",
+                "srcSmall": "/img/belts/formal-charcoal-stitched-belt-01-320",
+                "srcLarge": "/img/belts/formal-charcoal-stitched-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoMAAwAA4BaJZwAAuafFyAAAP72BqehMV/vuzo6+8T4s66fETOq06P9q/332qZPZFR1bisIAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Charcoal Stitched Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-chestnut-leather-belt",
+            "name": "Chestnut Leather Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-chestnut-leather-belt-01-540",
+                "srcSmall": "/img/belts/formal-chestnut-leather-belt-01-320",
+                "srcLarge": "/img/belts/formal-chestnut-leather-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoMAAwAA4BaJZwCw7DdF780fAAA/vcQd7wc2bLG7r5ys/HyrSAcglg4oAA="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Chestnut Leather Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-dark-brown-box-weave-belt",
+            "name": "Dark Brown Box-Weave Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-dark-brown-box-weave-belt-01-540",
+                "srcSmall": "/img/belts/formal-dark-brown-box-weave-belt-01-320",
+                "srcLarge": "/img/belts/formal-dark-brown-box-weave-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoMAAwAA4BaJZwAAu1z/0AZcAD+9iVHAlsFB2t/xQ4IX7gSixIrsoDUPBez/9O7ZNmArvJ/yfAAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Dark Brown Box-Weave Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-dark-brown-croc-embossed-belt",
+            "name": "Dark Brown Croc-Embossed Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-dark-brown-croc-embossed-belt-01-540",
+                "srcSmall": "/img/belts/formal-dark-brown-croc-embossed-belt-01-320",
+                "srcLarge": "/img/belts/formal-dark-brown-croc-embossed-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoMAAwAA4BaJZwAAlwkCdGAAP73EPKf8f3FCUJ7+SNZ4n5mbWerL/H4AAA="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Dark Brown Croc-Embossed Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-dark-brown-distressed-belt",
+            "name": "Dark Brown Distressed Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-dark-brown-distressed-belt-01-540",
+                "srcSmall": "/img/belts/formal-dark-brown-distressed-belt-01-320",
+                "srcLarge": "/img/belts/formal-dark-brown-distressed-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAujJvy1QgAD+9iVG/0ZsJGfn/ijZNcTTj/JdsR4MMOsPz9w/j/AclBe0TC52x3Q+AAA="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Dark Brown Distressed Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-dark-brown-leather-belt",
+            "name": "Dark Brown Leather Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-dark-brown-leather-belt-01-540",
+                "srcSmall": "/img/belts/formal-dark-brown-leather-belt-01-320",
+                "srcLarge": "/img/belts/formal-dark-brown-leather-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAtz8Nqr6gAD+9ArGjIk5jG+/3RZeLme8GfCQYEpQhSjDh733Af7fYg9+OPUHSfVbYAA="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Dark Brown Leather Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-light-tan-belt",
+            "name": "Light Tan Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-light-tan-belt-01-540",
+                "srcSmall": "/img/belts/formal-light-tan-belt-01-320",
+                "srcLarge": "/img/belts/formal-light-tan-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoMAAwAA4BaJZQCdADdGKx8sAD+9g3PeF259MD29dlAalz/DTKDh/kfC20AAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Light Tan Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-navy-snake-print-belt",
+            "name": "Navy Snake-Print Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-navy-snake-print-belt-01-540",
+                "srcSmall": "/img/belts/formal-navy-snake-print-belt-01-320",
+                "srcLarge": "/img/belts/formal-navy-snake-print-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoMAAwAA4BaJZwAAubK46YAAP72Bpr8U/qczGLjxwEgZqRTMus/l57WPcruNoQA"
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Navy Snake-Print Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-tan-chevron-embossed-belt",
+            "name": "Tan Chevron-Embossed Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-tan-chevron-embossed-belt-01-540",
+                "srcSmall": "/img/belts/formal-tan-chevron-embossed-belt-01-320",
+                "srcLarge": "/img/belts/formal-tan-chevron-embossed-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZQCw7DdFyqhAAD+9kEWCl/x/1GJKqhzvh5tPeVb1LJvOotBykfAAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Tan Chevron-Embossed Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-tan-croc-embossed-belt",
+            "name": "Tan Croc-Embossed Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-tan-croc-embossed-belt-01-540",
+                "srcSmall": "/img/belts/formal-tan-croc-embossed-belt-01-320",
+                "srcLarge": "/img/belts/formal-tan-croc-embossed-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJZQCdAEKjwY1xgAA/vQKxoyJOdIief4wIg4wvtB/ULittxfTm3/cmPRrT2RJOfm1osxx/qMKgb18EAA="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Tan Croc-Embossed Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-tan-leather-belt",
+            "name": "Tan Leather Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-tan-leather-belt-01-540",
+                "srcSmall": "/img/belts/formal-tan-leather-belt-01-320",
+                "srcLarge": "/img/belts/formal-tan-leather-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJYwCdAEPg2aYAAD+9iVG/0Zr/uI+EkNyo32BgOlLSIVogsdW9w3yM5yWoPDfk/svMAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Tan Leather Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "formal-tan-smooth-belt",
+            "name": "Tan Smooth Belt",
+            "group": "formal",
+            "images": [
+              {
+                "src": "/img/belts/formal-tan-smooth-belt-01-540",
+                "srcSmall": "/img/belts/formal-tan-smooth-belt-01-320",
+                "srcLarge": "/img/belts/formal-tan-smooth-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoMAAwAA4BaJYwCw7DdF7OOwAD+9kEWTst8f86XhYVMB5Tug71Dd2IRX+pQO84+6UIAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/formal/Tan Smooth Belt__1.jpg"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "casual",
+        "name": "Casual leather belts",
+        "products": [
+          {
+            "slug": "casual-black-belt-with-yellow-stitch",
+            "name": "Black Belt with Yellow Stitch",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-black-belt-with-yellow-stitch-01-540",
+                "srcSmall": "/img/belts/casual-black-belt-with-yellow-stitch-01-320",
+                "srcLarge": "/img/belts/casual-black-belt-with-yellow-stitch-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAwAA4BaJZwAD45Ozb6IuAAA/vUjKRjgPekbLf6C0aZhjyp3rUlcRigNl0tfKdPZWqu7kbesmuaCdZdFoEAA"
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Black Belt with Yellow Stitch__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-black-casual-belt",
+            "name": "Black Casual Belt",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-black-casual-belt-01-540",
+                "srcSmall": "/img/belts/casual-black-casual-belt-01-320",
+                "srcLarge": "/img/belts/casual-black-casual-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoMAAwAA4BaJZwAAuacz3iAAP73BOPGhQ9IgV9xqlgD1pY2qq1ZE7DXnXmNRQAgAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Black Casual Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-black-double-stitch-belt",
+            "name": "Black Double-Stitch Belt",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-black-double-stitch-belt-01-540",
+                "srcSmall": "/img/belts/casual-black-double-stitch-belt-01-320",
+                "srcLarge": "/img/belts/casual-black-double-stitch-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoMAAwAA4BaJZwAAuc+W2iAAAD+9gwku/zHJ9PJIoykWMPPP5kuLevXPlOoZ8mSR/IvB2KHCAA="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Black Double-Stitch Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-black-stitched-casual-belt",
+            "name": "Black Stitched Casual Belt",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-black-stitched-casual-belt-01-540",
+                "srcSmall": "/img/belts/casual-black-stitched-casual-belt-01-320",
+                "srcLarge": "/img/belts/casual-black-stitched-casual-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoMAAwAA4BaJZwAAuVACpJVAAD+9wPh1a6kjJH+z/v+IuwXuif9fzF1ay8sySdBxwgAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Black Stitched Casual Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-black-textured-casual-belt",
+            "name": "Black Textured Casual Belt",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-black-textured-casual-belt-01-540",
+                "srcSmall": "/img/belts/casual-black-textured-casual-belt-01-320",
+                "srcLarge": "/img/belts/casual-black-textured-casual-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoMAAwAA4BaJZwAAt0LGdtIAAD+9kazHNL2oe5MPsu/qT33dWgaPL9Fzjzf9U5UUiVCPw8p/+o3JNAUSWaXMY5HsP7CAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Black Textured Casual Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-brown-perforated-belt",
+            "name": "Brown Perforated Belt",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-brown-perforated-belt-01-540",
+                "srcSmall": "/img/belts/casual-brown-perforated-belt-01-320",
+                "srcLarge": "/img/belts/casual-brown-perforated-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoMAAwAA4BaJZwC7ADdA5HgAP73EU3J23Kw7TNA75TALFmzDhkKimbFrNA1AAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Brown Perforated Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-burnished-leather-belts",
+            "name": "Burnished Leather Belts",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-burnished-leather-belts-01-540",
+                "srcSmall": "/img/belts/casual-burnished-leather-belts-01-320",
+                "srcLarge": "/img/belts/casual-burnished-leather-belts-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoMAAwAA4BaJZwAAu187uHQgAD+8LNVvFxI4X9hPC062/dhZDIk6eYlPkkvm/wdk/0MEVvSvQ/JGff1EEz3uygzsTTJ+h8AAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Burnished Leather Belts__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-classic-leather-belts",
+            "name": "Classic Leather Belts",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-classic-leather-belts-01-540",
+                "srcSmall": "/img/belts/casual-classic-leather-belts-01-320",
+                "srcLarge": "/img/belts/casual-classic-leather-belts-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoMAAwAA4BaJZwAAlmOHpkwAAD+9kD7k+rvDL9jvYDViHeiTh57r6J2km590tivr1HAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Classic Leather Belts__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-dark-brown-eyelet-belt",
+            "name": "Dark Brown Eyelet Belt",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-dark-brown-eyelet-belt-01-540",
+                "srcSmall": "/img/belts/casual-dark-brown-eyelet-belt-01-320",
+                "srcLarge": "/img/belts/casual-dark-brown-eyelet-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoMAAwAA4BaJZwAAlvrjgAA/vcRIHEXkCkrpHYmJzE5p4ZtVqg+es4EAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Dark Brown Eyelet Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-dark-brown-stitched-belt",
+            "name": "Dark Brown Stitched Belt",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-dark-brown-stitched-belt-01-540",
+                "srcSmall": "/img/belts/casual-dark-brown-stitched-belt-01-320",
+                "srcLarge": "/img/belts/casual-dark-brown-stitched-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoMAAwAA4BaJZwAAp02KwAA/vcQs9hvT+wg0pyDKz/6h01Aa7N329CAAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Dark Brown Stitched Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-dark-brown-studded-belt",
+            "name": "Dark Brown Studded Belt",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-dark-brown-studded-belt-01-540",
+                "srcSmall": "/img/belts/casual-dark-brown-studded-belt-01-320",
+                "srcLarge": "/img/belts/casual-dark-brown-studded-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoMAAwAA4BaJZwAAlvrjgAA/vcRIHEXmzlnLO0oFnd2GKSNfuqg3OcCAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Dark Brown Studded Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-distressed-brown-casual-belt",
+            "name": "Distressed Brown Casual Belt",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-distressed-brown-casual-belt-01-540",
+                "srcSmall": "/img/belts/casual-distressed-brown-casual-belt-01-320",
+                "srcLarge": "/img/belts/casual-distressed-brown-casual-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAAwAA4BaJZwCsADcT9lEkAAA/u5cCCM9y86W7kGU8amM3AJPrqZNQL6vPn/WF1YWqiyvA3UGKmtHy9MM21ttdk9HpuxIYAA="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Distressed Brown Casual Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-eyelet-leather-belts",
+            "name": "Eyelet Leather Belts",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-eyelet-leather-belts-01-540",
+                "srcSmall": "/img/belts/casual-eyelet-leather-belts-01-320",
+                "srcLarge": "/img/belts/casual-eyelet-leather-belts-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoMAAwAA4BaJZwAAlwvqWXAAP71RRfwZLgUdsQArjHevuChIa/VhGt7SAp2Wzh4TpHduKAA"
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Eyelet Leather Belts__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-plain-leather-belts",
+            "name": "Plain Leather Belts",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-plain-leather-belts-01-540",
+                "srcSmall": "/img/belts/casual-plain-leather-belts-01-320",
+                "srcLarge": "/img/belts/casual-plain-leather-belts-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoMAAwAA4BaJZwAAlwwral0AP72QRZOzggOdp6l12a6jNUrqu8dZIrX4s3Kgkseo4AAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Plain Leather Belts__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-rugged-stitched-belts",
+            "name": "Rugged Stitched Belts",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-rugged-stitched-belts-01-540",
+                "srcSmall": "/img/belts/casual-rugged-stitched-belts-01-320",
+                "srcLarge": "/img/belts/casual-rugged-stitched-belts-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAQCdASoMAAwAA4BaJYwAAu187jYAAP63t6RKrPYNFNGh6F8krHQ49Es5sgMO+rAiGjKMll+qUBgdUksAS8O4j8vSjT+Fdrgo+sxB79uADgAA"
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Rugged Stitched Belts__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-stitched-leather-belts",
+            "name": "Stitched Leather Belts",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-stitched-leather-belts-01-540",
+                "srcSmall": "/img/belts/casual-stitched-leather-belts-01-320",
+                "srcLarge": "/img/belts/casual-stitched-leather-belts-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoMAAwAA4BaJZwAAn/ezs9TwAD+9xE5ftjtOpJ01wv6IaC2N5xyukSJwEad6+18DW3FAAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Stitched Leather Belts__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-tan-casual-belt",
+            "name": "Tan Casual Belt",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-tan-casual-belt-01-540",
+                "srcSmall": "/img/belts/casual-tan-casual-belt-01-320",
+                "srcLarge": "/img/belts/casual-tan-casual-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoMAAwAA4BaJQBYdh6U6uZZv+HAAP7zrxouwlBrOrHMtUJ4pCUqJsJiqpHg5z6z4Qcb5XpmUy3Mh9kJYo/SNSAAAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Tan Casual Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "casual-tan-contrast-stitch-belt",
+            "name": "Tan Contrast-Stitch Belt",
+            "group": "casual",
+            "images": [
+              {
+                "src": "/img/belts/casual-tan-contrast-stitch-belt-01-540",
+                "srcSmall": "/img/belts/casual-tan-contrast-stitch-belt-01-320",
+                "srcLarge": "/img/belts/casual-tan-contrast-stitch-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoMAAwAA4BaJYwCw7EPD34kykAAAP72RrApgl/3OUWhy3wcLD/Nvx9V/bnmtlHYJHQXWd+aBTjJovfCZ3fionKoAAA="
+              }
+            ],
+            "source": [
+              "refined/belts/casual/Tan Contrast-Stitch Belt__1.jpg"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "womens",
+        "name": "Women's belts",
+        "products": [
+          {
+            "slug": "womens-gold-metallic-belt",
+            "name": "Gold Metallic Belt",
+            "group": "womens",
+            "images": [
+              {
+                "src": "/img/belts/womens-gold-metallic-belt-01-540",
+                "srcSmall": "/img/belts/womens-gold-metallic-belt-01-320",
+                "srcLarge": "/img/belts/womens-gold-metallic-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoMAAwAA4BaJYwCw7EOgjtDYAAA/vYMIv3l0YSLfPrkmYJcsLfTZj9etXwB1AAA"
+              }
+            ],
+            "source": [
+              "refined/belts/womens/Gold Metallic Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "womens-leopard-print-waist-belt",
+            "name": "Leopard Print Waist Belt",
+            "group": "womens",
+            "images": [
+              {
+                "src": "/img/belts/womens-leopard-print-waist-belt-01-540",
+                "srcSmall": "/img/belts/womens-leopard-print-waist-belt-01-320",
+                "srcLarge": "/img/belts/womens-leopard-print-waist-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoMAAwAA4BaJZwC7AEPEH6fFAAA/vcFUiqQ8VdHt8fLanM3mlhyGBhGBO0TZfYRp4AAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/womens/Leopard Print Waist Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "womens-lilac-metallic-belt",
+            "name": "Lilac Metallic Belt",
+            "group": "womens",
+            "images": [
+              {
+                "src": "/img/belts/womens-lilac-metallic-belt-01-540",
+                "srcSmall": "/img/belts/womens-lilac-metallic-belt-01-320",
+                "srcLarge": "/img/belts/womens-lilac-metallic-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoMAAwAA4BaJZQAAtubFf9YAAD+8KcKUxcgaij1ZRGdZO2/1Fdwjuap9WdncQ8jnWMKwyK7XxvLO83k7IAAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/womens/Lilac Metallic Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "womens-rose-gold-metallic-belt",
+            "name": "Rose Gold Metallic Belt",
+            "group": "womens",
+            "images": [
+              {
+                "src": "/img/belts/womens-rose-gold-metallic-belt-01-540",
+                "srcSmall": "/img/belts/womens-rose-gold-metallic-belt-01-320",
+                "srcLarge": "/img/belts/womens-rose-gold-metallic-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoMAAwAA4BaJYwCdAD0Z0SCf90AAP72RrApjdOWvStIElJP0rFq3EDf6PoezbexWnXtVEGEdcAAAA=="
+              }
+            ],
+            "source": [
+              "refined/belts/womens/Rose Gold Metallic Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "womens-silver-belt",
+            "name": "Silver Belt",
+            "group": "womens",
+            "images": [
+              {
+                "src": "/img/belts/womens-silver-belt-01-540",
+                "srcSmall": "/img/belts/womens-silver-belt-01-320",
+                "srcLarge": "/img/belts/womens-silver-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACQAQCdASoMAAwAA4BaJZwAAuXm8YAA/vcFWfKKRp4gGYXLlKlkf1RAQAA="
+              }
+            ],
+            "source": [
+              "refined/belts/womens/Silver Belt__1.jpg"
             ]
           }
         ]
@@ -1089,54 +2632,75 @@
         "name": "Non-leather belts",
         "products": [
           {
-            "slug": "non-leather-elastic",
-            "name": "Elastic",
+            "slug": "non-leather-braided-stretch-belt",
+            "name": "Braided Stretch Belt",
             "group": "non-leather",
             "images": [
               {
-                "src": "/img/belts/non-leather-elastic-01-540",
-                "srcSmall": "/img/belts/non-leather-elastic-01-320",
+                "src": "/img/belts/non-leather-braided-stretch-belt-01-540",
+                "srcSmall": "/img/belts/non-leather-braided-stretch-belt-01-320",
+                "srcLarge": "/img/belts/non-leather-braided-stretch-belt-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJZwC7ADw21fYYsNQAP74GeeAEi7by8derJi1FROjdxw802NFvnEXSZSNbEXnz7GnL5d6yXpoppzw0tPuBHTAAAA="
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoMAAwAA4BaJZwC7AEOwTYL1AAA/vcE46bkqo4ajvGhr3CLq58VXx8bddRRx71rugAAAA=="
               }
             ],
             "source": [
-              "home page/belts/non leather/elastic.webp"
+              "refined/belts/non-leather/Braided Stretch Belt__1.jpg"
             ]
           },
           {
-            "slug": "non-leather-nylon",
-            "name": "Nylon",
+            "slug": "non-leather-elastic-belt",
+            "name": "Elastic Belt",
             "group": "non-leather",
             "images": [
               {
-                "src": "/img/belts/non-leather-nylon-01-540",
-                "srcSmall": "/img/belts/non-leather-nylon-01-320",
+                "src": "/img/belts/non-leather-elastic-belt-01-540",
+                "srcSmall": "/img/belts/non-leather-elastic-belt-01-320",
+                "srcLarge": "/img/belts/non-leather-elastic-belt-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoMAAwAA4BaJZwAD4lvsldxwMcAAP71WTAjR3hBFqt90BKvz381fwZq1tx5RGGptDpZ08pKZ6d4FO+fFDcQOWX3loJ1lgAA"
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoMAAwAA4BaJQBOgMW+yt+qQcj0AAD+8o0s7kykJWarHMkR9QAre1Urw6Vt5L0q64trTQfgP9IMEGqfxmZnNPkCZ7RsppVxgjMB378v6AA="
               }
             ],
             "source": [
-              "home page/belts/non leather/nylon.webp"
+              "refined/belts/non-leather/Elastic Belt__1.jpg"
             ]
           },
           {
-            "slug": "non-leather-pu",
-            "name": "PU",
+            "slug": "non-leather-nylon-belt",
+            "name": "Nylon Belt",
             "group": "non-leather",
             "images": [
               {
-                "src": "/img/belts/non-leather-pu-01-540",
-                "srcSmall": "/img/belts/non-leather-pu-01-320",
+                "src": "/img/belts/non-leather-nylon-belt-01-540",
+                "srcSmall": "/img/belts/non-leather-nylon-belt-01-320",
+                "srcLarge": "/img/belts/non-leather-nylon-belt-01-800",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoMAAwAA4BaJZwAD42QeFXRRNAAAP74GeA+D0klOVnj3oCR8g7kTkgSrJJq8JSpbWMpryPP30328sa2lQdeApWdDQ1gRhPNO3FAAA=="
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoMAAwAA4BaJZQAAl22iy8YAAD+8m/8jdMSJzoDytMeZrYkWUkNlqSEOEuRnJFo9cTPLi586/Q0wOTtevOHBMvUTYbBTLAKAAA="
               }
             ],
             "source": [
-              "home page/belts/non leather/pu.webp"
+              "refined/belts/non-leather/Nylon Belt__1.jpg"
+            ]
+          },
+          {
+            "slug": "non-leather-pu-belt",
+            "name": "PU Belt",
+            "group": "non-leather",
+            "images": [
+              {
+                "src": "/img/belts/non-leather-pu-belt-01-540",
+                "srcSmall": "/img/belts/non-leather-pu-belt-01-320",
+                "srcLarge": "/img/belts/non-leather-pu-belt-01-800",
+                "width": 540,
+                "height": 540,
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoMAAwAA4BaJZwC7AEQ5TcghqAAAP71SdxtoywnVbzq7eoWMn5F/eUYR2SyXatYIkbNHpbvZWxUx4bAn8HF2fHqhUDcri3oVgEQAAAA"
+              }
+            ],
+            "source": [
+              "refined/belts/non-leather/PU Belt__1.jpg"
             ]
           }
         ]
@@ -1178,7 +2742,7 @@
           },
           {
             "slug": "bags-carry-on",
-            "name": "Carry-On",
+            "name": "Carry-on",
             "group": "bags",
             "images": [
               {

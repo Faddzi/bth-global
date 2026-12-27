@@ -1,6 +1,6 @@
 import data from "@/content/catalog.json";
 
-export type Img = { src: string; srcSmall: string; width: number; height: number; blur: string };
+export type Img = { src: string; srcSmall: string; srcLarge?: string; width: number; height: number; blur: string };
 export type Product = { slug: string; name: string; group: string; images: Img[]; source: string[] };
 export type Group = { slug: string; name: string; products: Product[] };
 export type Category = { slug: string; name: string; fabric: boolean; cover: Img; groups: Group[] };
@@ -21,3 +21,7 @@ export function findProduct(category: string, slug: string) {
 }
 
 export const withBase = (path: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${path}`;
+
+// Category pages are built and approved one at a time. Only these get pages for now.
+export const READY = ["belts"];
+export const isReady = (slug: string) => READY.includes(slug);

@@ -16,13 +16,17 @@ const label = "block text-[15px] font-medium";
 export default function EnquiryForm() {
   const [status, setStatus] = useState<Status>({ kind: "idle" });
   const [category, setCategory] = useState("");
+  const [products, setProducts] = useState("");
   const [fileError, setFileError] = useState("");
   const started = useRef(Date.now());
   const statusRef = useRef<HTMLDivElement>(null);
 
   // /contact/?category=fabrics preselects a category (links from product pages).
   useEffect(() => {
-    const c = new URLSearchParams(window.location.search).get("category");
+    const q = new URLSearchParams(window.location.search);
+    const c = q.get("category");
+    const p = q.get("product");
+    if (p) setProducts(p.slice(0, 300));
     const match = catalog.find((x) => x.slug === c);
     if (match) setCategory(match.name);
   }, []);
@@ -57,6 +61,7 @@ export default function EnquiryForm() {
       if (res.ok && json.ok) {
         form.reset();
         setCategory("");
+        setProducts("");
         setStatus({ kind: "sent" });
       } else {
         setStatus({ kind: "error", message: json.error || "Your enquiry could not be sent. Please try again." });
@@ -119,7 +124,7 @@ export default function EnquiryForm() {
 
       <div className="sm:col-span-2">
         <label htmlFor="f-products" className={label}>Products</label>
-        <input id="f-products" name="products" maxLength={300} placeholder="For example: cotton spandex fabric, reversible leather belts" className={field} />
+        <input id="f-products" name="products" value={products} onChange={(e) => setProducts(e.target.value)} maxLength={300} placeholder="For example: cotton spandex fabric, reversible leather belts" className={field} />
       </div>
       <div>
         <label htmlFor="f-qty" className={label}>Quantity</label>
