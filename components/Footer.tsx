@@ -45,7 +45,10 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <p className="mx-auto max-w-[1440px] px-4 py-6 text-sm text-white/60 md:px-8">© {new Date().getFullYear()} BTH Global</p>
+        <div className="mx-auto flex max-w-[1440px] flex-col gap-2 px-4 py-6 text-sm text-white/60 sm:flex-row sm:justify-between md:px-8">
+          <p>© {new Date().getFullYear()} BTH Global</p>
+          <p>Developed &amp; maintained by 772.com</p>
+        </div>
       </div>
     </footer>
   );
