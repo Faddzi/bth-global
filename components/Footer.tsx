@@ -47,7 +47,12 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-[1440px] flex-col gap-2 px-4 py-6 text-sm text-white/60 sm:flex-row sm:justify-between md:px-8">
           <p>© {new Date().getFullYear()} BTH Global</p>
-          <p>Developed &amp; maintained by 772.com</p>
+          <p>
+            Developed &amp; maintained by{" "}
+            <a href="https://seven72.com" className="underline underline-offset-2 hover:text-white">
+              seven72.com
+            </a>
+          </p>
         </div>
       </div>
     </footer>
