@@ -9,7 +9,7 @@ import { categories, fix, skip, hidden } from "./catalog.config.mjs";
 
 const SOURCE = process.env.SOURCE_DIR || "/mnt/project-files/bth global";
 const OUT = "public/img";
-const WIDTHS = [320, 540, 800];
+const WIDTHS = [320, 540, 800, 1200];
 const EXT = /\.(jpe?g|png|webp|avif)$/i;
 
 const clean = (s) => s.replace(/[\u200b\u200c\u200d\ufeff]/g, "").replace(/\s+/g, " ").trim();
@@ -25,7 +25,20 @@ function productName(file) {
   return titleCase(base.replace(/\s*-\s*/g, "-"));
 }
 
-async function exportImage(src, outBase) {
+// Sharpened copies of soft photos live in hd/ with the same relative path (always .jpg).
+async function pickSource(src) {
+  const rel = path.relative(SOURCE, src);
+  const hd = path.join(SOURCE, "hd", rel.replace(/\.[a-z]+$/i, ".jpg"));
+  try {
+    await fs.access(hd);
+    return hd;
+  } catch {
+    return src;
+  }
+}
+
+async function exportImage(original, outBase) {
+  const src = await pickSource(original);
   const img = sharp(src).rotate();
   const meta = await img.metadata();
   const files = {};
@@ -42,6 +55,7 @@ async function exportImage(src, outBase) {
     src: files[540],
     srcSmall: files[320],
     ...(files[800] ? { srcLarge: files[800] } : {}),
+    ...(files[1200] ? { srcXL: files[1200] } : {}),
     width: Math.min(540, meta.width),
     height: Math.round((Math.min(540, meta.width) / meta.width) * meta.height),
     blur: `data:image/webp;base64,${blur.toString("base64")}`,

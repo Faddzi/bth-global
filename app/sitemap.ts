@@ -16,8 +16,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...READY.flatMap((slug) => {
       const c = getCategory(slug)!;
       return [
-        page(`/products/${slug}/`, 0.9, "monthly", [`${SITE}${c.cover.srcLarge ?? c.cover.src}.webp`]),
-        ...c.groups.flatMap((g) => g.products.map((p) => page(`/products/${slug}/${p.slug}/`, 0.6, "monthly", p.images.map((i) => `${SITE}${i.srcLarge ?? i.src}.webp`)))),
+        page(`/products/${slug}/`, 0.9, "monthly", [`${SITE}${c.cover.srcXL ?? c.cover.srcLarge ?? c.cover.src}.webp`]),
+        ...c.groups.flatMap((g) => g.products.map((p) => page(`/products/${slug}/${p.slug}/`, 0.6, "monthly", p.images.map((i) => `${SITE}${i.srcXL ?? i.srcLarge ?? i.src}.webp`)))),
       ];
     }),
   ];

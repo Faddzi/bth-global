@@ -6,7 +6,7 @@ import type { Category, Group, Img, Product } from "@/lib/catalog";
 export const SITE = "https://bthglobalindia.com";
 export const BRAND = "BTH Global";
 export const abs = (path: string) => `${SITE}${path}`;
-export const imgUrl = (img: Img) => abs(`${img.srcLarge ?? img.src}.webp`);
+export const imgUrl = (img: Img) => abs(`${img.srcXL ?? img.srcLarge ?? img.src}.webp`);
 
 export function pageMeta({ title, description, path, image, absoluteTitle }: { title: string; description: string; path: string; image?: string; absoluteTitle?: boolean }): Metadata {
   const full = absoluteTitle ? title : `${title} | ${BRAND}`;

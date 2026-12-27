@@ -12,7 +12,8 @@ type Props = {
 // because a static export can't run the next/image optimiser.
 export default function Picture({ img, alt, sizes, className, priority }: Props) {
   const set = (ext: string) =>
-    `${withBase(img.srcSmall)}.${ext} 320w, ${withBase(img.src)}.${ext} 540w` + (img.srcLarge ? `, ${withBase(img.srcLarge)}.${ext} 800w` : "");
+    `${withBase(img.srcSmall)}.${ext} 320w, ${withBase(img.src)}.${ext} 540w` + (img.srcLarge ? `, ${withBase(img.srcLarge)}.${ext} 800w` : "") +
+    (img.srcXL ? `, ${withBase(img.srcXL)}.${ext} 1200w` : "");
   return (
     <picture>
       <source type="image/avif" srcSet={set("avif")} sizes={sizes} />

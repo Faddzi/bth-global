@@ -13,13 +13,13 @@ async function og(src, out) {
     .toFile(out);
   n++;
 }
-for (const c of catalog) await og(`public${c.cover.srcLarge ?? c.cover.src}.webp`, `public/og/${c.slug}.jpg`);
+for (const c of catalog) await og(`public${c.cover.srcXL ?? c.cover.srcLarge ?? c.cover.src}.webp`, `public/og/${c.slug}.jpg`);
 for (const c of catalog)
   for (const g of c.groups)
     for (const p of g.products) {
       const img = p.images[0];
       if (!img) continue;
-      const src = `public${img.srcLarge ?? img.src}.webp`;
+      const src = `public${img.srcXL ?? img.srcLarge ?? img.src}.webp`;
       await og(src, `public/og/${c.slug}/${p.slug}.jpg`);
     }
 console.log("og images", n);
