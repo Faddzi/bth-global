@@ -26,7 +26,13 @@ About
 - "What we supply": one line per category, written from the folder contents
 - "How we work": 3 steps (send an enquiry / we get in touch / production and export)
 
+Contact
+- Intro: "Tell us what you are looking for and we will get back to you. You can ask about a single product or a full range."
+- "What helps us reply": 4 tips (products, quantities, date, reference files)
+
 ## Placeholders and gaps
+
+- Enquiry form recipient: not set. `public/enquiry.php` reads `enquiry-config.php` from the folder above public_html on Hostinger (`<?php return ['to' => '...', 'from' => 'website@bthglobalindia.com'];`). The `from` mailbox must exist on the domain. On the GitHub staging site the form shows a "preview can't send" message instead of posting.
 
 - Phone, WhatsApp, email, address, social links: not supplied. The site uses the enquiry form only; the mobile bar shows "Send an enquiry" until numbers are confirmed.
 - Ceramics and paints: one cover photo each, no products ("Range on request").
