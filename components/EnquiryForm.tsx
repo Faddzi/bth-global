@@ -172,6 +172,10 @@ export default function EnquiryForm() {
             {status.message}
           </div>
         )}
+        <p className="mb-5 text-[15px] text-muted">
+          We use your details only to reply to your enquiry. See our{" "}
+          <a href={withBase("/privacy/")} className="text-teal-deep underline underline-offset-4">privacy page</a>.
+        </p>
         <button type="submit" disabled={status.kind === "sending"} className="w-full bg-teal-deep px-8 py-4 text-base font-medium text-white hover:bg-ink disabled:opacity-60 sm:w-auto">
           {status.kind === "sending" ? "Sending…" : "Send enquiry"}
         </button>

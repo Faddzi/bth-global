@@ -23,5 +23,5 @@ export function findProduct(category: string, slug: string) {
 export const withBase = (path: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${path}`;
 
 // Category pages are built and approved one at a time. Only these get pages for now.
-export const READY = ["belts", "leather-goods"];
+export const READY = ["apparel", "fabrics", "belts", "leather-goods", "corporate-gifting", "trims-labels", "ceramics", "paints"];
 export const isReady = (slug: string) => READY.includes(slug);

@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site}/`, changeFrequency: "monthly", priority: 1 },
     { url: `${site}/about/`, changeFrequency: "yearly", priority: 0.5 },
     { url: `${site}/contact/`, changeFrequency: "yearly", priority: 0.6 },
+    { url: `${site}/privacy/`, changeFrequency: "yearly", priority: 0.2 },
     ...READY.flatMap((slug) => {
       const c = getCategory(slug)!;
       return [

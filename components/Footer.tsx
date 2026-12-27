@@ -35,6 +35,11 @@ export default function Footer() {
                   Send an enquiry
                 </Link>
               </li>
+              <li>
+                <Link href="/privacy/" className="hover:text-white">
+                  Privacy
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
