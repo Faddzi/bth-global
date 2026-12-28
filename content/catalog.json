@@ -6,9 +6,11 @@
     "cover": {
       "src": "/img/apparel/apparel-cover-540",
       "srcSmall": "/img/apparel/apparel-cover-320",
+      "srcLarge": "/img/apparel/apparel-cover-800",
+      "srcXL": "/img/apparel/apparel-cover-1200",
       "width": 540,
       "height": 540,
-      "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAgCdASoMAAwAA4BaJZwCw7EO/1WMW2AAAP74EESB8puLHV8wIUDfHScX6iGtYp3lS7k13AAAAA=="
+      "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAgCdASoMAAwAA4BaJZwC7AEPDovxZ4mAAP74EESB8o4PVKzVryQTnKIehKd4y/Hm2ReG67gAAA=="
     },
     "groups": [
       {
@@ -24,9 +26,10 @@
                 "src": "/img/apparel/t-shirts-cotton-satin-01-540",
                 "srcSmall": "/img/apparel/t-shirts-cotton-satin-01-320",
                 "srcLarge": "/img/apparel/t-shirts-cotton-satin-01-800",
+                "srcXL": "/img/apparel/t-shirts-cotton-satin-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoMAAwAA4BaJZQCw7Dp8RJmvAAA/vZGsKV+bbOu0mO2DJP6h4bzMDAIpcnaD1gPWMgAAA=="
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoMAAwAA4BaJZQCw7DpjyX8AAD+9kawpX5ts67SY7YMlPvw/EM/4URK/Ui/VIQitG4wAA=="
               }
             ],
             "source": [
@@ -42,9 +45,10 @@
                 "src": "/img/apparel/t-shirts-crew-neck-01-540",
                 "srcSmall": "/img/apparel/t-shirts-crew-neck-01-320",
                 "srcLarge": "/img/apparel/t-shirts-crew-neck-01-800",
+                "srcXL": "/img/apparel/t-shirts-crew-neck-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoMAAwAA4BaJZwAD45NaMDEUCA8AAD+yrPZ8QPtf1wp0TqxO7jymw013dV31nI9K/wkeI/apqXsI6wCy/8f9iWs3XN1g69duKrBIGsAzd8rs+BAAAA="
+                "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoMAAwAA4BaJZwAD45KDLH/afAA/sqz6nTO9r+uFOidWJ3ceU2Gmu7rrG2831OdM3xWGXB3iyNv6UpOnwB412yq8+h+MR4EecJeySOgUUXezYZ+ahAAAA=="
               }
             ],
             "source": [
@@ -60,17 +64,19 @@
                 "src": "/img/apparel/t-shirts-dry-fit-01-540",
                 "srcSmall": "/img/apparel/t-shirts-dry-fit-01-320",
                 "srcLarge": "/img/apparel/t-shirts-dry-fit-01-800",
+                "srcXL": "/img/apparel/t-shirts-dry-fit-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJZQATgA2N5lCXQgA/uKNbs7yQZDfMl/cvJ1lQEObp00lnfECQBQ8bXbNgf44jY0OI3ueYZ4+/ZoWBsdzvO9ohh9+lmAA"
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoMAAwAA4BaJZQAD46v4BPHQAD+4o1uzvIn5qC/6Psqn57aV/GCfQ/z6nIgnI06cRbn0/WFSwbznvOlrmK5T+ZbnoXrqRpC0oOoKy8XAAA="
               },
               {
                 "src": "/img/apparel/t-shirts-dry-fit-02-540",
                 "srcSmall": "/img/apparel/t-shirts-dry-fit-02-320",
                 "srcLarge": "/img/apparel/t-shirts-dry-fit-02-800",
+                "srcXL": "/img/apparel/t-shirts-dry-fit-02-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoMAAwAA4BaJZQATgA2ORlCXQgA/uKNbs7yQZUfMl/cvJ1rQEOhNI0lnfECRAs/fR+P3P+sKezPWdby2PjcHfZoWBsdzvO/41q9+8XAAAA="
+                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAQCdASoMAAwAA4BaJZQAD46v3/QAAP7ijW7O84vEWzb+1ystZB9NXOU8Pjm4bJRr1HgnJnt8t/jiRjaqNjdxmOc4H+zQsDY7tiIzigwJtyNd4uAAAA=="
               }
             ],
             "source": [
@@ -87,9 +93,10 @@
                 "src": "/img/apparel/t-shirts-henley-01-540",
                 "srcSmall": "/img/apparel/t-shirts-henley-01-320",
                 "srcLarge": "/img/apparel/t-shirts-henley-01-800",
+                "srcXL": "/img/apparel/t-shirts-henley-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJZQAAuzX81lfBt1wAP7rwftbskqUBtzgJIt3+52bOZknuHgGaqEG2ixUz754mUIw1aKSagwopbZrFr4DGee8XAA="
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJZQAAuyiNtC6/wuAAP7rwftbskqUBtzgJIt3+52bOZkljmcng8O/VbzDX94Hx1lnRedxNZwbgVw7MW187f6WYAA="
               }
             ],
             "source": [
@@ -105,9 +112,10 @@
                 "src": "/img/apparel/t-shirts-hoodie-01-540",
                 "srcSmall": "/img/apparel/t-shirts-hoodie-01-320",
                 "srcLarge": "/img/apparel/t-shirts-hoodie-01-800",
+                "srcXL": "/img/apparel/t-shirts-hoodie-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJYgCdADREjku/QAA/vZGsxyxf/Dy8vOP2h33jqd6jHjM6EmO823RBtpScvOj5ya0mQOVHACtHfWONDu3V+8qVdrtAAAA"
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoMAAwAA4BaJQBOgMXrrG4MSa+QAP72RrARTjA+kLCdNfZeefIDIGfi24ac0+b5ExBB95P7AKpha6aGIyJuVJ3thNAZ+FABodvsgAAA"
               }
             ],
             "source": [
@@ -123,9 +131,10 @@
                 "src": "/img/apparel/t-shirts-oversized-01-540",
                 "srcSmall": "/img/apparel/t-shirts-oversized-01-320",
                 "srcLarge": "/img/apparel/t-shirts-oversized-01-800",
+                "srcXL": "/img/apparel/t-shirts-oversized-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoMAAwAA4BaJbACdADJQQ6egAD+9UnD35XIGQ9DLE1I+pkFh+Ni6LK1a/0rIlSMdDp+/TkwR/vXSFoY5EavOlOt0KrbeskMY2zK+oWTZgAAAA=="
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoMAAwAA4BaJbACdADJQQ+QcAD+9UnD35XIGQ9DLE1I+pkFh+Ni6LK1a/0rIlSMdOdEQE7ppWn+hMT8RY2IMq9jSmI0hsRzGkp+g7dlAAA="
               }
             ],
             "source": [
@@ -141,9 +150,10 @@
                 "src": "/img/apparel/t-shirts-prints-01-540",
                 "srcSmall": "/img/apparel/t-shirts-prints-01-320",
                 "srcLarge": "/img/apparel/t-shirts-prints-01-800",
+                "srcXL": "/img/apparel/t-shirts-prints-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMAAwAA4BaJZwAD4zQhcFosZf4AP7rxH2r8yBbNutwqZHVbY6zopigTl2DfLHwHYVZI9bpT3D8Mx08hnzxE0OQRWT2NFGAQQKThsCnHL+vvgAA"
+                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoMAAwAA4BaJZwAD4rw1slK3VZxgAD+68R9q/MgWx0RLwhNlioyM+BvH55e5fEsWo1tsipFIG8y1gBDCxVM67T3kjxW7IGSz1RptuOYT+ZwAA=="
               }
             ],
             "source": [
@@ -159,9 +169,10 @@
                 "src": "/img/apparel/t-shirts-tank-tops-01-540",
                 "srcSmall": "/img/apparel/t-shirts-tank-tops-01-320",
                 "srcLarge": "/img/apparel/t-shirts-tank-tops-01-800",
+                "srcXL": "/img/apparel/t-shirts-tank-tops-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoMAAwAA4BaJZwAAv93DF58AAD+9hM3f81GOstPHD8IkjbmXQ8v+7JDYsTK9JH9qGOGYjSFlQvfbcMEq6eWbOzcIAA="
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMAAwAA4BaJZwAAv93HAx+AAD+9hIWf4DizCufHD8IlbViY/rPCn/aoXFDjzD20O8jWqVwVvO+8ufA69Gs9oSpv+7YEAAA"
               }
             ],
             "source": [
@@ -183,9 +194,10 @@
                 "src": "/img/apparel/shirts-cotton-01-540",
                 "srcSmall": "/img/apparel/shirts-cotton-01-320",
                 "srcLarge": "/img/apparel/shirts-cotton-01-800",
+                "srcXL": "/img/apparel/shirts-cotton-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMAAwAA4BaJaAC7AYula5slUYAAP72Rq/I9d1aywpBcWZVzqnWj4VvO8CUQalaobAlt9dy9VJdH+UC0uAnNsZbcQTwgmyYAdFMv6uHh+AAAA=="
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoMAAwAA4BaJZgC7AYtpa5rnpYAAP72Rq99uHyite8F3I0mEpRXC2PWWbVeJZjtBZi1VvK6fGIdLdrVGAQdGmtwqqvUKWeAHRTL95ByQAA="
               }
             ],
             "source": [
@@ -201,9 +213,10 @@
                 "src": "/img/apparel/shirts-cotton-satin-01-540",
                 "srcSmall": "/img/apparel/shirts-cotton-satin-01-320",
                 "srcLarge": "/img/apparel/shirts-cotton-satin-01-800",
+                "srcXL": "/img/apparel/shirts-cotton-satin-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMAAwAA4BaJZQAArCtQN4CAAD+8o0mXuIpKthvtoDWB4b2w285OtKQlqhXBvpUVxNCY/J9cjMwwFuJI64qd0LKG3G0caWQV+8XAAAA"
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJZQAArCtQN4YcwAA/vKNJl7iKSrYb7aA1geG9sNvOTrSkJaoVwb6VFcTQmPyfXIzMMBbiSOuKndCyhtxtHGlkFfvFwAA"
               }
             ],
             "source": [
@@ -219,9 +232,10 @@
                 "src": "/img/apparel/shirts-giza-01-540",
                 "srcSmall": "/img/apparel/shirts-giza-01-320",
                 "srcLarge": "/img/apparel/shirts-giza-01-800",
+                "srcXL": "/img/apparel/shirts-giza-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZwAAl3MoOaoAAD+9hPIi3wj9l3CT1rQKMBsEj0b4uZs8j3jg8CAAAA="
+                "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoMAAwAA4BaJZwAAl2b+9XgAP72E8iLfB4k7w2awbbpXhz0b4uYeLhQgAA="
               }
             ],
             "source": [
@@ -237,9 +251,10 @@
                 "src": "/img/apparel/shirts-linen-01-540",
                 "srcSmall": "/img/apparel/shirts-linen-01-320",
                 "srcLarge": "/img/apparel/shirts-linen-01-800",
+                "srcXL": "/img/apparel/shirts-linen-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoMAAwAA4BaJZwAAudJ7of2gAD+9kYXddfgGjjfpiw+K5I9bgjaI8IXl7xcAA=="
+                "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoMAAwAA4BaJZwAAudKByKWAAD+9kYXddfgGjmQMYwNgfIS/OzgEIHn/bxcAA=="
               }
             ],
             "source": [
@@ -255,9 +270,10 @@
                 "src": "/img/apparel/shirts-polycotton-01-540",
                 "srcSmall": "/img/apparel/shirts-polycotton-01-320",
                 "srcLarge": "/img/apparel/shirts-polycotton-01-800",
+                "srcXL": "/img/apparel/shirts-polycotton-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoMAAwAA4BaJZQAAxYf94PR2AAA/vZGHTGu6B6akSCb/CE8BDl9ijEkxrxg7nivkr9zIAAA"
+                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoMAAwAA4BaJZwAAxX/vlmMAP72Rh0A+Yl+GTmemNaWU73Fzav0TRYx+M870aBmrj3eLgAA"
               }
             ],
             "source": [
@@ -273,17 +289,19 @@
                 "src": "/img/apparel/shirts-prints-01-540",
                 "srcSmall": "/img/apparel/shirts-prints-01-320",
                 "srcLarge": "/img/apparel/shirts-prints-01-800",
+                "srcXL": "/img/apparel/shirts-prints-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoMAAwAA4BaJZQCdAEPABdlOaAA/vUdlf+xCoLP110nW/344FPCfTkwBpPJTYG/hAA="
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoMAAwAA4BaJZQCdAEPABdwEcAA/vUdlnl2kpOWCQsoK04EMD9chsxfg0vpLBM2loAAAA=="
               },
               {
                 "src": "/img/apparel/shirts-prints-02-540",
                 "srcSmall": "/img/apparel/shirts-prints-02-320",
                 "srcLarge": "/img/apparel/shirts-prints-02-800",
+                "srcXL": "/img/apparel/shirts-prints-02-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoMAAwAA4BaJZwAAhbgmGAAAP7z+jHP9p6K5/ICwHidSDavGTy6VU2biJKlGkSqwVI69doypYW3TgV6u7Ol/soYkWVjtKEAAAA="
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoMAAwAA4BaJZwAAhbgmGAAAP7z+jHP9p6K5/ICwHidSDavGTy6VU2biJKlGkSqwVI69Yeb1Z89mYls7S1+sFvZOCyX8dAgAAA="
               }
             ],
             "source": [
@@ -300,9 +318,10 @@
                 "src": "/img/apparel/shirts-stripes-01-540",
                 "srcSmall": "/img/apparel/shirts-stripes-01-320",
                 "srcLarge": "/img/apparel/shirts-stripes-01-800",
+                "srcXL": "/img/apparel/shirts-stripes-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAAwAA4BaJagCdADW+LnZ8AAA/vVHTnOQ6PeQ1BwPe6o4STc7vkPIC5tvYu30/AKPRfFd+t/bSz6LGHKDRVDoPqLAMnw+QAA="
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoMAAwAA4BaJagCdADc0iww+AAA/vVHTnOQ6O1CY8k7HOeH00ROgzxcedtfL6eu/lClC+Bsn6D67wy7rhNmJZOlDrJC4AAA"
               }
             ],
             "source": [
@@ -318,9 +337,10 @@
                 "src": "/img/apparel/shirts-viscose-01-540",
                 "srcSmall": "/img/apparel/shirts-viscose-01-320",
                 "srcLarge": "/img/apparel/shirts-viscose-01-800",
+                "srcXL": "/img/apparel/shirts-viscose-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoMAAwAA4BaJYgCdAEKbmWjvPgA/vZGLWmGfmdBjOq5vJefYkoNjjuv6L/5b8mUxGkGH6AA"
+                "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoMAAwAA4BaJZACdAEKasFi5dAA/vZGLW3M2qACUKMrLqFfCRdeQ3V1OsRoww8qOUxGkGH6AAA="
               }
             ],
             "source": [
@@ -342,9 +362,10 @@
                 "src": "/img/apparel/mens-innerwear-boxer-01-540",
                 "srcSmall": "/img/apparel/mens-innerwear-boxer-01-320",
                 "srcLarge": "/img/apparel/mens-innerwear-boxer-01-800",
+                "srcXL": "/img/apparel/mens-innerwear-boxer-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoMAAwAA4BaJZQCw7ELYyuKXWgAAP7ws1WyjDC/drZawT8mC7ZWHCqR6IVpiije4gnHLH5QXcjdEKbEUzwAAA=="
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoMAAwAA4BaJZQCdAELMpBEEAD+8LNVsowwv3a2Vzdr7nHhvW3BWziyClzBxCKeB4XK+68MiczYVPdZtgAAAA=="
               }
             ],
             "source": [
@@ -360,9 +381,10 @@
                 "src": "/img/apparel/mens-innerwear-brief-01-540",
                 "srcSmall": "/img/apparel/mens-innerwear-brief-01-320",
                 "srcLarge": "/img/apparel/mens-innerwear-brief-01-800",
+                "srcXL": "/img/apparel/mens-innerwear-brief-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQAgCdASoMAAwAA4BaJZwAD4cxAVP30W8gwRAA/vYT2A+8YbApDEnujsHG/C3HqZ8qFEdxg4Q9ElEjjFqPuQa7YajsfjpZb4N6rwaZljr6gZ8E4e+AAA=="
+                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoMAAwAA4BaJZwAD4bRAQthKlFUYAD+9hPYD7xhsCkLd+5xP3xl2D2D5warkzrtj622Q8bdC1EmWtNriM/abPBhLMWvSidtzWW1CGGaPDjn/yQAAAA="
               }
             ],
             "source": [
@@ -378,9 +400,10 @@
                 "src": "/img/apparel/mens-innerwear-cotton-boxers-01-540",
                 "srcSmall": "/img/apparel/mens-innerwear-cotton-boxers-01-320",
                 "srcLarge": "/img/apparel/mens-innerwear-cotton-boxers-01-800",
+                "srcXL": "/img/apparel/mens-innerwear-cotton-boxers-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoMAAwAA4BaJQBdgCF566SopAAA/uvEaCaJgunEqb7z8JiO3CJNTFecjNCTEGVQjcwGx95An7vKztQy4C6Yjr3s0Y0XqFfaMBAAAA=="
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoMAAwAA4BaJQBdgCBj7G9C9oAA/uvEaCaJgunEsZQjYKOzsvr7B1rP76h5VOqXa0klB2lIOSNiUnfYI7jC2fmnCvkxkbajgsAAAA=="
               }
             ],
             "source": [
@@ -396,9 +419,10 @@
                 "src": "/img/apparel/mens-innerwear-trunks-01-540",
                 "srcSmall": "/img/apparel/mens-innerwear-trunks-01-320",
                 "srcLarge": "/img/apparel/mens-innerwear-trunks-01-800",
+                "srcXL": "/img/apparel/mens-innerwear-trunks-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJZwAAtz3pPFvEIAA/vKMZmqtGnN7vRn+h8j72nQ571bqDfskDKsLLMhyhvCqzp9R6dBxfNkccWabo2EmYa+oQkkWDAAA"
+                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoMAAwAA4BaJZwAAutstoF7upgAAP7yjOJXc3EYsbAcJkyPgwNf/8LBgJIGVYWWZDlDeBc0X5C3NfzkZFRLR0JQovab+pamgsGAAA=="
               }
             ],
             "source": [
@@ -414,9 +438,10 @@
                 "src": "/img/apparel/mens-innerwear-vest-01-540",
                 "srcSmall": "/img/apparel/mens-innerwear-vest-01-320",
                 "srcLarge": "/img/apparel/mens-innerwear-vest-01-800",
+                "srcXL": "/img/apparel/mens-innerwear-vest-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoMAAwAA4BaJZQAD4kNamkv3rAwAAD+9w9PzUDBWULbXXLJ4+OZrBQOLSxstsDK0VJ7H1fiqmGoiMz1OIbSoCQq50h9bVm+KZHgIGAA"
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABQAgCdASoMAAwAA4BaJZQAD42Pqv7C7fO56AAA/vcPT81AwVlDEJVliLj7texdy/P94gs7+fcz6T4BkLH0Gg50UAeOOOZI7GhpGXxklRKmoCBgAAA="
               }
             ],
             "source": [
@@ -438,9 +463,10 @@
                 "src": "/img/apparel/womens-innerwear-bikini-01-540",
                 "srcSmall": "/img/apparel/womens-innerwear-bikini-01-320",
                 "srcLarge": "/img/apparel/womens-innerwear-bikini-01-800",
+                "srcXL": "/img/apparel/womens-innerwear-bikini-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAAAwAQCdASoMAAwAA4BaJZwAA3AA/vJdZIVHTxvs24ap4Cjc23ELg7Fy8f6oN+AA"
+                "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAwAQCdASoMAAwAA4BaJZwAA3AA/vIZPKd0Qeo2GHayLPAVeve3D8zFy8f6oRfUlCAAAA=="
               }
             ],
             "source": [
@@ -456,9 +482,10 @@
                 "src": "/img/apparel/womens-innerwear-high-cut-01-540",
                 "srcSmall": "/img/apparel/womens-innerwear-high-cut-01-320",
                 "srcLarge": "/img/apparel/womens-innerwear-high-cut-01-800",
+                "srcXL": "/img/apparel/womens-innerwear-high-cut-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoMAAwAA4BaJZACdAEOcxOnIAD+8j4t95Dxg6GkPJ+uPGMxIUSoEAxmck9O8zKzPKIYeR/yBX5aB6dRhdQeqmmIqkfNWEcVeyffktFLO9C0q9CYnQAAAA=="
+                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMAAwAA4BaJZACdAEPASaAS5wAAP7yPi33kPB+LyrFL07mRfLCfPouzP7b4ST6X9jygpMYdTFjuw1anUHqvuk3ZkqFVA+UIU4VL2tPcVmaAAAA"
               }
             ],
             "source": [
@@ -474,9 +501,10 @@
                 "src": "/img/apparel/womens-innerwear-hipster-01-540",
                 "srcSmall": "/img/apparel/womens-innerwear-hipster-01-320",
                 "srcLarge": "/img/apparel/womens-innerwear-hipster-01-800",
+                "srcXL": "/img/apparel/womens-innerwear-hipster-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoMAAwAA4BaJaQAAtz9RobAAAD+yrrG5Blwp4QelEFVyNt/+4Bxva67Z+SfHgf3UwZbovxCP9ff++DWhzE3oCLdztu/DUp0CAA="
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoMAAwAA4BaJaQAAtz3X3RWAAD+yrrG5Blwp4QelEFVyNt/+3V0YNHwAMWJ15LvW7UywFWYMD/X3/vg1oaCvQH6bkJ92DksAAA="
               }
             ],
             "source": [
@@ -492,9 +520,10 @@
                 "src": "/img/apparel/womens-innerwear-tank-tops-01-540",
                 "srcSmall": "/img/apparel/womens-innerwear-tank-tops-01-320",
                 "srcLarge": "/img/apparel/womens-innerwear-tank-tops-01-800",
+                "srcXL": "/img/apparel/womens-innerwear-tank-tops-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACQAQCdASoMAAwAA4BaJZwAAl0InAAA/pwtegbudyrJy1jqC77jfkRDwgzRsAjD/tDW81nKqf6/oUcQw9fUOWEcAAA="
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAQCdASoMAAwAA4BaJZwAAl0InAAA/pwtegbudyrJkNqIOWe35EQ8IMnwCMP8Ui3ms5VT/PPCiH/sdNadT6qHLCgAAA=="
               }
             ],
             "source": [
@@ -516,9 +545,10 @@
                 "src": "/img/apparel/socks-formal-socks-01-540",
                 "srcSmall": "/img/apparel/socks-formal-socks-01-320",
                 "srcLarge": "/img/apparel/socks-formal-socks-01-800",
+                "srcXL": "/img/apparel/socks-formal-socks-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoMAAwAA4BaJZwAAuQ523ioAAD+9kawGu7akbti5TVPVoehpqrxX+KaKYA1bz9a2yBvnLlcvvlCJrscr9y9AXddaUWOmjT4QAA="
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoMAAwAA4BaJZwAAujdOiDgAAD+9kawH42E1HrUQ8AKjux0vj1757D5UKfQXWlTNE/1jWcwN57nFIC05XHsD0T/154uhYwgAAA="
               }
             ],
             "source": [
@@ -534,9 +564,10 @@
                 "src": "/img/apparel/socks-performance-socks-01-540",
                 "srcSmall": "/img/apparel/socks-performance-socks-01-320",
                 "srcLarge": "/img/apparel/socks-performance-socks-01-800",
+                "srcXL": "/img/apparel/socks-performance-socks-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoMAAwAA4BaJQBOgCIZphguUEgAAP71ScPfmE23pLfGBTYw+Q/8G8lBZKQBSOXwmUWMtLYUTLdxuNFyyR1P6fvtu8n/ZdWJy3AoUCkr/HV1p+xsG/eq34/l57WkAAAA"
+                "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoMAAwAA4BaJQBOgMXX4PfWUqU9gAD+9UnDWScvUcqYxYT2J5lsLIF4l4FSznD/+saVsTq/lrVjYKv5eTuXL/GIsHW9LW8pNATwAaLsayYr7FwsH5sF2WSkQAA="
               }
             ],
             "source": [
@@ -558,9 +589,10 @@
                 "src": "/img/apparel/gym-wear-gym-t-shirt-01-540",
                 "srcSmall": "/img/apparel/gym-wear-gym-t-shirt-01-320",
                 "srcLarge": "/img/apparel/gym-wear-gym-t-shirt-01-800",
+                "srcXL": "/img/apparel/gym-wear-gym-t-shirt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoMAAwAA4BaJZwAD45NVQOIcAAA/vYSOUzvEbPyxKdm01sCX5YS5g+ftFbwX6CxrUgM1br+9Y9YM/yENgNnLjilD0N8i4VZPF6Du7PAAAA="
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoMAAwAA4BaJZwAD4tNUjzkL8AA/vYSOUzvEany/HHL0V76puNjX5L8sLOw+uXwZ/0q/aclniy9vjXPOPX6BFBTFHu0U3DQtlAwZugAAAA="
               }
             ],
             "source": [
@@ -576,9 +608,10 @@
                 "src": "/img/apparel/gym-wear-gym-tank-top-01-540",
                 "srcSmall": "/img/apparel/gym-wear-gym-tank-top-01-320",
                 "srcLarge": "/img/apparel/gym-wear-gym-tank-top-01-800",
+                "srcXL": "/img/apparel/gym-wear-gym-tank-top-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoMAAwAA4BaJZwAAto+gZ4AAP70CsaRjtJAGZk6ZrTP6k70Q+zv1tglbtI5o/UYMKDJUypKw4FGw66uaVg7ehAA"
+                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoMAAwAA4BaJZwAAto+g/YAAP70CsaRjtJAGZk6ZrTP6lmDVoAARutgs1rsRNRo4TiUkLbRyDXIMcFAdigjOBAA"
               }
             ],
             "source": [
@@ -594,9 +627,10 @@
                 "src": "/img/apparel/gym-wear-poly-cotton-based-underwear-01-540",
                 "srcSmall": "/img/apparel/gym-wear-poly-cotton-based-underwear-01-320",
                 "srcLarge": "/img/apparel/gym-wear-poly-cotton-based-underwear-01-800",
+                "srcXL": "/img/apparel/gym-wear-poly-cotton-based-underwear-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAABwAQCdASoMAAwAA4BaJZQCdAFAAAD+8lxm4mlsmbJopYs37NMDC1QXZprJ3UmsgAA="
+                "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoMAAwAA4BaJZQCdAEPAsqk0OAA/vcQNpXgUb7JgeMPslKEb0OkAAAA"
               }
             ],
             "source": [
@@ -618,9 +652,10 @@
                 "src": "/img/apparel/loungewear-lounge-long-bottom-01-540",
                 "srcSmall": "/img/apparel/loungewear-lounge-long-bottom-01-320",
                 "srcLarge": "/img/apparel/loungewear-lounge-long-bottom-01-800",
+                "srcXL": "/img/apparel/loungewear-lounge-long-bottom-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoMAAwAA4BaJZQAAvrU+qodRAAA/vcQghHVptvxq2/PxU68vt1fkd+eN09NaKTxqDC9+KGWT/rFuTcHfNoqgRHieHwAAA=="
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoMAAwAA4BaJZQAAvrV/khGwgAA/vcQghHVptvxq2/PxU68vt1fkd+eN09NaLncefIO0X+IZvrFuTcHfNojxCD4nh8AAA=="
               }
             ],
             "source": [
@@ -636,9 +671,10 @@
                 "src": "/img/apparel/loungewear-lounge-shorts-01-540",
                 "srcSmall": "/img/apparel/loungewear-lounge-shorts-01-320",
                 "srcLarge": "/img/apparel/loungewear-lounge-shorts-01-800",
+                "srcXL": "/img/apparel/loungewear-lounge-shorts-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoMAAwAA4BaJYgCdAELz2ZUMDsKAAD+7mqqlvYfKCniSZrHSDAbAvCHh7kUoO2EHdkJPr6pEgMR/B5aQrZPxuDxQ1PqOv3bYAA="
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoMAAwAA4BaJYgCdAELXa/VCbgAAP7uaqqW9h8oKeJJmsdJAJL1aQnRhg+aa+GDZP/HlXN+rT44IbYfOJ2G7tbGahycGwAA"
               }
             ],
             "source": [
@@ -654,9 +690,10 @@
                 "src": "/img/apparel/loungewear-lounge-t-shirt-01-540",
                 "srcSmall": "/img/apparel/loungewear-lounge-t-shirt-01-320",
                 "srcLarge": "/img/apparel/loungewear-lounge-t-shirt-01-800",
+                "srcXL": "/img/apparel/loungewear-lounge-t-shirt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJZwAD4ru6/Z9+v+4AP73EUxNXmSacFEXboQeUXW7rxjnfoJ8lZ/ugbioXpdB9iVS47/Ui3H1XjkTRACkWAsAAAA="
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJZwAD4qNal9gaQPAAP73ESD5/goTs1fNLSwbYhHBzV8IP+sDbcXomBJRylYKorImNjsm0RSPLSc3YYAUiwFgAAA="
               }
             ],
             "source": [
@@ -674,9 +711,11 @@
     "cover": {
       "src": "/img/fabrics/fabrics-cover-540",
       "srcSmall": "/img/fabrics/fabrics-cover-320",
+      "srcLarge": "/img/fabrics/fabrics-cover-800",
+      "srcXL": "/img/fabrics/fabrics-cover-1200",
       "width": 540,
       "height": 540,
-      "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJZwCdADdE9NsOAD+9mUIAH6/GqG5vfxPocIQpXlPcLWAhStzCtCA7vH7bJlfQWSwKAAA"
+      "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoMAAwAA4BaJZwCw7D2O23ZsDAA/vZlCAB+vxqhtEvq9RaHjz3g2y0Onunk9NKULLLXW0nkZhtXg/YAAAA="
     },
     "groups": [
       {
@@ -691,9 +730,11 @@
               {
                 "src": "/img/fabrics/knitted-cotton-spandex-01-540",
                 "srcSmall": "/img/fabrics/knitted-cotton-spandex-01-320",
+                "srcLarge": "/img/fabrics/knitted-cotton-spandex-01-800",
+                "srcXL": "/img/fabrics/knitted-cotton-spandex-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoMAAwAA4BaJQBOgBuDCF7YAAD+1Q+1RHuxtFl1rB/QPvtOYD79NvmJIGMzlHclKEfuWRoy5Tk85hF7O7XZK/zWAAA="
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoMAAwAA4BaJQBOgB050QqAAP7VD7VEIiIAYMQgHx4/ztPdTTz6HMkDL3+WyQTg101VHG8yN9MKFt0kizX8e5SAAAA="
               }
             ],
             "source": [
@@ -725,9 +766,11 @@
               {
                 "src": "/img/fabrics/knitted-micro-modal-01-540",
                 "srcSmall": "/img/fabrics/knitted-micro-modal-01-320",
+                "srcLarge": "/img/fabrics/knitted-micro-modal-01-800",
+                "srcXL": "/img/fabrics/knitted-micro-modal-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoMAAwAA4BaJYwC7ADZjlvEjwAA/u2CgCGcO5uoxQKieogQ+AnV1o3fvlAu7rKKLLKDsfee5lh0xGuDQI6op4IkKEB6Tqoon4AAAA=="
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoMAAwAA4BaJYwC7ADZPQbDugD+7YGdpRO0seEQICiv5roCdXWZf75XOPaHMg3Y+7k3xDSgo3N8j0wUDVJZE0BM+QAAAA=="
               }
             ],
             "source": [
@@ -759,9 +802,11 @@
               {
                 "src": "/img/fabrics/knitted-single-jersey-cotton-01-540",
                 "srcSmall": "/img/fabrics/knitted-single-jersey-cotton-01-320",
+                "srcLarge": "/img/fabrics/knitted-single-jersey-cotton-01-800",
+                "srcXL": "/img/fabrics/knitted-single-jersey-cotton-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoMAAwAA4BaJbACdAYtLtmWUQ4Fo4AA/QDOqEGi5kZUdfDrr+MLsV5L1ymgY4+mZfQSIrnuqEByjOWRfqjz2nYswsg4qk6xnz62MDzIU+opAAexSO6Hm3OnYzhpbAAA"
+                "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwAgCdASoMAAwAA4BaJagCdAYvXwUQcyHGftAAAP0AzqhBoul61V0NPvIvDlDSGIPS7+XyJWVa+K+J6hjA3w5r2PMy1XnYs4gNnm4I7ymyn6hbL+ckAl9nK33VJrUZD/vBjIAA"
               }
             ],
             "source": [
@@ -776,9 +821,11 @@
               {
                 "src": "/img/fabrics/knitted-tencel-spandex-01-540",
                 "srcSmall": "/img/fabrics/knitted-tencel-spandex-01-320",
+                "srcLarge": "/img/fabrics/knitted-tencel-spandex-01-800",
+                "srcXL": "/img/fabrics/knitted-tencel-spandex-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoMAAwAA4BaJagCdAEQzT7ynQ7DgAD+6PeRA4bO2VXmh48Juobm4buz4nsyBlL/D8c3SXSAeIs+ZbpGcOsnfJkI+jz+ydZQBAMiAAAA"
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoMAAwAA4BaJagC7AELMpu6hqQAAP7o95EAE2ceZ68DEWJQlA/S/kqKR7mB4gb5PmYSe/d6oS0Scg7zbk7bbiGRvJYx6BH0T9B9sWPupgA="
               }
             ],
             "source": [
@@ -867,9 +914,11 @@
               {
                 "src": "/img/fabrics/woven-cotton-linen-01-540",
                 "srcSmall": "/img/fabrics/woven-cotton-linen-01-320",
+                "srcLarge": "/img/fabrics/woven-cotton-linen-01-800",
+                "srcXL": "/img/fabrics/woven-cotton-linen-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABwAgCdASoMAAwAA4BaJbACdH8GJ/gbiEqws1OAAP7oqFLfhcz1e9263X1i7EArRzf6R0dVvqamvqfWKugcZJrEZy/wg2/NBl5BChoAAAA="
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAgCdASoMAAwAA4BaJbACdH8GJ/gbheoup4AA/uKMbBvRlbpPAkrHpJ7KYfOaOuFuEbz1HjqgUklCFU8ZJrEZy/wkG0SisoZyvk4AAAA="
               }
             ],
             "source": [
@@ -935,9 +984,11 @@
               {
                 "src": "/img/fabrics/woven-linen-01-540",
                 "srcSmall": "/img/fabrics/woven-linen-01-320",
+                "srcLarge": "/img/fabrics/woven-linen-01-800",
+                "srcXL": "/img/fabrics/woven-linen-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoMAAwAA4BaJZgCdADbq0HM+AAA/vARGP3Pyz89q1b/ELx8AmFMdDrptfZSVCLsQOQDNiLGoE9cmJsOUSJNztkkQ77Rw0vhohCUhuCaZyAAAA=="
+                "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoMAAwAA4BaJZACdADbqwexZAAA/vARGP7ASWf2cC27k0veCCEc/8FuceRUNVSunwcwy6GdmmOh5pXewJ14Yf2+K57UkhaQfj7MNmZXlrT1P8GFjmntcAAA"
               }
             ],
             "source": [
@@ -1041,6 +1092,7 @@
       "src": "/img/belts/belts-cover-540",
       "srcSmall": "/img/belts/belts-cover-320",
       "srcLarge": "/img/belts/belts-cover-800",
+      "srcXL": "/img/belts/belts-cover-1200",
       "width": 540,
       "height": 540,
       "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoMAAwAA4BaJYwCdAEXuU6kX3wIAAD+9xERzcO8/f7t2bN3/ZJzI+2kZH1vnwW+py9M872QpCQAW52XfG06thQloRpCDzjzxcFuPPw96BOAAA=="
@@ -1059,6 +1111,7 @@
                 "src": "/img/belts/italian-reversible-alaska-01-540",
                 "srcSmall": "/img/belts/italian-reversible-alaska-01-320",
                 "srcLarge": "/img/belts/italian-reversible-alaska-01-800",
+                "srcXL": "/img/belts/italian-reversible-alaska-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoMAAwAA4BaJYwCdAEXuU6kX3wIAAD+9xERzcO8/f7t2bN3/ZJzI+2kZH1vnwW+py9M872QpCQAW52XfG06thQloRpCDzjzxcFuPPw96BOAAA=="
@@ -1077,6 +1130,7 @@
                 "src": "/img/belts/italian-reversible-bellini-01-540",
                 "srcSmall": "/img/belts/italian-reversible-bellini-01-320",
                 "srcLarge": "/img/belts/italian-reversible-bellini-01-800",
+                "srcXL": "/img/belts/italian-reversible-bellini-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoMAAwAA4BaJZwC7AYuvagsg9+HAAD+9kJhWDqLyrnatQwLuVQ7dt2v3U353lH/cbIWPXehuwT4Vrj3GvXsWGu8w1tFMOfEl30UEV0ybKGIBOAAAAA="
@@ -1085,6 +1139,7 @@
                 "src": "/img/belts/italian-reversible-bellini-02-540",
                 "srcSmall": "/img/belts/italian-reversible-bellini-02-320",
                 "srcLarge": "/img/belts/italian-reversible-bellini-02-800",
+                "srcXL": "/img/belts/italian-reversible-bellini-02-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAAwAA4BaJZwAAueJB0SJyAAA/uvEd6AO+Mar8QT+i9ZDpuLDYPmgozb3Fih5sLA4GXnpqJEcSh0dNujwJ1oLfs8iMvDgAAA="
@@ -1104,6 +1159,7 @@
                 "src": "/img/belts/italian-reversible-braid-01-540",
                 "srcSmall": "/img/belts/italian-reversible-braid-01-320",
                 "srcLarge": "/img/belts/italian-reversible-braid-01-800",
+                "srcXL": "/img/belts/italian-reversible-braid-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoMAAwAA4BaJZwAD4tQ9nUbM7VAAAD+9wkz7I4ACekqJl3TSc92gVwE3Mmf7i34xirqWdbPpY4ONBNfRSqWTf/52KDfEX+nSI4AAA=="
@@ -1122,6 +1178,7 @@
                 "src": "/img/belts/italian-reversible-court-01-540",
                 "srcSmall": "/img/belts/italian-reversible-court-01-320",
                 "srcLarge": "/img/belts/italian-reversible-court-01-800",
+                "srcXL": "/img/belts/italian-reversible-court-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAAwAA4BaJZwAAqH+/y4eJgAA/vQKxoqCw+JoZh7UJ2JzdasyRyaNXqvM5wl1TJFyzsZxius3kJXMLEk4JihKmie0aA8AAAA="
@@ -1140,6 +1197,7 @@
                 "src": "/img/belts/italian-reversible-dhurrie-01-540",
                 "srcSmall": "/img/belts/italian-reversible-dhurrie-01-320",
                 "srcLarge": "/img/belts/italian-reversible-dhurrie-01-800",
+                "srcXL": "/img/belts/italian-reversible-dhurrie-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMAAwAA4BaJZwAAttNraVXKAD+8oziaS1c8fHFZJh1XrhbAOkke3OCVMLZOzAVxP9GMt5+yY/f6LXxNtQ7rQeVJSD9WAJzqdyfAAAA"
@@ -1158,6 +1216,7 @@
                 "src": "/img/belts/italian-reversible-dune-01-540",
                 "srcSmall": "/img/belts/italian-reversible-dune-01-320",
                 "srcLarge": "/img/belts/italian-reversible-dune-01-800",
+                "srcXL": "/img/belts/italian-reversible-dune-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoMAAwAA4BaJYwCdAEXu3xffZ4wAP72Dmx1EmsXi1IsYH7RdueP/ukT5nYJvomCEEcP8KotbYbYVPMGxsVUVWNQ9JKAAA=="
@@ -1166,6 +1225,7 @@
                 "src": "/img/belts/italian-reversible-dune-02-540",
                 "srcSmall": "/img/belts/italian-reversible-dune-02-320",
                 "srcLarge": "/img/belts/italian-reversible-dune-02-800",
+                "srcXL": "/img/belts/italian-reversible-dune-02-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABwAgCdASoMAAwAA4BaJZwC7AYtV09927gJupQAAP71HZjabUXwLRiVf96BNU6iJqBX0xqT6Y7LPZz0tog0EcKfilY4tyq8oKX6xBzR4LTzDn040AA="
@@ -1185,6 +1245,7 @@
                 "src": "/img/belts/italian-reversible-evolution-01-540",
                 "srcSmall": "/img/belts/italian-reversible-evolution-01-320",
                 "srcLarge": "/img/belts/italian-reversible-evolution-01-800",
+                "srcXL": "/img/belts/italian-reversible-evolution-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoMAAwAA4BaJZwAD45RAZzXkddOQAD+9gtJ+Hu9mH/DNae+ZeJDsMoYesdZEkzQwH9SnDYfBmEt2koe8AMHbOj2uKwBL7t93Zy/rsgA"
@@ -1193,6 +1254,7 @@
                 "src": "/img/belts/italian-reversible-evolution-02-540",
                 "srcSmall": "/img/belts/italian-reversible-evolution-02-320",
                 "srcLarge": "/img/belts/italian-reversible-evolution-02-800",
+                "srcXL": "/img/belts/italian-reversible-evolution-02-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAgCdASoMAAwAA4BaJZQCdH8GJ/gbt8tBTwI0AAD+9R2Y+muSr3eOyqMarzE+ux7L/q5hWVa8+abf60jjVoSJxTGDeQ94i2clGQ2X9iWRaIOsaXNDFRQW2d41AAAA"
@@ -1212,6 +1274,7 @@
                 "src": "/img/belts/italian-reversible-force-01-540",
                 "srcSmall": "/img/belts/italian-reversible-force-01-320",
                 "srcLarge": "/img/belts/italian-reversible-force-01-800",
+                "srcXL": "/img/belts/italian-reversible-force-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoMAAwAA4BaJZwAAuXN/rDIAP7orUvWynwLKiLHUiyeYCaOR6/sG7aVM3Kmof8ujLZ2oaQHrUmcIDPyH58O+JjCrc91WdKgQAA="
@@ -1230,6 +1293,7 @@
                 "src": "/img/belts/italian-reversible-gemini-01-540",
                 "srcSmall": "/img/belts/italian-reversible-gemini-01-320",
                 "srcLarge": "/img/belts/italian-reversible-gemini-01-800",
+                "srcXL": "/img/belts/italian-reversible-gemini-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJZwC7AEOfqI3h9XAAP7yhCeU+M4qNzrsdxPUSdsMLj9oIWIgYhL6Nw45BX6rjNHZ1nQWm6lW9uul66iR2uQAAAA="
@@ -1248,6 +1312,7 @@
                 "src": "/img/belts/italian-reversible-globe-01-540",
                 "srcSmall": "/img/belts/italian-reversible-globe-01-320",
                 "srcLarge": "/img/belts/italian-reversible-globe-01-800",
+                "srcXL": "/img/belts/italian-reversible-globe-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoMAAwAA4BaJZwAAt4/3dKwQn4AAP70CrmmylypB33p7QOib5DG8IGqOfIOEMGKtt+jo2KpAbeESZV7OYqCr39aE+y3pftZaTmT4AAA"
@@ -1266,6 +1331,7 @@
                 "src": "/img/belts/italian-reversible-harvard-01-540",
                 "srcSmall": "/img/belts/italian-reversible-harvard-01-320",
                 "srcLarge": "/img/belts/italian-reversible-harvard-01-800",
+                "srcXL": "/img/belts/italian-reversible-harvard-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoMAAwAA4BaJZQCdAELVkMXqAAA/uKVJaLDxd8YevKj9CK0TbEcsfjrgc3wNuU1p03KM9B+iOEbT/XXIgw0ACvokEc9PxTPlowrCLKTxQAAAA=="
@@ -1274,6 +1340,7 @@
                 "src": "/img/belts/italian-reversible-harvard-02-540",
                 "srcSmall": "/img/belts/italian-reversible-harvard-02-320",
                 "srcLarge": "/img/belts/italian-reversible-harvard-02-800",
+                "srcXL": "/img/belts/italian-reversible-harvard-02-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMAAwAA4BaJZwAAueG/LIuAAD+9ArHEcivcvlgECbbhGp1Mu5pNnLzC+CJSN4AAz5Z9hkyvVAmQ8h7UCt3wjhwrnXsIAAA"
@@ -1293,6 +1360,7 @@
                 "src": "/img/belts/italian-reversible-honey-01-540",
                 "srcSmall": "/img/belts/italian-reversible-honey-01-320",
                 "srcLarge": "/img/belts/italian-reversible-honey-01-800",
+                "srcXL": "/img/belts/italian-reversible-honey-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoMAAwAA4BaJZwAAlz2llJJRoAA/vcRbx5Zf+wPLLjga8EncZ8Y1D13y7DakA1Ztf/RMIm3FrTqw9BS3Hn1UaFYMkgJJ5m6VqZPZxwPAAA="
@@ -1311,6 +1379,7 @@
                 "src": "/img/belts/italian-reversible-inception-01-540",
                 "srcSmall": "/img/belts/italian-reversible-inception-01-320",
                 "srcLarge": "/img/belts/italian-reversible-inception-01-800",
+                "srcXL": "/img/belts/italian-reversible-inception-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMAAwAA4BaJZwAAui+lSlGgAD+9UcG6Cz3dvIksJ4uyMMv4buqRCHXA8eM8UZx2SskE8HkEKBz46oB3N+xDWsbtRPsJfuHQMIAAA=="
@@ -1329,6 +1398,7 @@
                 "src": "/img/belts/italian-reversible-itaca-01-540",
                 "srcSmall": "/img/belts/italian-reversible-itaca-01-320",
                 "srcLarge": "/img/belts/italian-reversible-itaca-01-800",
+                "srcXL": "/img/belts/italian-reversible-itaca-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMAAwAA4BaJZwAAlz9H9YFUAD+9AutLlTZY39EOoEsitSHAigbxw6EPODbMnxiAnjFSyAOodO8cgxeWVw+U8T0Cw3EeBrsucCAAA=="
@@ -1347,6 +1417,7 @@
                 "src": "/img/belts/italian-reversible-knot-01-540",
                 "srcSmall": "/img/belts/italian-reversible-knot-01-320",
                 "srcLarge": "/img/belts/italian-reversible-knot-01-800",
+                "srcXL": "/img/belts/italian-reversible-knot-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJZwAAwBOdz6UAjAA/vcPTOxp+2FQFo1qD7OR/rkVWCzXl2EI1PTjUDw47jGD9vYf8cSNkAo3KH/6tlpaBFyyOigUAAAA"
@@ -1365,6 +1436,7 @@
                 "src": "/img/belts/italian-reversible-laura-01-540",
                 "srcSmall": "/img/belts/italian-reversible-laura-01-320",
                 "srcLarge": "/img/belts/italian-reversible-laura-01-800",
+                "srcXL": "/img/belts/italian-reversible-laura-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoMAAwAA4BaJZwAAwkJ0etjIAAA/vVHK7daxFp+6CtlWs1cQQ/MOgg5dP5Vtsi8oyXL53Qlq5jZcWUBD/jdnEMG2/Qo/4dzf5Odrw4AAAA="
@@ -1383,6 +1455,7 @@
                 "src": "/img/belts/italian-reversible-lipari-01-540",
                 "srcSmall": "/img/belts/italian-reversible-lipari-01-320",
                 "srcLarge": "/img/belts/italian-reversible-lipari-01-800",
+                "srcXL": "/img/belts/italian-reversible-lipari-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoMAAwAA4BaJZwAD5AxeHUthVmZgAD+9karBLbghEfix1epdN9els3E5rikRy+bUH+W6mTYsQx4MDcDacqcevQ7IZq/VSE8X2iuvBsGAgA="
@@ -1391,14 +1464,16 @@
                 "src": "/img/belts/italian-reversible-lipari-02-540",
                 "srcSmall": "/img/belts/italian-reversible-lipari-02-320",
                 "srcLarge": "/img/belts/italian-reversible-lipari-02-800",
+                "srcXL": "/img/belts/italian-reversible-lipari-02-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZwAAt0IwOpeAAD+86xqHwrhQ+yrgIX2FNMOOeo0jvlXEzm4uXGEAAA="
+                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZwAAtz+2nLZAAD+8868ltQFrhuZ7MAepKGnB6vlKKaXkoXyqXwgAAA="
               },
               {
                 "src": "/img/belts/italian-reversible-lipari-03-540",
                 "srcSmall": "/img/belts/italian-reversible-lipari-03-320",
                 "srcLarge": "/img/belts/italian-reversible-lipari-03-800",
+                "srcXL": "/img/belts/italian-reversible-lipari-03-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJZwAD4/O1IQn4nlgAP70Csbn7HbWAcZt1CShbEtZHp/Y8fib1tI8KV8XBuL+nwKUanLPNaVSunG2iIgLsDlrsgA="
@@ -1419,6 +1494,7 @@
                 "src": "/img/belts/italian-reversible-lizard-01-540",
                 "srcSmall": "/img/belts/italian-reversible-lizard-01-320",
                 "srcLarge": "/img/belts/italian-reversible-lizard-01-800",
+                "srcXL": "/img/belts/italian-reversible-lizard-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMAAwAA4BaJZwAAuzX4nJQXPYAAPl9ILBbmIe+qDkgq1Njgh/f0NdEFh8jl+jwKLPKyESXt2U7ohaHAmpf0KBfmanzglkiNA7a8FiemsAAAA=="
@@ -1437,6 +1513,7 @@
                 "src": "/img/belts/italian-reversible-lux-01-540",
                 "srcSmall": "/img/belts/italian-reversible-lux-01-320",
                 "srcLarge": "/img/belts/italian-reversible-lux-01-800",
+                "srcXL": "/img/belts/italian-reversible-lux-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMAAwAA4BaJZwAAl257N8fgAD+8oza94IM2cS6/JQ6GbqWDcMM1JkiTmYvEPg8gNxdY2lsjmL8vR0hf++7Im1bO053VgAA"
@@ -1455,6 +1532,7 @@
                 "src": "/img/belts/italian-reversible-malibu-01-540",
                 "srcSmall": "/img/belts/italian-reversible-malibu-01-320",
                 "srcLarge": "/img/belts/italian-reversible-malibu-01-800",
+                "srcXL": "/img/belts/italian-reversible-malibu-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoMAAwAA4BaJZwAAwjsplUzPAAA/vUdmPcv/TiQ9ncFHrvhErqTxD/eDm7cfGk6IuoaHwNyv1djM/uO5eF28WSwR7GkXXNTKCgAAA=="
@@ -1473,6 +1551,7 @@
                 "src": "/img/belts/italian-reversible-marque-01-540",
                 "srcSmall": "/img/belts/italian-reversible-marque-01-320",
                 "srcLarge": "/img/belts/italian-reversible-marque-01-800",
+                "srcXL": "/img/belts/italian-reversible-marque-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoMAAwAA4BaJZwCdAYrdt/BhjvQAP7yjG3egnfErUElyR3iKfW1cDgqQbUZjvlumULMtr4gSDvD7HCVuD1sZtiGiOPJrUWlJQJdeK0+AAA="
@@ -1481,6 +1560,7 @@
                 "src": "/img/belts/italian-reversible-marque-02-540",
                 "srcSmall": "/img/belts/italian-reversible-marque-02-320",
                 "srcLarge": "/img/belts/italian-reversible-marque-02-800",
+                "srcXL": "/img/belts/italian-reversible-marque-02-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoMAAwAA4BaJZwAAqr8thhrQAD+9hPkL80WbUWOWQRaeDbaVA1f8ofyUt+kveE1Zq4tw7g2lRed41zmT06sX8lg5QUAAA=="
@@ -1500,6 +1580,7 @@
                 "src": "/img/belts/italian-reversible-melody-01-540",
                 "srcSmall": "/img/belts/italian-reversible-melody-01-320",
                 "srcLarge": "/img/belts/italian-reversible-melody-01-800",
+                "srcXL": "/img/belts/italian-reversible-melody-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMAAwAA4BaJZwAD43wdLPG4+AAAP7yjNrcMMYT6AC2zbgUTdl43m0M8JB1l6KdWEM1re13ZHWjycOd1qiL09pnDAlr+kgFmc0/4IzUBC8IAA=="
@@ -1508,6 +1589,7 @@
                 "src": "/img/belts/italian-reversible-melody-02-540",
                 "srcSmall": "/img/belts/italian-reversible-melody-02-320",
                 "srcLarge": "/img/belts/italian-reversible-melody-02-800",
+                "srcXL": "/img/belts/italian-reversible-melody-02-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABQAgCdASoMAAwAA4BaJZQCw7Yt91Efqkw2NfAA/vYRzvpmi5/Y4WUgn8FFwcDvglV0pUgLLd3XGTQla+xsVIeR3EbBp+t4N/xkDbXc5tvJIeAA"
@@ -1527,6 +1609,7 @@
                 "src": "/img/belts/italian-reversible-milos-01-540",
                 "srcSmall": "/img/belts/italian-reversible-milos-01-320",
                 "srcLarge": "/img/belts/italian-reversible-milos-01-800",
+                "srcXL": "/img/belts/italian-reversible-milos-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoMAAwAA4BaJZwAAu1/k5AxAAAA/vCvQWGkM0atyUTEPcNPW+ZeIw4zO4d85XsdCne1DRzubRS1XeR5zRNgqVFeJ/qTwEAA"
@@ -1545,6 +1628,7 @@
                 "src": "/img/belts/italian-reversible-nett-01-540",
                 "srcSmall": "/img/belts/italian-reversible-nett-01-320",
                 "srcLarge": "/img/belts/italian-reversible-nett-01-800",
+                "srcXL": "/img/belts/italian-reversible-nett-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoMAAwAA4BaJZwAD4wO6+PY61ZoAAD+8oU4HnLt+D9OJMzdbDcVwgGZdf/+Re1gtLqYGCldrcR+zgq0/aCWBU35gFP2VezZ6tHAAA=="
@@ -1563,6 +1647,7 @@
                 "src": "/img/belts/italian-reversible-parma-01-540",
                 "srcSmall": "/img/belts/italian-reversible-parma-01-320",
                 "srcLarge": "/img/belts/italian-reversible-parma-01-800",
+                "srcXL": "/img/belts/italian-reversible-parma-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABwAgCdASoMAAwAA4BaJZwC7AYtV09927gJupQAAP71HZjabUXwLRiVf96BNU6iJqBX0xqT6Y7LPZz0tog0EcKfilY4tyq8oKX6xBzR4LTzDn040AA="
@@ -1571,6 +1656,7 @@
                 "src": "/img/belts/italian-reversible-parma-02-540",
                 "srcSmall": "/img/belts/italian-reversible-parma-02-320",
                 "srcLarge": "/img/belts/italian-reversible-parma-02-800",
+                "srcXL": "/img/belts/italian-reversible-parma-02-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABwAgCdASoMAAwAA4BaJZQCdH8GJ/gbjRF120oAAP71RwboLOn75X8i/8e2j1pQiuW29WHPVPj31oKiWNLX/K71u2SzP3VTJ4XLBazvXMRLlfB2WjqkcAAA"
@@ -1590,6 +1676,7 @@
                 "src": "/img/belts/italian-reversible-rivet-01-540",
                 "srcSmall": "/img/belts/italian-reversible-rivet-01-320",
                 "srcLarge": "/img/belts/italian-reversible-rivet-01-800",
+                "srcXL": "/img/belts/italian-reversible-rivet-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoMAAwAA4BaJZwAD5GwPPsghLdO8AD+yrPqdrsszlTd15HzafBiYlK6gvKtJt9n7rMMp7E4A1/RmADIGpXsrPGkQvnJ6+Opym9OZ4/wafAHgAAA"
@@ -1608,6 +1695,7 @@
                 "src": "/img/belts/italian-reversible-rondo-01-540",
                 "srcSmall": "/img/belts/italian-reversible-rondo-01-320",
                 "srcLarge": "/img/belts/italian-reversible-rondo-01-800",
+                "srcXL": "/img/belts/italian-reversible-rondo-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoMAAwAA4BaJZQCdADp+RuY3AAA/vP3SnT5Qud3toIVmp7w410SxaKv9WGVlGhhdvTn+kqiqh3gMxyFP9HvvVkmjuJUwuhW2aI9HdfjF+8RAAAA"
@@ -1626,6 +1714,7 @@
                 "src": "/img/belts/italian-reversible-spotty-01-540",
                 "srcSmall": "/img/belts/italian-reversible-spotty-01-320",
                 "srcLarge": "/img/belts/italian-reversible-spotty-01-800",
+                "srcXL": "/img/belts/italian-reversible-spotty-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoMAAwAA4BaJZwATgAH79qkcAAA/vY/wc+mnDTvSjWfzb+L4g4YuA14q6y7hCbOIdXkD2HFYfkbowC2k69ffT8wc0I0D4nbQXRwAA=="
@@ -1644,6 +1733,7 @@
                 "src": "/img/belts/italian-reversible-thrill-01-540",
                 "srcSmall": "/img/belts/italian-reversible-thrill-01-320",
                 "srcLarge": "/img/belts/italian-reversible-thrill-01-800",
+                "srcXL": "/img/belts/italian-reversible-thrill-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoMAAwAA4BaJZwAAuyScnNDxpwAAP7uaoL03aAcn8EsBFqT/9Q9+Vk09ZkifUDoPVrCYLUX36yu1uT49/Vo/YdNky4ylzz7X+gCgAAA"
@@ -1662,6 +1752,7 @@
                 "src": "/img/belts/italian-reversible-turf-01-540",
                 "srcSmall": "/img/belts/italian-reversible-turf-01-320",
                 "srcLarge": "/img/belts/italian-reversible-turf-01-800",
+                "srcXL": "/img/belts/italian-reversible-turf-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoMAAwAA4BaJZwAD4xwjNlChxrHygAA/sq3zq5Ib8uDFBctXdIZXTc70CsyTb4z2wTO4KpKtuS54Jp5RByDB4QPdi7HbixpSbNkx7h7dW8wnc1gAAA="
@@ -1680,6 +1771,7 @@
                 "src": "/img/belts/italian-reversible-tweet-01-540",
                 "srcSmall": "/img/belts/italian-reversible-tweet-01-320",
                 "srcLarge": "/img/belts/italian-reversible-tweet-01-800",
+                "srcXL": "/img/belts/italian-reversible-tweet-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMAAwAA4BaJZQCdAYrTE+4CysAAP72E+QvzQ9cLz9zXhm3xbVJUg3scLmyD7YqnduUSsifayxis7PCKHYKuqv9/sIlNsrdQBPYqFcsskgAAA=="
@@ -1698,6 +1790,7 @@
                 "src": "/img/belts/italian-reversible-vector-01-540",
                 "srcSmall": "/img/belts/italian-reversible-vector-01-320",
                 "srcLarge": "/img/belts/italian-reversible-vector-01-800",
+                "srcXL": "/img/belts/italian-reversible-vector-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoMAAwAA4BaJZwAD5AsAiAuV4AA/sq32uAPKMKmAPBRpHpqp+lLXecsu0bdU+ObCJ2wfWOTXP84V/Y4utP7wSUU2vpUWzMUh/QPk6gwHNWgc+a771NZQUAA"
@@ -1716,6 +1809,7 @@
                 "src": "/img/belts/italian-reversible-vibration-01-540",
                 "srcSmall": "/img/belts/italian-reversible-vibration-01-320",
                 "srcLarge": "/img/belts/italian-reversible-vibration-01-800",
+                "srcXL": "/img/belts/italian-reversible-vibration-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoMAAwAA4BaJZwAAl25bQyWgAD+9UcG5xru1D7QZ6j/zWPBvme2WPTokalIieXDa2ESq9kTAAPoJRKq/SUInlrbCvNTp8V5+brsta0pAAA="
@@ -1734,6 +1828,7 @@
                 "src": "/img/belts/italian-reversible-vicenza-01-540",
                 "srcSmall": "/img/belts/italian-reversible-vicenza-01-320",
                 "srcLarge": "/img/belts/italian-reversible-vicenza-01-800",
+                "srcXL": "/img/belts/italian-reversible-vicenza-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoMAAwAA4BaJZQC7AD0QnKXUAD+9kYuQ6QJFVCPy/ayIEO9YNo949cJesJ5KfOr/dZjjMcaZmjLvNv/lLWk/xFTFuY12K88v+j1pu3rdqIAAA=="
@@ -1752,6 +1847,7 @@
                 "src": "/img/belts/italian-reversible-wiggle-01-540",
                 "srcSmall": "/img/belts/italian-reversible-wiggle-01-320",
                 "srcLarge": "/img/belts/italian-reversible-wiggle-01-800",
+                "srcXL": "/img/belts/italian-reversible-wiggle-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMAAwAA4BaJZwAD4qQPPkRmp5gAP7Ks+p2kC5iy7RvHfyzEhBGul10XPSbvcM8sl6M4JJz91i/xHHfiGS9eEoEk/m8dcadmXVQNkQWAnTxwAAA"
@@ -1776,6 +1872,7 @@
                 "src": "/img/belts/formal-black-belt-with-tan-edge-01-540",
                 "srcSmall": "/img/belts/formal-black-belt-with-tan-edge-01-320",
                 "srcLarge": "/img/belts/formal-black-belt-with-tan-edge-01-800",
+                "srcXL": "/img/belts/formal-black-belt-with-tan-edge-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoMAAwAA4BaJZwAAubK40AAAP72BqehMV/2L291LGAa2mN+/fA+mgMW362JcYaqKiAgAA=="
@@ -1794,9 +1891,10 @@
                 "src": "/img/belts/formal-black-classic-belt-01-540",
                 "srcSmall": "/img/belts/formal-black-classic-belt-01-320",
                 "srcLarge": "/img/belts/formal-black-classic-belt-01-800",
+                "srcXL": "/img/belts/formal-black-classic-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoMAAwAA4BaJZwAAu1zjQlwAAD+9iVHAlXw8Df9yNk18DmrrcT9WgQNsUVNN5f6OVqWvjJ7hhAAAA=="
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJZwAAu1zjQlwAAD+9iVHAlsFftb/1gzHTsDZ27+2dPZhhluPper/C844g5GuCkgAgAAA"
               }
             ],
             "source": [
@@ -1812,9 +1910,10 @@
                 "src": "/img/belts/formal-black-croc-embossed-belt-01-540",
                 "srcSmall": "/img/belts/formal-black-croc-embossed-belt-01-320",
                 "srcLarge": "/img/belts/formal-black-croc-embossed-belt-01-800",
+                "srcXL": "/img/belts/formal-black-croc-embossed-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoMAAwAA4BaJZwAAuYdwrcAAP72CjcjNO2v+W/3I2TXyIgzPjlXyKFww6w/PyH/8RqBWjgW/nEBAAAA"
+                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoMAAwAA4BaJZwAAuYdwoQAAP72Cjb4zlOVU/6wZjpbil0gFoSnsoofIpYX7N/9w0cg9qnAPAQAAA=="
               }
             ],
             "source": [
@@ -1830,6 +1929,7 @@
                 "src": "/img/belts/formal-black-fine-grain-belt-01-540",
                 "srcSmall": "/img/belts/formal-black-fine-grain-belt-01-320",
                 "srcLarge": "/img/belts/formal-black-fine-grain-belt-01-800",
+                "srcXL": "/img/belts/formal-black-fine-grain-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoMAAwAA4BaJZwAAubUCAdgAAD+9wVdXJD+p8xzQQTqcYzeWiub2iEofiOXlhAA"
@@ -1848,9 +1948,10 @@
                 "src": "/img/belts/formal-black-leather-belt-01-540",
                 "srcSmall": "/img/belts/formal-black-leather-belt-01-320",
                 "srcLarge": "/img/belts/formal-black-leather-belt-01-800",
+                "srcXL": "/img/belts/formal-black-leather-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAQCdASoMAAwAA4BaJZwAAuGQkQAA/vYlRv881utv1/685cW0OcCVg7sVmF1Wu8b6d992Tduib6B8qIS24QAA"
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoMAAwAA4BaJZwAAuL7DrAAAP72JUb/PNbrb9f+vOXFtDnAmcgun2tKqxzXVVp/7fMzSMdRWekTGAgA"
               }
             ],
             "source": [
@@ -1866,9 +1967,10 @@
                 "src": "/img/belts/formal-black-pebbled-belt-01-540",
                 "srcSmall": "/img/belts/formal-black-pebbled-belt-01-320",
                 "srcLarge": "/img/belts/formal-black-pebbled-belt-01-800",
+                "srcXL": "/img/belts/formal-black-pebbled-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoMAAwAA4BaJZwAAujUCymr4AAA/vT1I1wWPikWK//Rtk17nKC7jNygGAHIj2xyP/gSvqgv9YIOY0LCAAA="
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJZwAAujTvmDbIAD+9PUjS8sCJA8B/6Nsmvc5QoI4vDOJN1Ee2OR/8CV9UF/rCFvJVUIA"
               }
             ],
             "source": [
@@ -1884,9 +1986,10 @@
                 "src": "/img/belts/formal-black-smooth-belt-01-540",
                 "srcSmall": "/img/belts/formal-black-smooth-belt-01-320",
                 "srcLarge": "/img/belts/formal-black-smooth-belt-01-800",
+                "srcXL": "/img/belts/formal-black-smooth-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAtzLtbcgAAD+9iVHBfqEAaqgb/5JxQni6dnrsK9uBsIWTFkRMP+7LQ96EvsIEdayEAA="
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoMAAwAA4BaJZwAAuLxaXxoAP72JUb/QEM7M8rx//w7a0O9Kn6c5qmw7SHa04Zwc/8QzUEiK3szcgHAAAA="
               }
             ],
             "source": [
@@ -1902,9 +2005,10 @@
                 "src": "/img/belts/formal-black-woven-embossed-belt-01-540",
                 "srcSmall": "/img/belts/formal-black-woven-embossed-belt-01-320",
                 "srcLarge": "/img/belts/formal-black-woven-embossed-belt-01-800",
+                "srcXL": "/img/belts/formal-black-woven-embossed-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoMAAwAA4BaJZwAAudw6eLHQAD+9wTmA3+ZO3upYwL+9ZZbEhLrKUPkKEWEt4QA"
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoMAAwAA4BaJZwAAudwa50AAP73BOYDf5k7e6ljAv4SgfzfEdmg8g+/yqra1KrH/AgAAA=="
               }
             ],
             "source": [
@@ -1920,9 +2024,10 @@
                 "src": "/img/belts/formal-brown-belt-with-brass-buckle-01-540",
                 "srcSmall": "/img/belts/formal-brown-belt-with-brass-buckle-01-320",
                 "srcLarge": "/img/belts/formal-brown-belt-with-brass-buckle-01-800",
+                "srcXL": "/img/belts/formal-brown-belt-with-brass-buckle-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoMAAwAA4BaJZwC7AEOo28hYAD+9wVZPKHPkOj9QS0xb+zVNgbCdpvp0SfkEHgA"
+                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoMAAwAA4BaJZwC7AEOt58P4AD+9wVZPKHPkOj9QS0iXN6Qtpzmlt98lRk2ZIAA"
               }
             ],
             "source": [
@@ -1938,9 +2043,10 @@
                 "src": "/img/belts/formal-brown-box-weave-belt-01-540",
                 "srcSmall": "/img/belts/formal-brown-box-weave-belt-01-320",
                 "srcLarge": "/img/belts/formal-brown-box-weave-belt-01-800",
+                "srcXL": "/img/belts/formal-brown-box-weave-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoMAAwAA4BaJZwCw7ERGndqQAAA/vYlCgJonPj//f6ezVoh+fd76M9x7tAPm/+zmagmbCS7oCCFcAAA"
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoMAAwAA4BaJZwCw7ERHZhEMUAA/vYlCgJonPj//f6ezW4hBOfsuTzV/e4i0L8/CDMyXkWLpLX+AAAA"
               }
             ],
             "source": [
@@ -1956,9 +2062,10 @@
                 "src": "/img/belts/formal-brown-leather-belt-01-540",
                 "srcSmall": "/img/belts/formal-brown-leather-belt-01-320",
                 "srcLarge": "/img/belts/formal-brown-leather-belt-01-800",
+                "srcXL": "/img/belts/formal-brown-leather-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQAgCdASoMAAwAA4BaJZwCsAYtBuKSP3vr8AAA/th6O3+u/TVx7w9TAQrIT94yvySrvNqtaYS2pN00RaQAZIfe5q2db1Vdcrp8kMU+xRjdEJ/dhAAAAA=="
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABQAgCdASoMAAwAA4BaJZwCsAYt9uKR+UO1PgAA/th6O3+u/TXapQ9V0lMhFijNnzSeax+YbGJWA71gQMD/A4lvbb1l5T86AxGL0UysDm0MzZ+AAAA="
               }
             ],
             "source": [
@@ -1974,9 +2081,10 @@
                 "src": "/img/belts/formal-brown-smooth-belt-01-540",
                 "srcSmall": "/img/belts/formal-brown-smooth-belt-01-320",
                 "srcLarge": "/img/belts/formal-brown-smooth-belt-01-800",
+                "srcXL": "/img/belts/formal-brown-smooth-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZwCw7DdGPrKsAD+9kEWRPn1j+Bd5IsmrsGnOclcy9ybTHcbyK1AAAA="
+                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoMAAwAA4BaJZwCw7DdE/pYu2AA/vZBFkT59Y/gXgoPuTeoeAcU6xf3w6KeikUvQAA="
               }
             ],
             "source": [
@@ -1992,9 +2100,10 @@
                 "src": "/img/belts/formal-brown-woven-embossed-belt-01-540",
                 "srcSmall": "/img/belts/formal-brown-woven-embossed-belt-01-320",
                 "srcLarge": "/img/belts/formal-brown-woven-embossed-belt-01-800",
+                "srcXL": "/img/belts/formal-brown-woven-embossed-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJZQCdAEPg7qiAAD+9iVG/0ZrueDP+Lp7NVmMEIg7fnLbYEEXxy963bbSE0eJEMMYAAAA"
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJZQCdAEPf+3vAAD+9iVG/0Zr/tO/xdPZqsxiWP64PskBnSlX5lADS03gSPVLqTvSIAAA"
               }
             ],
             "source": [
@@ -2010,9 +2119,10 @@
                 "src": "/img/belts/formal-charcoal-stitched-belt-01-540",
                 "srcSmall": "/img/belts/formal-charcoal-stitched-belt-01-320",
                 "srcLarge": "/img/belts/formal-charcoal-stitched-belt-01-800",
+                "srcXL": "/img/belts/formal-charcoal-stitched-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoMAAwAA4BaJZwAAuafFyAAAP72BqehMV/vuzo6+8T4s66fETOq06P9q/332qZPZFR1bisIAAA="
+                "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoMAAwAA4BaJZwAAubLaDgAAP72B8e1u1P4/vuzo6+8T4s58sFwW45OD/oh60RXl8DL0YEAAAA="
               }
             ],
             "source": [
@@ -2028,9 +2138,10 @@
                 "src": "/img/belts/formal-chestnut-leather-belt-01-540",
                 "srcSmall": "/img/belts/formal-chestnut-leather-belt-01-320",
                 "srcLarge": "/img/belts/formal-chestnut-leather-belt-01-800",
+                "srcXL": "/img/belts/formal-chestnut-leather-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoMAAwAA4BaJZwCw7DdF780fAAA/vcQd7wc2bLG7r5ys/HyrSAcglg4oAA="
+                "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoMAAwAA4BaJZwCw7DdF780fAAA/vcQd7wc2bLG7r5ytBpZTo3cOCWDigAAAA=="
               }
             ],
             "source": [
@@ -2046,9 +2157,10 @@
                 "src": "/img/belts/formal-dark-brown-box-weave-belt-01-540",
                 "srcSmall": "/img/belts/formal-dark-brown-box-weave-belt-01-320",
                 "srcLarge": "/img/belts/formal-dark-brown-box-weave-belt-01-800",
+                "srcXL": "/img/belts/formal-dark-brown-box-weave-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoMAAwAA4BaJZwAAu1z/0AZcAD+9iVHAlsFB2t/xQ4IX7gSixIrsoDUPBez/9O7ZNmArvJ/yfAAAA=="
+                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoMAAwAA4BaJZwAAuGzXiFAAP72JUb/PNab7L/ryjg2KE0iW4dfcMpODAFZ/mkeg5dNW192cnwAAA=="
               }
             ],
             "source": [
@@ -2064,9 +2176,10 @@
                 "src": "/img/belts/formal-dark-brown-croc-embossed-belt-01-540",
                 "srcSmall": "/img/belts/formal-dark-brown-croc-embossed-belt-01-320",
                 "srcLarge": "/img/belts/formal-dark-brown-croc-embossed-belt-01-800",
+                "srcXL": "/img/belts/formal-dark-brown-croc-embossed-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoMAAwAA4BaJZwAAlwkCdGAAP73EPKf8f3FCUJ7+SNZ4n5mbWerL/H4AAA="
+                "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoMAAwAA4BaJZwAAlw4V30AAP72E2Ow3v7ihEUp5pHAa6UOvDt7iWVtgAA="
               }
             ],
             "source": [
@@ -2082,9 +2195,10 @@
                 "src": "/img/belts/formal-dark-brown-distressed-belt-01-540",
                 "srcSmall": "/img/belts/formal-dark-brown-distressed-belt-01-320",
                 "srcLarge": "/img/belts/formal-dark-brown-distressed-belt-01-800",
+                "srcXL": "/img/belts/formal-dark-brown-distressed-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAujJvy1QgAD+9iVG/0ZsJGfn/ijZNcTTj/JdsR4MMOsPz9w/j/AclBe0TC52x3Q+AAA="
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoMAAwAA4BaJZwAAujP2pIUgAD+9iVG/0ZsJGfn/F3KWbRel29uJOG2QSVgbLoefwFr1v62lRr4TB333MgAAA=="
               }
             ],
             "source": [
@@ -2100,9 +2214,10 @@
                 "src": "/img/belts/formal-dark-brown-leather-belt-01-540",
                 "srcSmall": "/img/belts/formal-dark-brown-leather-belt-01-320",
                 "srcLarge": "/img/belts/formal-dark-brown-leather-belt-01-800",
+                "srcXL": "/img/belts/formal-dark-brown-leather-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAtz8Nqr6gAD+9ArGjIk5jG+/3RZeLme8GfCQYEpQhSjDh733Af7fYg9+OPUHSfVbYAA="
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAtz9wn2ZcAD+9ArGjIk5ixH/ujrZtr79q8FntNZ4Q6HJ5iZu4w8mabAKmpS0DLVtgAA="
               }
             ],
             "source": [
@@ -2118,9 +2233,10 @@
                 "src": "/img/belts/formal-light-tan-belt-01-540",
                 "srcSmall": "/img/belts/formal-light-tan-belt-01-320",
                 "srcLarge": "/img/belts/formal-light-tan-belt-01-800",
+                "srcXL": "/img/belts/formal-light-tan-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoMAAwAA4BaJZQCdADdGKx8sAD+9g3PeF259MD29dlAalz/DTKDh/kfC20AAA=="
+                "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoMAAwAA4BaJZQCdADdGKxmAAD+9g3PeF259MD29dlAakD/gDY2bgsFfVGAAA=="
               }
             ],
             "source": [
@@ -2136,6 +2252,7 @@
                 "src": "/img/belts/formal-navy-snake-print-belt-01-540",
                 "srcSmall": "/img/belts/formal-navy-snake-print-belt-01-320",
                 "srcLarge": "/img/belts/formal-navy-snake-print-belt-01-800",
+                "srcXL": "/img/belts/formal-navy-snake-print-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoMAAwAA4BaJZwAAubK46YAAP72Bpr8U/qczGLjxwEgZqRTMus/l57WPcruNoQA"
@@ -2154,9 +2271,10 @@
                 "src": "/img/belts/formal-tan-chevron-embossed-belt-01-540",
                 "srcSmall": "/img/belts/formal-tan-chevron-embossed-belt-01-320",
                 "srcLarge": "/img/belts/formal-tan-chevron-embossed-belt-01-800",
+                "srcXL": "/img/belts/formal-tan-chevron-embossed-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZQCw7DdFyqhAAD+9kEWCl/x/1GJKqhzvh5tPeVb1LJvOotBykfAAAA="
+                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZQCw7DdFdqkAAD+9kEWCl/x/1E+d/aOwImj0xSBtcA9vsJ0aJIAAAA="
               }
             ],
             "source": [
@@ -2172,9 +2290,10 @@
                 "src": "/img/belts/formal-tan-croc-embossed-belt-01-540",
                 "srcSmall": "/img/belts/formal-tan-croc-embossed-belt-01-320",
                 "srcLarge": "/img/belts/formal-tan-croc-embossed-belt-01-800",
+                "srcXL": "/img/belts/formal-tan-croc-embossed-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJZQCdAEKjwY1xgAA/vQKxoyJOdIief4wIg4wvtB/ULittxfTm3/cmPRrT2RJOfm1osxx/qMKgb18EAA="
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoMAAwAA4BaJZQCdAEKjwW0iAD+9ArGkY6UicFAf6vuIkV3yA4hKte2U9Y7LWUiXB7wVI/+0m89GpKoC854YeKAAAA="
               }
             ],
             "source": [
@@ -2190,9 +2309,10 @@
                 "src": "/img/belts/formal-tan-leather-belt-01-540",
                 "srcSmall": "/img/belts/formal-tan-leather-belt-01-320",
                 "srcLarge": "/img/belts/formal-tan-leather-belt-01-800",
+                "srcXL": "/img/belts/formal-tan-leather-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJYwCdAEPg2aYAAD+9iVG/0Zr/uI+EkNyo32BgOlLSIVogsdW9w3yM5yWoPDfk/svMAAA"
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJYwCdAEPf+7sAAD+9iVG/0Zr/uI+EkNyo32BgOBhx0Nf2S2k+4b5W7+TX81gWzODRkQAAAA="
               }
             ],
             "source": [
@@ -2208,9 +2328,10 @@
                 "src": "/img/belts/formal-tan-smooth-belt-01-540",
                 "srcSmall": "/img/belts/formal-tan-smooth-belt-01-320",
                 "srcLarge": "/img/belts/formal-tan-smooth-belt-01-800",
+                "srcXL": "/img/belts/formal-tan-smooth-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoMAAwAA4BaJYwCw7DdF7OOwAD+9kEWTst8f86XhYVMB5Tug71Dd2IRX+pQO84+6UIAAA=="
+                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoMAAwAA4BaJYwCw7DdGM6gAAD+9RdUnpn9H86XhYVMB5TukenRyqEpSgWA2WJ68fdKEAAA"
               }
             ],
             "source": [
@@ -2232,6 +2353,7 @@
                 "src": "/img/belts/casual-black-belt-with-yellow-stitch-01-540",
                 "srcSmall": "/img/belts/casual-black-belt-with-yellow-stitch-01-320",
                 "srcLarge": "/img/belts/casual-black-belt-with-yellow-stitch-01-800",
+                "srcXL": "/img/belts/casual-black-belt-with-yellow-stitch-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAwAA4BaJZwAD45Ozb6IuAAA/vUjKRjgPekbLf6C0aZhjyp3rUlcRigNl0tfKdPZWqu7kbesmuaCdZdFoEAA"
@@ -2250,6 +2372,7 @@
                 "src": "/img/belts/casual-black-casual-belt-01-540",
                 "srcSmall": "/img/belts/casual-black-casual-belt-01-320",
                 "srcLarge": "/img/belts/casual-black-casual-belt-01-800",
+                "srcXL": "/img/belts/casual-black-casual-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoMAAwAA4BaJZwAAuacz3iAAP73BOPGhQ9IgV9xqlgD1pY2qq1ZE7DXnXmNRQAgAAA="
@@ -2268,6 +2391,7 @@
                 "src": "/img/belts/casual-black-double-stitch-belt-01-540",
                 "srcSmall": "/img/belts/casual-black-double-stitch-belt-01-320",
                 "srcLarge": "/img/belts/casual-black-double-stitch-belt-01-800",
+                "srcXL": "/img/belts/casual-black-double-stitch-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoMAAwAA4BaJZwAAuc+W2iAAAD+9gwku/zHJ9PJIoykWMPPP5kuLevXPlOoZ8mSR/IvB2KHCAA="
@@ -2286,6 +2410,7 @@
                 "src": "/img/belts/casual-black-stitched-casual-belt-01-540",
                 "srcSmall": "/img/belts/casual-black-stitched-casual-belt-01-320",
                 "srcLarge": "/img/belts/casual-black-stitched-casual-belt-01-800",
+                "srcXL": "/img/belts/casual-black-stitched-casual-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoMAAwAA4BaJZwAAuVACpJVAAD+9wPh1a6kjJH+z/v+IuwXuif9fzF1ay8sySdBxwgAAA=="
@@ -2304,6 +2429,7 @@
                 "src": "/img/belts/casual-black-textured-casual-belt-01-540",
                 "srcSmall": "/img/belts/casual-black-textured-casual-belt-01-320",
                 "srcLarge": "/img/belts/casual-black-textured-casual-belt-01-800",
+                "srcXL": "/img/belts/casual-black-textured-casual-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoMAAwAA4BaJZwAAt0LGdtIAAD+9kazHNL2oe5MPsu/qT33dWgaPL9Fzjzf9U5UUiVCPw8p/+o3JNAUSWaXMY5HsP7CAA=="
@@ -2322,6 +2448,7 @@
                 "src": "/img/belts/casual-brown-perforated-belt-01-540",
                 "srcSmall": "/img/belts/casual-brown-perforated-belt-01-320",
                 "srcLarge": "/img/belts/casual-brown-perforated-belt-01-800",
+                "srcXL": "/img/belts/casual-brown-perforated-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoMAAwAA4BaJZwC7ADdA5HgAP73EU3J23Kw7TNA75TALFmzDhkKimbFrNA1AAAA"
@@ -2340,6 +2467,7 @@
                 "src": "/img/belts/casual-burnished-leather-belts-01-540",
                 "srcSmall": "/img/belts/casual-burnished-leather-belts-01-320",
                 "srcLarge": "/img/belts/casual-burnished-leather-belts-01-800",
+                "srcXL": "/img/belts/casual-burnished-leather-belts-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoMAAwAA4BaJZwAAu187uHQgAD+8LNVvFxI4X9hPC062/dhZDIk6eYlPkkvm/wdk/0MEVvSvQ/JGff1EEz3uygzsTTJ+h8AAAA="
@@ -2358,6 +2486,7 @@
                 "src": "/img/belts/casual-classic-leather-belts-01-540",
                 "srcSmall": "/img/belts/casual-classic-leather-belts-01-320",
                 "srcLarge": "/img/belts/casual-classic-leather-belts-01-800",
+                "srcXL": "/img/belts/casual-classic-leather-belts-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoMAAwAA4BaJZwAAlmOHpkwAAD+9kD7k+rvDL9jvYDViHeiTh57r6J2km590tivr1HAAA=="
@@ -2376,6 +2505,7 @@
                 "src": "/img/belts/casual-dark-brown-eyelet-belt-01-540",
                 "srcSmall": "/img/belts/casual-dark-brown-eyelet-belt-01-320",
                 "srcLarge": "/img/belts/casual-dark-brown-eyelet-belt-01-800",
+                "srcXL": "/img/belts/casual-dark-brown-eyelet-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoMAAwAA4BaJZwAAlvrjgAA/vcRIHEXkCkrpHYmJzE5p4ZtVqg+es4EAAA="
@@ -2394,6 +2524,7 @@
                 "src": "/img/belts/casual-dark-brown-stitched-belt-01-540",
                 "srcSmall": "/img/belts/casual-dark-brown-stitched-belt-01-320",
                 "srcLarge": "/img/belts/casual-dark-brown-stitched-belt-01-800",
+                "srcXL": "/img/belts/casual-dark-brown-stitched-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoMAAwAA4BaJZwAAp02KwAA/vcQs9hvT+wg0pyDKz/6h01Aa7N329CAAAA="
@@ -2412,6 +2543,7 @@
                 "src": "/img/belts/casual-dark-brown-studded-belt-01-540",
                 "srcSmall": "/img/belts/casual-dark-brown-studded-belt-01-320",
                 "srcLarge": "/img/belts/casual-dark-brown-studded-belt-01-800",
+                "srcXL": "/img/belts/casual-dark-brown-studded-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoMAAwAA4BaJZwAAlvrjgAA/vcRIHEXmzlnLO0oFnd2GKSNfuqg3OcCAAA="
@@ -2430,6 +2562,7 @@
                 "src": "/img/belts/casual-distressed-brown-casual-belt-01-540",
                 "srcSmall": "/img/belts/casual-distressed-brown-casual-belt-01-320",
                 "srcLarge": "/img/belts/casual-distressed-brown-casual-belt-01-800",
+                "srcXL": "/img/belts/casual-distressed-brown-casual-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAAwAA4BaJZwCsADcT9lEkAAA/u5cCCM9y86W7kGU8amM3AJPrqZNQL6vPn/WF1YWqiyvA3UGKmtHy9MM21ttdk9HpuxIYAA="
@@ -2448,6 +2581,7 @@
                 "src": "/img/belts/casual-eyelet-leather-belts-01-540",
                 "srcSmall": "/img/belts/casual-eyelet-leather-belts-01-320",
                 "srcLarge": "/img/belts/casual-eyelet-leather-belts-01-800",
+                "srcXL": "/img/belts/casual-eyelet-leather-belts-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoMAAwAA4BaJZwAAlwvqWXAAP71RRfwZLgUdsQArjHevuChIa/VhGt7SAp2Wzh4TpHduKAA"
@@ -2466,6 +2600,7 @@
                 "src": "/img/belts/casual-plain-leather-belts-01-540",
                 "srcSmall": "/img/belts/casual-plain-leather-belts-01-320",
                 "srcLarge": "/img/belts/casual-plain-leather-belts-01-800",
+                "srcXL": "/img/belts/casual-plain-leather-belts-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoMAAwAA4BaJZwAAlwwral0AP72QRZOzggOdp6l12a6jNUrqu8dZIrX4s3Kgkseo4AAAA=="
@@ -2484,6 +2619,7 @@
                 "src": "/img/belts/casual-rugged-stitched-belts-01-540",
                 "srcSmall": "/img/belts/casual-rugged-stitched-belts-01-320",
                 "srcLarge": "/img/belts/casual-rugged-stitched-belts-01-800",
+                "srcXL": "/img/belts/casual-rugged-stitched-belts-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAQCdASoMAAwAA4BaJYwAAu187jYAAP63t6RKrPYNFNGh6F8krHQ49Es5sgMO+rAiGjKMll+qUBgdUksAS8O4j8vSjT+Fdrgo+sxB79uADgAA"
@@ -2502,6 +2638,7 @@
                 "src": "/img/belts/casual-stitched-leather-belts-01-540",
                 "srcSmall": "/img/belts/casual-stitched-leather-belts-01-320",
                 "srcLarge": "/img/belts/casual-stitched-leather-belts-01-800",
+                "srcXL": "/img/belts/casual-stitched-leather-belts-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoMAAwAA4BaJZwAAn/ezs9TwAD+9xE5ftjtOpJ01wv6IaC2N5xyukSJwEad6+18DW3FAAAA"
@@ -2520,6 +2657,7 @@
                 "src": "/img/belts/casual-tan-casual-belt-01-540",
                 "srcSmall": "/img/belts/casual-tan-casual-belt-01-320",
                 "srcLarge": "/img/belts/casual-tan-casual-belt-01-800",
+                "srcXL": "/img/belts/casual-tan-casual-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoMAAwAA4BaJQBYdh6U6uZZv+HAAP7zrxouwlBrOrHMtUJ4pCUqJsJiqpHg5z6z4Qcb5XpmUy3Mh9kJYo/SNSAAAAA="
@@ -2538,6 +2676,7 @@
                 "src": "/img/belts/casual-tan-contrast-stitch-belt-01-540",
                 "srcSmall": "/img/belts/casual-tan-contrast-stitch-belt-01-320",
                 "srcLarge": "/img/belts/casual-tan-contrast-stitch-belt-01-800",
+                "srcXL": "/img/belts/casual-tan-contrast-stitch-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoMAAwAA4BaJYwCw7EPD34kykAAAP72RrApgl/3OUWhy3wcLD/Nvx9V/bnmtlHYJHQXWd+aBTjJovfCZ3fionKoAAA="
@@ -2562,9 +2701,10 @@
                 "src": "/img/belts/womens-gold-metallic-belt-01-540",
                 "srcSmall": "/img/belts/womens-gold-metallic-belt-01-320",
                 "srcLarge": "/img/belts/womens-gold-metallic-belt-01-800",
+                "srcXL": "/img/belts/womens-gold-metallic-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoMAAwAA4BaJYwCw7EOgjtDYAAA/vYMIv3l0YSLfPrkmYJcsLfTZj9etXwB1AAA"
+                "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoMAAwAA4BaJYwAAudDXQfuaYAA/vYMIVj+mveo1Os0OIIESj/ZIpPp1MPwAA=="
               }
             ],
             "source": [
@@ -2580,9 +2720,10 @@
                 "src": "/img/belts/womens-leopard-print-waist-belt-01-540",
                 "srcSmall": "/img/belts/womens-leopard-print-waist-belt-01-320",
                 "srcLarge": "/img/belts/womens-leopard-print-waist-belt-01-800",
+                "srcXL": "/img/belts/womens-leopard-print-waist-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoMAAwAA4BaJZwC7AEPEH6fFAAA/vcFUiqQ8VdHt8fLanM3mlhyGBhGBO0TZfYRp4AAAA=="
+                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZwAAueMAqkFgAD+9wVSKpDxV0e3x8tqczeaWHIYGEYE7RNl9ivrsgA="
               }
             ],
             "source": [
@@ -2598,9 +2739,10 @@
                 "src": "/img/belts/womens-lilac-metallic-belt-01-540",
                 "srcSmall": "/img/belts/womens-lilac-metallic-belt-01-320",
                 "srcLarge": "/img/belts/womens-lilac-metallic-belt-01-800",
+                "srcXL": "/img/belts/womens-lilac-metallic-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoMAAwAA4BaJZQAAtubFf9YAAD+8KcKUxcgaij1ZRGdZO2/1Fdwjuap9WdncQ8jnWMKwyK7XxvLO83k7IAAAA=="
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoMAAwAA4BaJZQAAtuvkBwAAP7wpwpTFyBqKPVlEZ1k7b/UV3CO5qn1WfpcFg0FhlRgK6kZHJ0fvNlqAAA="
               }
             ],
             "source": [
@@ -2616,9 +2758,10 @@
                 "src": "/img/belts/womens-rose-gold-metallic-belt-01-540",
                 "srcSmall": "/img/belts/womens-rose-gold-metallic-belt-01-320",
                 "srcLarge": "/img/belts/womens-rose-gold-metallic-belt-01-800",
+                "srcXL": "/img/belts/womens-rose-gold-metallic-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoMAAwAA4BaJYwCdAD0Z0SCf90AAP72RrApjdOWvStIElJP0rFq3EDf6PoezbexWnXtVEGEdcAAAA=="
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoMAAwAA4BaJYwCdAD0ElIrhsAA/vZGsCmN05a9K0gSUqbkQRCY1gnLrUhvdxo0FT5lQVGpGwkFIAAA"
               }
             ],
             "source": [
@@ -2634,6 +2777,7 @@
                 "src": "/img/belts/womens-silver-belt-01-540",
                 "srcSmall": "/img/belts/womens-silver-belt-01-320",
                 "srcLarge": "/img/belts/womens-silver-belt-01-800",
+                "srcXL": "/img/belts/womens-silver-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACQAQCdASoMAAwAA4BaJZwAAuXm8YAA/vcFWfKKRp4gGYXLlKlkf1RAQAA="
@@ -2658,9 +2802,10 @@
                 "src": "/img/belts/non-leather-braided-stretch-belt-01-540",
                 "srcSmall": "/img/belts/non-leather-braided-stretch-belt-01-320",
                 "srcLarge": "/img/belts/non-leather-braided-stretch-belt-01-800",
+                "srcXL": "/img/belts/non-leather-braided-stretch-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoMAAwAA4BaJZwC7AEOwTYL1AAA/vcE46bkqo4ajvGhr3CLq58VXx8bddRRx71rugAAAA=="
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoMAAwAA4BaJZQC7AEOwTYL1AAA/vcE46b4KszM76jNpJoq05DI7vj4xfmsaWMgRAAAAA=="
               }
             ],
             "source": [
@@ -2676,9 +2821,10 @@
                 "src": "/img/belts/non-leather-elastic-belt-01-540",
                 "srcSmall": "/img/belts/non-leather-elastic-belt-01-320",
                 "srcLarge": "/img/belts/non-leather-elastic-belt-01-800",
+                "srcXL": "/img/belts/non-leather-elastic-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoMAAwAA4BaJQBOgMW+yt+qQcj0AAD+8o0s7kykJWarHMkR9QAre1Urw6Vt5L0q64trTQfgP9IMEGqfxmZnNPkCZ7RsppVxgjMB378v6AA="
+                "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoMAAwAA4BaJQBdgMXD3n8BqOorAAD+8K+dbeYFPh+u+DuXm0uukzLzrzgmIX4Zb3zpotcAE3ULlgXzYtjG5ldhkNDbHvwhiF1niMA4AAA="
               }
             ],
             "source": [
@@ -2694,6 +2840,7 @@
                 "src": "/img/belts/non-leather-nylon-belt-01-540",
                 "srcSmall": "/img/belts/non-leather-nylon-belt-01-320",
                 "srcLarge": "/img/belts/non-leather-nylon-belt-01-800",
+                "srcXL": "/img/belts/non-leather-nylon-belt-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoMAAwAA4BaJZQAAl22iy8YAAD+8m/8jdMSJzoDytMeZrYkWUkNlqSEOEuRnJFo9cTPLi586/Q0wOTtevOHBMvUTYbBTLAKAAA="
@@ -2712,9 +2859,10 @@
                 "src": "/img/belts/non-leather-pu-belt-01-540",
                 "srcSmall": "/img/belts/non-leather-pu-belt-01-320",
                 "srcLarge": "/img/belts/non-leather-pu-belt-01-800",
+                "srcXL": "/img/belts/non-leather-pu-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoMAAwAA4BaJZwC7AEQ5TcghqAAAP71SdxtoywnVbzq7eoWMn5F/eUYR2SyXatYIkbNHpbvZWxUx4bAn8HF2fHqhUDcri3oVgEQAAAA"
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoMAAwAA4BaJZwC7AEQyco45e+QAP71SdxtoywnVJzefA2+tPyL+exxttlejyhSzmOXPcMX6czu7LGhXtir7z5/UwoBS4nDQzwf5AAA"
               }
             ],
             "source": [
@@ -2733,9 +2881,10 @@
       "src": "/img/leather-goods/leather-goods-cover-540",
       "srcSmall": "/img/leather-goods/leather-goods-cover-320",
       "srcLarge": "/img/leather-goods/leather-goods-cover-800",
+      "srcXL": "/img/leather-goods/leather-goods-cover-1200",
       "width": 540,
       "height": 540,
-      "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAwAA4BaJQBOgBulD/4QuYAA/vQLyjJ3UuRXGwnj17KlzYRdpU+CEkGDXDeVE5CzC6JZDk3xVkJQcNK8wAAA"
+      "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoMAAwAA4BaJQBOgBufCtXigAAA/vQLyjJ3UuRXGwnj17KlzYRdpU+af4DkQLerCZyjOXPqPa6OrNThpXmAAA=="
     },
     "groups": [
       {
@@ -2751,9 +2900,10 @@
                 "src": "/img/leather-goods/bags-carry-on-trolley-bag-01-540",
                 "srcSmall": "/img/leather-goods/bags-carry-on-trolley-bag-01-320",
                 "srcLarge": "/img/leather-goods/bags-carry-on-trolley-bag-01-800",
+                "srcXL": "/img/leather-goods/bags-carry-on-trolley-bag-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoMAAwAA4BaJYgCdADcQ+j8xQFQAP73ESxY3jUOTXdtTzEG9W9m1itPt6CUkTLMKzU+23tIyZNdhewAB8+B23h3hHz0taCyXfoq9gAA"
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJYgCdADW+Y5iHDgA/vcRLFjeNQ5Nd21PMQb1b2p85RA93n6NbDXrRkm/a0vqrOiWoVlU9LFut4d4R89LWgsl36JBIAAA"
               }
             ],
             "source": [
@@ -2769,9 +2919,10 @@
                 "src": "/img/leather-goods/bags-leather-duffle-bag-01-540",
                 "srcSmall": "/img/leather-goods/bags-leather-duffle-bag-01-320",
                 "srcLarge": "/img/leather-goods/bags-leather-duffle-bag-01-800",
+                "srcXL": "/img/leather-goods/bags-leather-duffle-bag-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJaQATgAH3C+WUAAA/vcPsiQqt+QYvpRM52HlyTVRuWhPfR45VhUPMFJrwyvHunVOSSJCjV6qVb2hFbYTAp08atWESBAA"
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABQAgCdASoMAAwAA4BaJaQATgA2K77+q/DHsAAA/vcPsivqHvBQk77EeUxbaRWjkLnB9BzUkZluyUh1xOzhxwrUmoPYXrk3tTu78U/7MHGYQAAA"
               }
             ],
             "source": [
@@ -2787,9 +2938,10 @@
                 "src": "/img/leather-goods/bags-leather-waist-bag-01-540",
                 "srcSmall": "/img/leather-goods/bags-leather-waist-bag-01-320",
                 "srcLarge": "/img/leather-goods/bags-leather-waist-bag-01-800",
+                "srcXL": "/img/leather-goods/bags-leather-waist-bag-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoMAAwAA4BaJZACdAEM+4CGAP72RrAjzrKVeA0rrYG1u3QXpfBcDc0Jf90ZADHtYYe1+6PpWieeWsobLSlEilleJAAAAA=="
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoMAAwAA4BaJZACdAEM+4CGAP72RrAjzrKVeA0rrYG1u3QXpfBcDrCTD/Mr+GCYya9/E6d2Ed55ayhstKUSKWV4kAA="
               }
             ],
             "source": [
@@ -2805,9 +2957,10 @@
                 "src": "/img/leather-goods/bags-sling-bag-01-540",
                 "srcSmall": "/img/leather-goods/bags-sling-bag-01-320",
                 "srcLarge": "/img/leather-goods/bags-sling-bag-01-800",
+                "srcXL": "/img/leather-goods/bags-sling-bag-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoMAAwAA4BaJQBOgCFryuxiAAD+9xDp7EAp84abZRdCnP+0iDutk82prbEm/LvqDduUgAAA"
+                "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoMAAwAA4BaJQBOgCFsGKJIOAAA/vcQ6exAKfOGm5cUB7ksdNtjAyr+Hyb8u8H3blIAAA=="
               }
             ],
             "source": [
@@ -2823,9 +2976,10 @@
                 "src": "/img/leather-goods/bags-tan-leather-laptop-bag-01-540",
                 "srcSmall": "/img/leather-goods/bags-tan-leather-laptop-bag-01-320",
                 "srcLarge": "/img/leather-goods/bags-tan-leather-laptop-bag-01-800",
+                "srcXL": "/img/leather-goods/bags-tan-leather-laptop-bag-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAwAA4BaJQBOgBulD/4QuYAA/vQLyjJ3UuRXGwnj17KlzYRdpU+CEkGDXDeVE5CzC6JZDk3xVkJQcNK8wAAA"
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoMAAwAA4BaJQBOgBufCtXigAAA/vQLyjJ3UuRXGwnj17KlzYRdpU+af4DkQLerCZyjOXPqPa6OrNThpXmAAA=="
               }
             ],
             "source": [
@@ -2847,6 +3001,7 @@
                 "src": "/img/leather-goods/wallets-assorted-leather-wallets-01-540",
                 "srcSmall": "/img/leather-goods/wallets-assorted-leather-wallets-01-320",
                 "srcLarge": "/img/leather-goods/wallets-assorted-leather-wallets-01-800",
+                "srcXL": "/img/leather-goods/wallets-assorted-leather-wallets-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMAAwAA4BaJZQC7AEN0QbfIAD+2HdFhxb88B+X9GpyyaNFHyWLdGgbHGf4TmeLKBWBguJEpktlujFTGtlzkos6hytXjq2BfuEQAA=="
@@ -2865,17 +3020,19 @@
                 "src": "/img/leather-goods/wallets-brown-leather-organiser-wallet-01-540",
                 "srcSmall": "/img/leather-goods/wallets-brown-leather-organiser-wallet-01-320",
                 "srcLarge": "/img/leather-goods/wallets-brown-leather-organiser-wallet-01-800",
+                "srcXL": "/img/leather-goods/wallets-brown-leather-organiser-wallet-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoMAAwAA4BaJZQCdAERHsUBdhQAAP64WUQTcvr2IfUv7sHAtuQct3UnJ3/ZtKjckPT0R+Za3RuyFNfsxLAAAA=="
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoMAAwAA4BaJZQCdAERHsO7nAAA/rhZRBNy+vYh9S/uwcC25By3dScnf/MdgHN9DZbRDCSgz7Ai69uaggAAAA=="
               },
               {
                 "src": "/img/leather-goods/wallets-brown-leather-organiser-wallet-02-540",
                 "srcSmall": "/img/leather-goods/wallets-brown-leather-organiser-wallet-02-320",
                 "srcLarge": "/img/leather-goods/wallets-brown-leather-organiser-wallet-02-800",
+                "srcXL": "/img/leather-goods/wallets-brown-leather-organiser-wallet-02-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAwAA4BaJZQCdAELz4Q7mAAA/th8UuSZON4pK8p6m48jeMeZKvg8TVM6fWQsr1WcNvW26oo1IUqfQHvDYAAA"
+                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAwAA4BaJZQCdAELz4QQuAAA/sq6xnG2vNJVLMh4f2i+8Q90Y9BQa6f132O36MWTwLSwQ87fCU33Um0WAAAA"
               }
             ],
             "source": [
@@ -2892,17 +3049,19 @@
                 "src": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-01-540",
                 "srcSmall": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-01-320",
                 "srcLarge": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-01-800",
+                "srcXL": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAtz3cUzHgAD+uFlEE3L5hjuFyGzcDn/PtgUQmHZ/N4lYe+jrnUUSoPw78V5e/OyrbAA="
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAu18Z9ixIAD+nDQn94r0nTmQKc+03m8PNdZtw32laDzEqVQ7jkJUWdeyJ0sBQjVtgAA="
               },
               {
                 "src": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-02-540",
                 "srcSmall": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-02-320",
                 "srcLarge": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-02-800",
+                "srcXL": "/img/leather-goods/wallets-dark-brown-leather-organiser-wallet-02-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoMAAwAA4BaJZwAAtz3cVTsAP7KusbkHUPkoDdCMfBnbTR2L4ipaMEMTIXM0sie103PjB2NSsypNatsAAA="
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoMAAwAA4BaJZwAAtz/S2dUAAD+yrrG5B1D5KA3Pv5Z77M4RPMlXwXgTdbU+2Q9a5MbpSPFgtApfv6tsAA="
               }
             ],
             "source": [
@@ -2919,6 +3078,7 @@
                 "src": "/img/leather-goods/wallets-leather-bifold-wallets-01-540",
                 "srcSmall": "/img/leather-goods/wallets-leather-bifold-wallets-01-320",
                 "srcLarge": "/img/leather-goods/wallets-leather-bifold-wallets-01-800",
+                "srcXL": "/img/leather-goods/wallets-leather-bifold-wallets-01-1200",
                 "width": 540,
                 "height": 540,
                 "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJYwCsAEfUo3bCoAA/vP53dEorTINkFj6SMf8Utd6bgtPEAf9I5PaAc5ejdHvZ/HWGONcFlY/qCwDAAA="
@@ -2937,9 +3097,10 @@
                 "src": "/img/leather-goods/wallets-money-clip-card-wallet-01-540",
                 "srcSmall": "/img/leather-goods/wallets-money-clip-card-wallet-01-320",
                 "srcLarge": "/img/leather-goods/wallets-money-clip-card-wallet-01-800",
+                "srcXL": "/img/leather-goods/wallets-money-clip-card-wallet-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMAAwAA4BaJZQCw82gDYuqDAwuAP7YchbY63ahl4711sdaCdUq/j1BiZYF3NvG8sueXbLqtjM4uDvulha6m4Wn95HjCiqES+YLATpaQWkcIAAA"
+                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoMAAwAA4BaJZQCdADdbUAa8Q+AAAD+yqxzY/Cmi1wuy8DHfOMZ9mM+rexLenvkGZn8PhdDYBPlSGK/4rvQAFqdVaDy4HVxj4x2vcyHwI1AAAAA"
               }
             ],
             "source": [
@@ -2961,17 +3122,19 @@
                 "src": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-01-540",
                 "srcSmall": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-01-320",
                 "srcLarge": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-01-800",
+                "srcXL": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAwAA4BaJZQAAujcZxKywAD+9QTXD+5AJVzUHHnJy/36Cj1hrStkQfo9vp0P4AA="
+                "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoMAAwAA4BaJZQAAujcZxZ8AAD+9QTXD+5AJVzjB5E/zoWbByZdg4OKajieHwAA"
               },
               {
                 "src": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-02-540",
                 "srcSmall": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-02-320",
                 "srcLarge": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-02-800",
+                "srcXL": "/img/leather-goods/womens-wallets-cream-croc-clutch-wallet-02-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoMAAwAA4BaJZQAAudZiLigAP7yO2D+xA5yxHATA+GFp9tPivPXuVTQH56Lxt+ZJbjKnP2zMCQvPdXfgAA="
+                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoMAAwAA4BaJZQCw7EPAahS4AAA/vJwK7mAI2iNYPFRAHRfhYWY8FKQJp7pz+S8RYCmwK73tSF8ExRyQAA="
               }
             ],
             "source": [
@@ -2988,17 +3151,19 @@
                 "src": "/img/leather-goods/womens-wallets-floral-print-wallet-01-540",
                 "srcSmall": "/img/leather-goods/womens-wallets-floral-print-wallet-01-320",
                 "srcLarge": "/img/leather-goods/womens-wallets-floral-print-wallet-01-800",
+                "srcXL": "/img/leather-goods/womens-wallets-floral-print-wallet-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoMAAwAA4BaJZQCw7EMkHaqYAD+89BR/MvRY1FN2UlX3cNs8cfTAjZaYFct+P/EbPC+equot7GZQAQTUoMkbyBKkAA="
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoMAAwAA4BaJZQCw7EN9lkWUwAA/vPQUfzL0NBQ/wTgw2PdxoN8aQ0PjSWVRkph6qDnYW32pq+aU46SK2mrlIW9YwAAAA=="
               },
               {
                 "src": "/img/leather-goods/womens-wallets-floral-print-wallet-02-540",
                 "srcSmall": "/img/leather-goods/womens-wallets-floral-print-wallet-02-320",
                 "srcLarge": "/img/leather-goods/womens-wallets-floral-print-wallet-02-800",
+                "srcXL": "/img/leather-goods/womens-wallets-floral-print-wallet-02-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMAAwAA4BaJQBOgCGvKuWgAAD+9SMLtNIJXPqKK4h4d1h76nKRFeUUoJWuIcrfKVaqiuYtz6AfsOaECxmfuDDwKAFDqYaODAAAAA=="
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoMAAwAA4BaJQBOgCGRGWrYAP71Iyb6FgSYlHSA9lLM7YRtGXCVUbmAP88kee95/h/aT8Kqn41WQF6hYzP3Bh4FACh0kXEQAAA="
               }
             ],
             "source": [
@@ -3015,17 +3180,19 @@
                 "src": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-01-540",
                 "srcSmall": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-01-320",
                 "srcLarge": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-01-800",
+                "srcXL": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoMAAwAA4BaJZwAAudV87/AAP7wj5sIpiNYCOlrR5+IgOvpVipI/g7nwU6/0SvWZ3BsPVUCONDNY4AA"
+                "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoMAAwAA4BaJZwAAudV87/AAP7wj5sIpiNYV+2xyLbF6h19KsVJHbxhowU6/z4vJUs8mC6LctvxQKAA"
               },
               {
                 "src": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-02-540",
                 "srcSmall": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-02-320",
                 "srcLarge": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-02-800",
+                "srcXL": "/img/leather-goods/womens-wallets-purple-croc-clutch-wallet-02-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJZwAAusomlyfQAAA/sqekxZL0IkAdxVVzK0p+/HvZjD5hH9OlIbn6qn4+iUCxb9fQSPTriGaBRQAAAA="
+                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoMAAwAA4BaJZwAAuRCjwNAAP7KgeG+cKZ3xibVrE6nVLLXyVnYrnm5w6AZ5J61ve6t3NVP8IU5QfRNsPw+UKFAAAA="
               }
             ],
             "source": [
@@ -3042,17 +3209,19 @@
                 "src": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-01-540",
                 "srcSmall": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-01-320",
                 "srcLarge": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-01-800",
+                "srcXL": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMAAwAA4BaJYgCdAEO/Juw4QAA/vI+Lz8zxFBKdbK7QvenJgrW66bWKRcNHtv/tQO9JYwqZ3oq05HJnf14UspgAAA="
+                "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMAAwAA4BaJYgCdAEO/J+dVAAA/vBNUJEiW0ytmuJXSjr05OotHjsaR4NLD8fz6PJREbZn98B5nftXevqQ6wAA"
               },
               {
                 "src": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-02-540",
                 "srcSmall": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-02-320",
                 "srcLarge": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-02-800",
+                "srcXL": "/img/leather-goods/womens-wallets-red-croc-clutch-wallet-02-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoMAAwAA4BaJaACdAEO/IshXjaAAP7KnoFpw0rQhS/T3SaBTxO4Rh3tFuwtyql6Pz4hpt/NFLRAzQoiNIxS+be79C8HMsgA"
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAAwAA4BaJaACdAEO+OIyoZQA/sqegWnDStCFL9Q4TJIJh2kPg+NZzpQn6MtI+ySIpwvLJ3pcjimNV8VVM82936F4OZZAAAA="
               }
             ],
             "source": [
@@ -3075,9 +3244,10 @@
                 "src": "/img/leather-goods/jackets-leather-jacket-01-540",
                 "srcSmall": "/img/leather-goods/jackets-leather-jacket-01-320",
                 "srcLarge": "/img/leather-goods/jackets-leather-jacket-01-800",
+                "srcXL": "/img/leather-goods/jackets-leather-jacket-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoMAAwAA4BaJaQAD4xxeiHRdvlQAP7wr51t5gec8CNHUf5uPBGBF5N7rbnAIByKG80+77csrPseCDnZvv2AlmC6lX8mFSeDn/SMYld1lMOzWYUCAAA="
+                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoMAAwAA4BaJaQAD42ReiHRbKagAP7wr8Lm8wPRfcnrtN518a3pm2G3oPQoTVKTNHmruPfhUo8WUTs5jNx31MC9ZTIWVvczrm6ouT30VIzthLIQAAA="
               }
             ],
             "source": [
@@ -3093,9 +3263,10 @@
                 "src": "/img/leather-goods/jackets-sport-jacket-01-540",
                 "srcSmall": "/img/leather-goods/jackets-sport-jacket-01-320",
                 "srcLarge": "/img/leather-goods/jackets-sport-jacket-01-800",
+                "srcXL": "/img/leather-goods/jackets-sport-jacket-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMAAwAA4BaJZwAAsf+++1J6AD+9kazHK4JNpwrZowliyWkG/wlIT/JKqMSbvXLavH7baGgmOQEWjsiQSpAVlmt7vVIQAAA"
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMAAwAA4BaJZwAAl22gUK4AAD+9kazHK4JNpwrZowljUvHDZiQ/B31JQB/DbwR3nldkiOOY5ApNvPOX5snkuHF+dRuhAAA"
               }
             ],
             "source": [
@@ -3113,9 +3284,11 @@
     "cover": {
       "src": "/img/corporate-gifting/corporate-gifting-cover-540",
       "srcSmall": "/img/corporate-gifting/corporate-gifting-cover-320",
+      "srcLarge": "/img/corporate-gifting/corporate-gifting-cover-800",
+      "srcXL": "/img/corporate-gifting/corporate-gifting-cover-1200",
       "width": 540,
       "height": 540,
-      "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoMAAwAA4BaJbACdAERH0RyrqH8AAD+4o2SX5aLpbNt12eQjJftDXaMrPkIhoqhkD0qNkkvt/79J//bFQw3bjqGNZQFK7a5lqPZ4gWjMJidowpx05Wi7NGm0ggAAA=="
+      "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoMAAwAA4BaJbACdAEQUKaSTHUAAP7ijZJflouls23XZw99fbY2I2jKz5CIaKoZA9KiP51Hw3vTSwp4ZI+SSOy3lQZ9q+v2uZaj2czuyqa+7RhTjpyuCDe9Kn6gAA=="
     },
     "groups": [
       {
@@ -3148,9 +3321,10 @@
                 "src": "/img/corporate-gifting/gifting-cm-knitted-01-540",
                 "srcSmall": "/img/corporate-gifting/gifting-cm-knitted-01-320",
                 "srcLarge": "/img/corporate-gifting/gifting-cm-knitted-01-800",
+                "srcXL": "/img/corporate-gifting/gifting-cm-knitted-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoMAAwAA4BaJQBOgCINDUB4ESwA/vKM2veB97DZR0AN+v9QF6ZNbPBBI8lFxeTxC4on3o2aN+AVN/174KSbfXfG+lMiteC7w7RKPBG61ylqw+su7aAAAA=="
+                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoMAAwAA4BaJQBOgCFR6TZoAAD+8oza94H3sNlHqwr+/i6FbEgAk8cjbn2n+ABcaZ+Pp8QXJMsIETi/aMqPiaR0OEmaBY0OycjGZeELiyMc+ssqAAA="
               }
             ],
             "source": [
@@ -3166,9 +3340,10 @@
                 "src": "/img/corporate-gifting/gifting-cm-woven-01-540",
                 "srcSmall": "/img/corporate-gifting/gifting-cm-woven-01-320",
                 "srcLarge": "/img/corporate-gifting/gifting-cm-woven-01-800",
+                "srcXL": "/img/corporate-gifting/gifting-cm-woven-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMAAwAA4BaJZQCw7YuvbZTNA3QAP73D0/uqPNIGtOBfIYlUMZUpY8W5hAW6WNkbZgWdQGRL10xTSHveyr56C/7iTBSU6aeeabRXd8fIy/pQ4AA"
+                "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoMAAwAA4BaJZQCw7YtpbZXkr47AAD+9w9P7qjzJhrPDHyGJVDEdycIeWnzTu9tu9YH/eckzMJq3GXeB491QrRPuB8BptSFaN1JN1lUkL7KgAAA"
               }
             ],
             "source": [
@@ -3190,9 +3365,10 @@
                 "src": "/img/corporate-gifting/promotional-promotional-belt-01-540",
                 "srcSmall": "/img/corporate-gifting/promotional-promotional-belt-01-320",
                 "srcLarge": "/img/corporate-gifting/promotional-promotional-belt-01-800",
+                "srcXL": "/img/corporate-gifting/promotional-promotional-belt-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoMAAwAA4BaJZQAD4bMjfmnZN80AAD+9xFc5hTJIyNwkv1cO1x3s2y/mBynhc3G1wt7vchI+w3PlMVjj4faITI9t1G771vtc43F8dYfGaQYSvBEAAA="
+                "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoMAAwAA4BaJZwAD4lsjemK44gAAP73EVzmFMkn83CyHY7AJ3eyPA+YHiCMDcbjDdu9yEo45ek2L8ONOP8FXKNGEGzIs/3XXRThgEwr6FCRhoaAAAA="
               }
             ],
             "source": [
@@ -3208,9 +3384,10 @@
                 "src": "/img/corporate-gifting/promotional-promotional-cardholder-01-540",
                 "srcSmall": "/img/corporate-gifting/promotional-promotional-cardholder-01-320",
                 "srcLarge": "/img/corporate-gifting/promotional-promotional-cardholder-01-800",
+                "srcXL": "/img/corporate-gifting/promotional-promotional-cardholder-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoMAAwAA4BaJZwAD4TtamksG9QAAP72EfL7xtA9i7ERmQ9Mm3Hn+i2whXTv7Ew16pskIDKOdCblNRo1UzCGhySE4fiuZAAA"
+                "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoMAAwAA4BaJZwAD4QtamktdxagAP72EfL7xtA9bsh44dy9Zkrg2Lvvl3kr3L+qbJCAyjmvWfKAdHt5N2u6sgVlzIAAAA=="
               }
             ],
             "source": [
@@ -3226,9 +3403,10 @@
                 "src": "/img/corporate-gifting/promotional-promotional-folder-01-540",
                 "srcSmall": "/img/corporate-gifting/promotional-promotional-folder-01-320",
                 "srcLarge": "/img/corporate-gifting/promotional-promotional-folder-01-800",
+                "srcXL": "/img/corporate-gifting/promotional-promotional-folder-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoMAAwAA4BaJZQCdAYs3kyAbhsMAAD+8nIuPz1ONX2Uzm7iwjQNIiVprcGk66zfez5KmfiRX7Rq3TC+QveNrLSiBHswosxcgAA="
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMAAwAA4BaJZQCw7YqXkpHyW2YAP7yhfne2O83/dJ9336YbYimzuW+eWO4kzd/kRQFe4VSdmYntVi2ArAdwh8Bac85AdsIAAA="
               }
             ],
             "source": [
@@ -3244,9 +3422,10 @@
                 "src": "/img/corporate-gifting/promotional-promotional-keychain-01-540",
                 "srcSmall": "/img/corporate-gifting/promotional-promotional-keychain-01-320",
                 "srcLarge": "/img/corporate-gifting/promotional-promotional-keychain-01-800",
+                "srcXL": "/img/corporate-gifting/promotional-promotional-keychain-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoMAAwAA4BaJYwCw7D0TJ8PZkAA/vCPHBRUe/cuOQxeKtiClLxdOQocgYq3QQOBIKsp8d9xQBG4fABhAAA="
+                "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoMAAwAA4BaJYwCw7D0ZG5GfxUAAP7wjxwUVHv3LjkMXirYgpS8XTkKHJDZeUUAQHwuNDN3EQA3HgABQAAAAA=="
               }
             ],
             "source": [
@@ -3262,9 +3441,10 @@
                 "src": "/img/corporate-gifting/promotional-promotional-wallet-01-540",
                 "srcSmall": "/img/corporate-gifting/promotional-promotional-wallet-01-320",
                 "srcLarge": "/img/corporate-gifting/promotional-promotional-wallet-01-800",
+                "srcXL": "/img/corporate-gifting/promotional-promotional-wallet-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoMAAwAA4BaJaQAD4owXRV2lPgA/rgOV5FV5x4Kfr08S2vVgztiI+3IIW6ITnyjLEt7z+hUDWSWcLbw765GM1ecm5DW0ZcZraAAAA=="
+                "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoMAAwAA4BaJaQAD43wdJmygl7+AAD+uA5COHS0isTPsl3s5m5n2QV4rzgjpPRHKZDGMN+GNOSt1cAEOgVOrBgXnlISHlpAgAA="
               }
             ],
             "source": [
@@ -3280,9 +3460,10 @@
                 "src": "/img/corporate-gifting/promotional-promotional-watch-case-01-540",
                 "srcSmall": "/img/corporate-gifting/promotional-promotional-watch-case-01-320",
                 "srcLarge": "/img/corporate-gifting/promotional-promotional-watch-case-01-800",
+                "srcXL": "/img/corporate-gifting/promotional-promotional-watch-case-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJZQCw7DG5yAkxoAA/vcJ7+ON7T354Fv9jr9wLSs0jOVG2QOPOAQUMDfO9VpexVeLFHqK/vCNuoXsvGFUPSX3cAhniBAA"
+                "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMAAwAA4BaJZQCw7DGV9qlEYAA/vcPT/Uuoc8wKkt3LOkBJhSr2taob5F4R6fhwncrqBCaohLvs+hkRLBAviB3XXqdj8KLxs8QIAAA"
               }
             ],
             "source": [
@@ -3301,9 +3482,10 @@
       "src": "/img/trims-labels/trims-labels-cover-540",
       "srcSmall": "/img/trims-labels/trims-labels-cover-320",
       "srcLarge": "/img/trims-labels/trims-labels-cover-800",
+      "srcXL": "/img/trims-labels/trims-labels-cover-1200",
       "width": 540,
       "height": 540,
-      "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoMAAwAA4BaJQBOgMWM4PYVUkZgAP7oorXWF7XDUfSk9Bun7nW1eMc6H97YcRntpVmYjXrnK/X21yvgI8VXeG365Mx5K+1ZXWC84c3n4Ta01eZGt6JvEQAA"
+      "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoMAAwAA4BaJQBOgMVz4Io992YAAP7oorXWF6+0epYeJJfnV/w3C92JyHCk9FT35tNhcNEMf+v0Xk49Pdm7swtf4fee1s8bh/z1pzbZ/J+LyTD4S/h7AAAA"
     },
     "groups": [
       {
@@ -3319,9 +3501,10 @@
                 "src": "/img/trims-labels/buttons-01-540",
                 "srcSmall": "/img/trims-labels/buttons-01-320",
                 "srcLarge": "/img/trims-labels/buttons-01-800",
+                "srcXL": "/img/trims-labels/buttons-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoMAAwAA4BaJZwAD46tZ4Yx9WyAAP73EWLM6eTRrPfDceiB63jp7AK2962k4R/i00Ks/u8Fz7dQcfTjekkIzrtZLYdAgAAA"
+                "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMAAwAA4BaJZwAD46tJk/V5AD+9xFRkDxm3Di3ohP5H+W15JSYjhC5Q2QB/VB3ye4HqJnC8XFpQgZuukgqEAzeyLaUIAAA"
               }
             ],
             "source": [
@@ -3337,9 +3520,10 @@
                 "src": "/img/trims-labels/jacron-label-01-540",
                 "srcSmall": "/img/trims-labels/jacron-label-01-320",
                 "srcLarge": "/img/trims-labels/jacron-label-01-800",
+                "srcXL": "/img/trims-labels/jacron-label-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoMAAwAA4BaJZACdAEPhsWtvAAA/vPO6I/3ArYEWsB1vqcc43rwZZtali2ggWoSOtrLXzJTAAA="
+                "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoMAAwAA4BaJZACdAEPhsWsUAAA/vPO6I/3ArYEWsCqnzy5HHy9Y+8uIouisx4+CY2z5rcJgAA="
               }
             ],
             "source": [
@@ -3373,9 +3557,10 @@
                 "src": "/img/trims-labels/leather-trims-01-540",
                 "srcSmall": "/img/trims-labels/leather-trims-01-320",
                 "srcLarge": "/img/trims-labels/leather-trims-01-800",
+                "srcXL": "/img/trims-labels/leather-trims-01-1200",
                 "width": 540,
                 "height": 540,
-                "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoMAAwAA4BaJQBOgMWM4PYVUkZgAP7oorXWF7XDUfSk9Bun7nW1eMc6H97YcRntpVmYjXrnK/X21yvgI8VXeG365Mx5K+1ZXWC84c3n4Ta01eZGt6JvEQAA"
+                "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoMAAwAA4BaJQBOgMVz4Io992YAAP7oorXWF6+0epYeJJfnV/w3C92JyHCk9FT35tNhcNEMf+v0Xk49Pdm7swtf4fee1s8bh/z1pzbZ/J+LyTD4S/h7AAAA"
               }
             ],
             "source": [
@@ -3393,9 +3578,11 @@
     "cover": {
       "src": "/img/ceramics/ceramics-cover-540",
       "srcSmall": "/img/ceramics/ceramics-cover-320",
+      "srcLarge": "/img/ceramics/ceramics-cover-800",
+      "srcXL": "/img/ceramics/ceramics-cover-1200",
       "width": 540,
       "height": 540,
-      "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoMAAwAA4BaJYwCdAdasnP+HrBW1gD+6K1Jcuw4R0qTjFrDw3foNURToyZVhqtumTm3nMjyrJFSV+34UE41okpF7TMWWe4x0QCy2L5kCKsyvCsjwAA="
+      "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMAAwAA4BaJYwCdIExGEvjhodgAP7orSyuz9da4BG4a9z7FbgTt081vArMteUWpQ4PzTg6Vm8hjjK51y6ZVSWiaR/I2DWA5eoTxoiWAzgIgRgA"
     },
     "groups": []
   },

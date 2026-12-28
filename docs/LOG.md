@@ -70,3 +70,7 @@ goza → Giza, pollycotton → Polycotton, strips/stipes → Stripes, casual sic
 ## SEO copy (draft, 2026-12-27)
 
 Longer category text, one line per product range and the common questions on the contact page live in `lib/copy.ts`. They use only general product facts and what the client confirmed (manufacture, export and trade; buyers around the world; enquiries by form). Replace with confirmed details (materials, sizes, minimum order, packing) when the client supplies them.
+
+## Sharpened photos (2026-12-28)
+
+108 client photos had little real detail (often 240 to 540 px of detail stretched larger). No sharper originals exist, so each was enlarged with Real-ESRGAN (x4plus), then colour-matched to the original and given back the original #f4f2ee backdrop. Results live in the project folder at `hd/<same path>.jpg`; `scripts/build-images.mjs` uses them when present. Two results were rejected and keep the original: the Paints cover and CM Furnishing (texture came out wrong). Still worth replacing with better photos: Micro Modal fabric (original is very low quality), the white Cotton shirt (cuff cut off in the original) and the braided stretch belts (buckles cut off). Tools: `/mnt/project-files/website/tools/` (project files).
