@@ -67,7 +67,28 @@ export const categories = [
     cover: "refined/trims-labels/trims-labels/Leather Trims__1.jpg",
     groups: [{ slug: "trims-labels", name: "Trims & labels", dir: "refined/trims-labels/trims-labels" }],
   },
-  { slug: "ceramics", name: "Ceramics", cover: "home page/ceramics.jpg", groups: [] },
+  {
+    slug: "ceramics",
+    name: "Ceramics",
+    cover: "refined/ceramics/designer-table-top-basins/Milano 07__1.jpg",
+    // Bathroom ceramics from the supplier catalogue the client sent (logo removed, by the client's choice); see docs/LOG.md.
+    groups: [
+      { slug: "one-piece-closets", name: "One-piece toilets", dir: "refined/ceramics/one-piece-closets" },
+      { slug: "wall-hung-closets", name: "Wall-hung toilets", dir: "refined/ceramics/wall-hung-closets" },
+      { slug: "water-closets", name: "Floor-mounted toilets", dir: "refined/ceramics/water-closets" },
+      { slug: "urinals-pans", name: "Urinals & pans", dir: "refined/ceramics/urinals-pans" },
+      { slug: "designer-closets", name: "Designer toilets", dir: "refined/ceramics/designer-closets" },
+      { slug: "table-top-basins", name: "Table-top basins", dir: "refined/ceramics/table-top-basins" },
+      { slug: "counter-basins", name: "Counter basins", dir: "refined/ceramics/counter-basins" },
+      { slug: "one-piece-basins", name: "One-piece basins", dir: "refined/ceramics/one-piece-basins" },
+      { slug: "pedestal-basins", name: "Pedestal basins", dir: "refined/ceramics/pedestal-basins" },
+      { slug: "wall-hung-basins", name: "Wall-hung basins", dir: "refined/ceramics/wall-hung-basins" },
+      { slug: "salon-basins", name: "Salon wash basins", dir: "refined/ceramics/salon-basins" },
+      { slug: "designer-table-top-basins", name: "Designer table-top basins", dir: "refined/ceramics/designer-table-top-basins" },
+      { slug: "designer-one-piece-basins", name: "Designer one-piece basins", dir: "refined/ceramics/designer-one-piece-basins" },
+      { slug: "designer-pedestal-basins", name: "Designer pedestal basins", dir: "refined/ceramics/designer-pedestal-basins" },
+    ],
+  },
   { slug: "paints", name: "Paints", cover: "home page/paints.jpg", groups: [] },
 ];
 

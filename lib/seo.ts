@@ -38,6 +38,20 @@ const suffix: Record<string, (n: string) => string> = {
   wallets: (n) => (/wallet/i.test(n) ? `Men's ${n}` : n),
   jackets: (n) => n,
   "trims-labels": (n) => (/label|trim/i.test(n) ? n : `Garment ${n}`),
+  "one-piece-closets": (n) => `${n} One-Piece Toilet`,
+  "wall-hung-closets": (n) => `${n} Wall-Hung Toilet`,
+  "water-closets": (n) => (/pan|w\.c|e\.w\.c/i.test(n) ? n.replace("E.W.C.", "EWC") + (/(pan|toilet)$/i.test(n) ? "" : " Toilet") : `${n} Floor-Mounted Toilet`),
+  "urinals-pans": (n) => (/urin|pan/i.test(n) ? n.replace(/Urin$/, "Urinal") : `${n} Urinal`),
+  "designer-closets": (n) => `${n} Designer Toilet`,
+  "table-top-basins": (n) => `${n} Table-Top Wash Basin`,
+  "counter-basins": (n) => `${n} Counter Wash Basin`,
+  "one-piece-basins": (n) => `${n} One-Piece Wash Basin`,
+  "pedestal-basins": (n) => `${n} Pedestal Wash Basin`,
+  "wall-hung-basins": (n) => (/half/i.test(n) ? `${n} Pedestal Wash Basin` : /corner/i.test(n) ? `${n} Wash Basin` : `${n} Wall-Hung Wash Basin`),
+  "salon-basins": (n) => `${n} Hair Wash Basin`,
+  "designer-table-top-basins": (n) => `${n} Designer Table-Top Basin`,
+  "designer-one-piece-basins": (n) => `${n} Designer One-Piece Basin`,
+  "designer-pedestal-basins": (n) => (/set/i.test(n) ? `${n.replace(/^Set /, "")} Designer Pedestal Basin Set`.replace(/ Set (Wooden|Rustic|Double Colour) Designer Pedestal Basin Set/, " $1 Designer Pedestal Basin Set") : `${n} Designer Pedestal Basin`),
 };
 export const productLabel = (g: Group, p: Product) => (suffix[g.slug] ?? ((n: string) => n))(p.name).replace("Leather Leather", "Leather");
 
@@ -74,9 +88,9 @@ export const categorySeo: Record<string, { title: string; description: string; n
     noun: "garment trims and labels",
   },
   ceramics: {
-    title: "Ceramics Supplier and Exporter",
-    description: "Ceramic products from BTH Global, supplied and exported to your requirements. Send an enquiry with what you need.",
-    noun: "ceramics",
+    title: "Sanitaryware Supplier: Toilets & Wash Basins",
+    description: "Ceramic sanitaryware from BTH Global: one-piece and wall-hung toilets, table-top, pedestal and wall-hung wash basins, urinals and designer basins.",
+    noun: "ceramic sanitaryware",
   },
   paints: {
     title: "Paints Supplier and Exporter",

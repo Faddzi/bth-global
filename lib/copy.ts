@@ -54,8 +54,9 @@ export const categoryAbout: Record<string, { heading: string; body: string[] }> 
   ceramics: {
     heading: "Ceramics from BTH Global",
     body: [
-      "BTH Global supplies ceramic products to buyers around the world, to the requirements you send.",
-      "Tell us what you are looking for, such as cups, bowls, plates, vases or tiles, with the sizes, colours, finish and quantity, and attach reference photos if you have them. We will come back to you with details and pricing.",
+      "BTH Global supplies ceramic sanitaryware to buyers around the world: toilets, wash basins, pedestal basins, urinals and pans, and designer basins and toilets in printed colours and patterns.",
+      "Glazed ceramic is hard, non-porous and easy to clean, which is why it is the standard material for bathroom fittings.",
+      "Tell us the models you want, the quantity and where the order is going, and attach reference photos if you have them. We will come back to you with details and pricing.",
     ],
   },
   paints: {
@@ -90,6 +91,20 @@ export const groupAbout: Record<string, string> = {
   gifting: "Corporate gifting products for clients, staff and events.",
   promotional: "Promotional products companies give to clients, staff and event guests.",
   "trims-labels": "Buttons, jacron labels, jeans labels and leather trims for garments and accessories.",
+  "one-piece-closets": "One-piece toilets, with the cistern and bowl made as a single piece, in square, round and angular shapes.",
+  "wall-hung-closets": "Wall-hung toilets fixed to the wall with a concealed cistern, which leaves the floor clear for cleaning.",
+  "water-closets": "Floor-mounted western and Anglo-Indian toilets, with P-trap and S-trap outlets.",
+  "urinals-pans": "Wall-mounted urinals and squatting pans, including Orissa and C.T. pans.",
+  "designer-closets": "One-piece and wall-hung toilets with printed marble, wood and colour finishes.",
+  "table-top-basins": "Table-top wash basins that sit on a counter, in round, oval, square and rectangular shapes.",
+  "counter-basins": "Basins set into or under a counter top.",
+  "one-piece-basins": "Free-standing one-piece basins, where the basin and stand are one piece.",
+  "pedestal-basins": "Wash basins on a full pedestal, which also hides the pipes.",
+  "wall-hung-basins": "Wall-hung, corner and half-pedestal wash basins for smaller bathrooms.",
+  "salon-basins": "Hair wash basins for salons.",
+  "designer-table-top-basins": "Table-top basins in printed wood, marble, stone and colour finishes, plus matt colours.",
+  "designer-one-piece-basins": "Free-standing one-piece basins in printed and coloured finishes.",
+  "designer-pedestal-basins": "Pedestal basins in floral prints, wood finishes and two-tone colours.",
 };
 
 // Answers use only what BTH Global has confirmed and what the enquiry form does.

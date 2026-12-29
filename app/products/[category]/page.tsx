@@ -55,9 +55,9 @@ const intro: Record<string, { title: string; description: string; lead: string }
     lead: "Buttons, jacron and jeans labels and leather trims.",
   },
   ceramics: {
-    title: "Ceramics",
-    description: "Ceramic products from BTH Global, made to your requirements. Send an enquiry.",
-    lead: "We supply ceramic products to your requirements. Tell us what you are looking for.",
+    title: "Ceramic sanitaryware",
+    description: "Toilets, wash basins, pedestal basins, urinals and designer basins in ceramic from BTH Global.",
+    lead: "Ceramic sanitaryware: one-piece, wall-hung and floor-mounted toilets, table-top, counter, pedestal and wall-hung wash basins, urinals, and designer pieces in colours and patterns.",
   },
   paints: {
     title: "Paints",

@@ -74,3 +74,10 @@ Longer category text, one line per product range and the common questions on the
 ## Sharpened photos (2026-12-28)
 
 108 client photos had little real detail (often 240 to 540 px of detail stretched larger). No sharper originals exist, so each was enlarged with Real-ESRGAN (x4plus), then colour-matched to the original and given back the original #f4f2ee backdrop. Results live in the project folder at `hd/<same path>.jpg`; `scripts/build-images.mjs` uses them when present. Two results were rejected and keep the original: the Paints cover and CM Furnishing (texture came out wrong). Still worth replacing with better photos: Micro Modal fabric (original is very low quality), the white Cotton shirt (cuff cut off in the original) and the braided stretch belts (buckles cut off). Tools: `/mnt/project-files/website/tools/` (project files).
+
+## 2026-12-30 Ceramics range
+
+- Source: the supplier's bath-ware catalogue the client sent as the Ceramics content. 367 product photos in 14 ranges.
+- By the client's choice, the maker's logo was removed from the photos and the maker is not named on the site.
+- Backgrounds replaced with the site backdrop. Plastic seat covers left out. No item codes or sizes shown.
+- Ceramics page and range copy (lib/copy.ts) is draft and general only.
