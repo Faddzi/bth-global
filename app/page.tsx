@@ -100,7 +100,7 @@ export default function Home() {
       <section aria-labelledby="craft-h" className="bg-ink text-white">
         <div className="mx-auto grid max-w-[1440px] md:grid-cols-2">
           <div className="relative min-h-[420px] md:min-h-[720px]">
-            <Shot name="craft" alt="A craftsman at work in a leather workshop" sizes="(min-width: 768px) 50vw, 100vw" pos="center 30%" fill />
+            <Shot name="craft" alt="Setting a brass buckle on a leather belt with a hand press" sizes="(min-width: 768px) 50vw, 100vw" pos="center 60%" fill />
           </div>
           <div className="flex flex-col justify-center px-6 py-16 md:px-16 lg:px-24">
             <h2 id="craft-h" className="font-display text-4xl font-semibold leading-[1.05] md:text-6xl">

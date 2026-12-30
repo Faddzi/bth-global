@@ -10,7 +10,7 @@ All from Pexels. Pexels licence: free for commercial use, no attribution require
 | About page images | `public/media/about-fabric-rolls-*`, `about-leather-rolls-*`, `about-fabric-workshop-*` | Pexels photos 9824794, 4452516, 4614202 (https://www.pexels.com/photo/<id>/) |
 | Ceramics page (replaceable) | `public/media/ceramics-shelves-*`, `ceramics-bowls-*` | Pexels photos 6611418, 29312155 |
 | Paints page (replaceable) | `public/media/paints-buckets-*`, `paints-cans-*` | Pexels photos 1887946, 5641409 |
-| Home page product tiles and bands (2026-12-30), `public/media/home-*` | apparel 8346218, fabrics 18359545, belts 6654751, bags 8502482, corporate gifting 5872362, trims 6275959, ceramics 5860599, paints 39414266, craft 33495913, threads 1212179 | Pexels photos (https://www.pexels.com/photo/<id>/) |
+| Home page product tiles and bands (2026-12-30), `public/media/home-*` | apparel 8346218, fabrics 18359545, belts 6654751, bags 8502482, corporate gifting 5872362, trims 6275959, ceramics 5860599, paints 39414266, craft 6654762, threads 1212179 | Pexels photos (https://www.pexels.com/photo/<id>/) |
 | Home "About" image (no longer on the home page) | `public/media/about-textile-rolls-*` | https://www.pexels.com/photo/rolled-textile-lot-in-shallow-photo-236748/ |
 
 Downloaded but not used yet: `D:\bth global\stock` (weaving clips, photos) and `D:\bth global\stock\montage` (48 candidate clips).
