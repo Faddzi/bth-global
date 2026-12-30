@@ -4,9 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import Draft from "@/components/Draft";
 import EnquiryBand from "@/components/EnquiryBand";
 import HeroVideo from "@/components/HeroVideo";
-import Picture from "@/components/Picture";
-import Swatch from "@/components/Swatch";
-import { catalog, findProduct, getCategory, withBase } from "@/lib/catalog";
+import { getCategory, withBase } from "@/lib/catalog";
 
 export const metadata: Metadata = pageMeta({
   title: "BTH Global | Apparel, Fabric & Leather Goods Manufacturer",
@@ -16,20 +14,37 @@ export const metadata: Metadata = pageMeta({
   path: "/",
 });
 
-const featured = [
-  ["apparel", "t-shirts-oversized"],
-  ["apparel", "shirts-linen"],
-  ["apparel", "t-shirts-henley"],
-  ["apparel", "socks-performance-socks"],
-  ["apparel", "gym-wear-gym-t-shirt"],
-  ["apparel", "loungewear-lounge-t-shirt"],
-  ["apparel", "shirts-stripes"],
-  ["apparel", "mens-innerwear-cotton-boxers"],
+const tiles = [
+  { slug: "apparel", alt: "A stack of folded cotton T-shirts", span: "col-span-2 md:col-span-7", aspect: "aspect-[4/3] md:aspect-auto md:h-[560px]", sizes: "(min-width: 768px) 58vw, 100vw", pos: "center 60%" },
+  { slug: "fabrics", alt: "Rolled fabrics in many colours", span: "md:col-span-5", aspect: "aspect-[3/4] md:aspect-auto md:h-[560px]", sizes: "(min-width: 768px) 42vw, 50vw", pos: "center" },
+  { slug: "belts", alt: "Hands fastening a brass belt buckle", span: "md:col-span-4", aspect: "aspect-[3/4] md:aspect-auto md:h-[520px]", sizes: "(min-width: 768px) 33vw, 50vw", pos: "center 45%" },
+  { slug: "leather-goods", alt: "A tan leather bag on a dark backdrop", span: "md:col-span-4", aspect: "aspect-[3/4] md:aspect-auto md:h-[520px]", sizes: "(min-width: 768px) 33vw, 50vw", pos: "center 70%" },
+  { slug: "corporate-gifting", alt: "Black gift boxes tied with white ribbon", span: "md:col-span-4", aspect: "aspect-[3/4] md:aspect-auto md:h-[520px]", sizes: "(min-width: 768px) 33vw, 50vw", pos: "center" },
+  { slug: "trims-labels", alt: "A leather patch label stitched onto denim", span: "md:col-span-5", aspect: "aspect-[3/4] md:aspect-auto md:h-[560px]", sizes: "(min-width: 768px) 42vw, 50vw", pos: "60% center" },
+  { slug: "ceramics", alt: "A ceramic basin in a green tiled bathroom", span: "md:col-span-7", aspect: "aspect-[3/4] md:aspect-auto md:h-[560px]", sizes: "(min-width: 768px) 58vw, 50vw", pos: "center 72%" },
+  { slug: "paints", alt: "Open tins of brightly coloured paint", span: "col-span-2 md:col-span-12", aspect: "aspect-[4/3] md:aspect-auto md:h-[480px]", sizes: "100vw", pos: "center" },
 ] as const;
 
+function Shot({ name, alt, sizes, pos, fill }: { name: string; alt: string; sizes: string; pos: string; fill?: boolean }) {
+  const set = (ext: string) => [640, 1100, 1600, 2200].map((w) => `${withBase(`/media/home-${name}-${w}.${ext}`)} ${w}w`).join(", ");
+  return (
+    <picture>
+      <source type="image/avif" srcSet={set("avif")} sizes={sizes} />
+      <source type="image/webp" srcSet={set("webp")} sizes={sizes} />
+      <img
+        src={withBase(`/media/home-${name}-1100.webp`)}
+        alt={alt}
+        loading="lazy"
+        decoding="async"
+        style={{ objectPosition: pos }}
+        className={`absolute inset-0 h-full w-full object-cover ${fill ? "" : "transition-transform duration-700 ease-out group-hover:scale-[1.05]"}`}
+      />
+    </picture>
+  );
+}
+
+
 export default function Home() {
-  const knitted = getCategory("fabrics")!.groups.find((g) => g.slug === "knitted")!;
-  const picks = featured.map(([c, s]) => findProduct(c, s)).filter((x) => x !== undefined);
 
   return (
     <>
@@ -52,23 +67,28 @@ export default function Home() {
 
       {/* Categories */}
       <section aria-labelledby="cat-h" className="mx-auto max-w-[1440px] px-4 py-16 md:px-8 md:py-24">
-        <h2 id="cat-h" className="font-display text-4xl font-semibold md:text-5xl">
+        <h2 id="cat-h" className="font-display text-4xl font-semibold md:text-6xl">
           Our products
         </h2>
-        <ul className="mt-8 grid grid-cols-2 gap-x-4 gap-y-8 md:mt-12 md:gap-x-6 lg:grid-cols-4 lg:gap-y-12">
-          {catalog.map((c) => {
+        <ul className="mt-8 grid grid-cols-2 gap-3 md:mt-12 md:grid-cols-12 md:gap-5">
+          {tiles.map((t) => {
+            const c = getCategory(t.slug)!;
             return (
-              <li key={c.slug}>
-                <Link href={`/products/${c.slug}/`} className="group block">
-                  <div className="aspect-square overflow-hidden bg-white">
-                    <Picture
-                      img={c.cover}
-                      alt={`${c.name} by BTH Global`}
-                      sizes="(min-width: 1024px) 25vw, 50vw"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-                    />
+              <li key={t.slug} className={t.span}>
+                <Link href={`/products/${c.slug}/`} className="group relative block h-full overflow-hidden bg-ink">
+                  <div className={`relative ${t.aspect}`}>
+                    <Shot name={t.slug} alt={t.alt} sizes={t.sizes} pos={t.pos} />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[rgba(14,18,20,0.82)] via-[rgba(14,18,20,0.12)] to-transparent" aria-hidden="true" />
+                    <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 md:p-7">
+                      <h3 className="font-display text-[1.6rem] font-semibold leading-[1.05] text-white md:text-[2.5rem]">{c.name}</h3>
+                      <span
+                        aria-hidden="true"
+                        className="mb-1 hidden h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/60 text-xl text-white transition-colors duration-300 group-hover:bg-white group-hover:text-ink md:flex"
+                      >
+                        &rarr;
+                      </span>
+                    </div>
                   </div>
-                  <h3 className="mt-3 font-display text-2xl font-semibold leading-tight group-hover:text-teal-deep md:text-[1.75rem]">{c.name}</h3>
                 </Link>
               </li>
             );
@@ -76,105 +96,35 @@ export default function Home() {
         </ul>
       </section>
 
-      {/* Featured */}
-      <section aria-labelledby="feat-h" className="border-t border-line bg-sand/60 py-16 md:py-24">
-        <div className="mx-auto flex max-w-[1440px] items-end justify-between gap-4 px-4 md:px-8">
-          <h2 id="feat-h" className="font-display text-4xl font-semibold md:text-5xl">
-            Featured apparel
-          </h2>
-          <Link href="/products/apparel/" className="shrink-0 pb-1 text-[15px] font-medium text-teal-deep underline-offset-4 hover:underline">
-            All apparel
-          </Link>
-        </div>
-        <ul className="mx-auto mt-8 flex max-w-[1440px] snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 md:mt-12 md:grid md:grid-cols-4 md:gap-6 md:overflow-visible md:px-8">
-          {picks.map(({ category, group, product }) => (
-            <li key={product.slug} className="w-[68%] shrink-0 snap-start sm:w-[42%] md:w-auto">
-              <Link href={`/products/${category.slug}/${product.slug}/`} className="group block">
-                <div className="aspect-square overflow-hidden bg-white">
-                  <Picture
-                    img={product.images[0]}
-                    alt={`${product.name}, ${group.name.toLowerCase()}`}
-                    sizes="(min-width: 768px) 25vw, 68vw"
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-                  />
-                </div>
-                <h3 className="mt-3 text-[17px] font-medium group-hover:text-teal-deep">{product.name}</h3>
-                <p className="text-[15px] text-muted">{group.name}</p>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      {/* Knitted fabrics */}
-      <section aria-labelledby="fab-h" className="mx-auto max-w-[1440px] px-4 py-16 md:px-8 md:py-24">
-        <div className="flex items-end justify-between gap-4">
-          <div>
-            <h2 id="fab-h" className="font-display text-4xl font-semibold md:text-5xl">
-              Knitted fabrics
-            </h2>
-            <p className="mt-3 max-w-xl text-[17px] text-muted">
-              <Draft>{knitted.products.map((p) => p.name).join(", ")}.</Draft>
-            </p>
+      {/* Craft */}
+      <section aria-labelledby="craft-h" className="bg-ink text-white">
+        <div className="mx-auto grid max-w-[1440px] md:grid-cols-2">
+          <div className="relative min-h-[420px] md:min-h-[720px]">
+            <Shot name="craft" alt="A craftsman at work in a leather workshop" sizes="(min-width: 768px) 50vw, 100vw" pos="center 30%" fill />
           </div>
-          <Link href="/products/fabrics/" className="hidden shrink-0 pb-1 text-[15px] font-medium text-teal-deep underline-offset-4 hover:underline sm:inline">
-            All fabrics
-          </Link>
-        </div>
-        <ul className="mt-8 grid grid-cols-2 gap-4 md:mt-12 md:grid-cols-3 md:gap-6">
-          {knitted.products.map((p) => (
-            <li key={p.slug}>
-              <Swatch label={p.name}>
-                <Picture img={p.images[0]} alt={`${p.name} knitted fabric, close-up`} sizes="(min-width: 768px) 33vw, 50vw" className="h-full w-full object-cover" />
-              </Swatch>
-              <Link href={`/products/fabrics/${p.slug}/`} className="mt-3 block text-[17px] font-medium hover:text-teal-deep">
-                {p.name}
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <Link href="/products/fabrics/" className="mt-8 inline-block text-[15px] font-medium text-teal-deep underline-offset-4 hover:underline sm:hidden">
-          All fabrics
-        </Link>
-      </section>
-
-      {/* About teaser */}
-      <section aria-labelledby="about-h" className="border-t border-line">
-        <div className="mx-auto grid max-w-[1440px] items-center gap-10 px-4 py-16 md:grid-cols-2 md:gap-16 md:px-8 md:py-24">
-          <picture>
-            <source
-              type="image/avif"
-              srcSet={`${withBase("/media/about-textile-rolls-640.avif")} 640w, ${withBase("/media/about-textile-rolls-1100.avif")} 1100w`}
-              sizes="(min-width: 768px) 50vw, 100vw"
-            />
-            <source
-              type="image/webp"
-              srcSet={`${withBase("/media/about-textile-rolls-640.webp")} 640w, ${withBase("/media/about-textile-rolls-1100.webp")} 1100w`}
-              sizes="(min-width: 768px) 50vw, 100vw"
-            />
-            <img
-              src={withBase("/media/about-textile-rolls-1100.webp")}
-              alt="Rolls of textile in a factory store"
-              width={1100}
-              height={661}
-              loading="lazy"
-              decoding="async"
-              className="aspect-[4/3] w-full object-cover"
-            />
-          </picture>
-          <div>
-            <h2 id="about-h" className="font-display text-4xl font-semibold md:text-5xl">
+          <div className="flex flex-col justify-center px-6 py-16 md:px-16 lg:px-24">
+            <h2 id="craft-h" className="font-display text-4xl font-semibold leading-[1.05] md:text-6xl">
               About BTH Global
             </h2>
-            <Draft as="p" className="mt-5 block max-w-lg text-lg leading-relaxed text-muted">
+            <Draft as="p" className="mt-6 block max-w-lg text-lg leading-relaxed text-white/75">
               BTH Global manufactures, exports and trades apparel, fabrics, belts, bags and leather goods, corporate gifts, trims and labels, ceramics and
               paints. We work with buyers around the world.
             </Draft>
-            <Link href="/about/" className="mt-6 inline-block text-[15px] font-medium text-teal-deep underline-offset-4 hover:underline">
-              More about us
-            </Link>
+            <div className="mt-10 flex flex-wrap gap-4">
+              <Link href="/about/" className="inline-block border border-white/70 px-7 py-4 text-base font-medium hover:bg-white hover:text-ink">
+                More about us
+              </Link>
+              <Link href="/contact/" className="inline-block bg-white px-7 py-4 text-base font-medium text-ink hover:bg-sand">
+                Send an enquiry
+              </Link>
+            </div>
           </div>
         </div>
+      </section>
+
+      {/* Thread band */}
+      <section aria-label="Thread cones" className="relative h-[46svh] min-h-[320px] overflow-hidden md:h-[70svh]">
+        <Shot name="threads" alt="Cones of coloured thread" sizes="100vw" pos="center" fill />
       </section>
 
       <EnquiryBand />
