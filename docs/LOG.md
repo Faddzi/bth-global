@@ -9,7 +9,7 @@ All from Pexels. Pexels licence: free for commercial use, no attribution require
 | Home hero montage (`public/media/hero-montage-*.mp4`, `hero-poster-*`), 15 cuts, 33.6s loop, graded | Pexels videos 5419081 (yarn), 13923463 (loom), 5514239 (knit fabric), 4162842 (sewing), 8580881 (garment rack), 6764156 (denim), 14888408 (leather cutting), 5759073 (leather stitching), 5758667 (belt making), 8735228 (gift boxes), 12171874 (pottery), 9736771 (glazing), 9177401 (paint pour), 8251885 (paint mixing). Pages: https://www.pexels.com/video/<id>/ |
 | About page images | `public/media/about-fabric-rolls-*`, `about-leather-rolls-*`, `about-fabric-workshop-*` | Pexels photos 9824794, 4452516, 4614202 (https://www.pexels.com/photo/<id>/) |
 | Ceramics page (replaceable) | `public/media/ceramics-shelves-*`, `ceramics-bowls-*` | Pexels photos 6611418, 29312155 |
-| Paints page (replaceable) | `public/media/paints-buckets-*`, `paints-cans-*` | Pexels photos 1887946, 5641409 |
+| Paints page (replaceable) | `public/media/paints-swatches-*`, `paints-roller-*` | Pexels photos 10693178, 10533141 |
 | Home page product tiles and bands (2026-12-30), `public/media/home-*` | apparel 8346218, fabrics 18359545, belts 6654751, bags 8502482, corporate gifting 5872362, trims 6275959, ceramics 5860599, paints 39414266, craft 6654762, threads 1212179 | Pexels photos (https://www.pexels.com/photo/<id>/) |
 | Home "About" image (no longer on the home page) | `public/media/about-textile-rolls-*` | https://www.pexels.com/photo/rolled-textile-lot-in-shallow-photo-236748/ |
 
@@ -82,3 +82,74 @@ Longer category text, one line per product range and the common questions on the
 - By the client's choice, the maker's logo was removed from the photos and the maker is not named on the site.
 - Backgrounds replaced with the site backdrop. Plastic seat covers left out. No item codes or sizes shown.
 - Ceramics page and range copy (lib/copy.ts) is draft and general only.
+
+
+## Stock product photos (2026-12-30)
+
+At the client's request ("only change/upgrade the images"), the product photos on Apparel, Fabrics and the promotional products in Corporate gifting, plus the covers of Apparel, Fabrics, Corporate gifting and Paints, are free Pexels stock (https://www.pexels.com/license/), square-cropped into the project folder at `stock-products/<category>/<range>/<Name>__1.jpg`. They are illustrations, not photos of BTH Global's own goods; replace with real product photos when available. No faces (client rule). The client's original photos are untouched in `refined/`.
+
+| Product | Source (https://www.pexels.com/photo/<id>/) |
+| --- | --- |
+| apparel/gym-wear/Gym T-shirt | Pexels 5746084 |
+| apparel/gym-wear/Gym Tank Top | Pexels 17706045 |
+| apparel/gym-wear/Poly Cotton Based Underwear | Pexels 8874887 |
+| apparel/loungewear/Lounge Long Bottom | Pexels 31961165 |
+| apparel/loungewear/Lounge Shorts | Pexels 30710089 |
+| apparel/loungewear/Lounge T-shirt | Pexels 13535492 |
+| apparel/mens-innerwear/Boxer | Pexels 20203365 |
+| apparel/mens-innerwear/Brief | Pexels 6590854 |
+| apparel/mens-innerwear/Cotton Boxers | Pexels 5301653 |
+| apparel/mens-innerwear/Trunks | Pexels 8874933 |
+| apparel/mens-innerwear/Vest | Pexels 15072826 |
+| apparel/shirts/Cotton | Pexels 28576622 |
+| apparel/shirts/Cotton Satin | Pexels 4153098 |
+| apparel/shirts/Giza | Pexels 31155535 |
+| apparel/shirts/Linen | Pexels 17281873 |
+| apparel/shirts/Polycotton | Pexels 9558723 |
+| apparel/shirts/Prints | Pexels 35646638 |
+| apparel/shirts/Stripes | Pexels 38547176 |
+| apparel/shirts/Viscose | Pexels 19895949 |
+| apparel/socks/Formal Socks | Pexels 19882187 |
+| apparel/socks/Performance Socks | Pexels 7238949 |
+| apparel/t-shirts/Cotton Satin | Pexels 6046205 |
+| apparel/t-shirts/Crew Neck | Pexels 12025472 |
+| apparel/t-shirts/Dry Fit | Pexels 37704849 |
+| apparel/t-shirts/Henley | Pexels 14254077 |
+| apparel/t-shirts/Hoodie | Pexels 9594669 |
+| apparel/t-shirts/Oversized | Pexels 18257675 |
+| apparel/t-shirts/Prints | Pexels 36843247 |
+| apparel/t-shirts/Tank Tops | Pexels 9594418 |
+| apparel/womens-innerwear/Bikini | Pexels 7479438 |
+| apparel/womens-innerwear/High Cut | Pexels 11010392 |
+| apparel/womens-innerwear/Hipster | Pexels 11010391 |
+| apparel/womens-innerwear/Tank Tops | Pexels 9788969 |
+| corporate-gifting/promotional/Promotional Belt | Pexels 6654753 |
+| corporate-gifting/promotional/Promotional Cardholder | Pexels 32954513 |
+| corporate-gifting/promotional/Promotional Folder | Pexels 28086428 |
+| corporate-gifting/promotional/Promotional Keychain | Pexels 109361 |
+| corporate-gifting/promotional/Promotional Wallet | Pexels 4452509 |
+| corporate-gifting/promotional/Promotional Watch Case | Pexels 31642726 |
+| covers/apparel | Pexels 8346218 |
+| covers/corporate-gifting | Pexels 13583359 |
+| covers/fabrics | Pexels 18359545 |
+| covers/paints | Pexels 13606561 |
+| fabrics/knitted/Cotton Spandex | Pexels 20814217 |
+| fabrics/knitted/Dry-Fit Polycot | Pexels 10221742 |
+| fabrics/knitted/Micro Modal | Pexels 8465945 |
+| fabrics/knitted/Polyester Curtain Upholstery | Pexels 36346049 |
+| fabrics/knitted/Single Jersey Cotton | Pexels 36656908 |
+| fabrics/knitted/Tencel Spandex | Pexels 7676662 |
+| fabrics/woven/Canvas Prints | Pexels 5506209 |
+| fabrics/woven/Checks | Pexels 8053590 |
+| fabrics/woven/Cotton | Pexels 36293914 |
+| fabrics/woven/Cotton Fabric | Pexels 35009244 |
+| fabrics/woven/Cotton Linen | Pexels 6461401 |
+| fabrics/woven/Cotton Satin | Pexels 16065663 |
+| fabrics/woven/Digital Prints | Pexels 4239915 |
+| fabrics/woven/Giza | Pexels 35150391 |
+| fabrics/woven/Linen | Pexels 7533979 |
+| fabrics/woven/Polycotton | Pexels 41309970 |
+| fabrics/woven/Prints | Pexels 20531147 |
+| fabrics/woven/Stripes | Pexels 36299863 |
+| fabrics/woven/Viscose | Pexels 7232404 |
+| fabrics/woven/Woven Elastics | Pexels 12585205 |

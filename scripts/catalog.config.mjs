@@ -7,25 +7,25 @@ export const categories = [
   {
     slug: "apparel",
     name: "Apparel",
-    cover: "refined/covers/apparel.jpg",
+    cover: "stock-products/covers/apparel.jpg",
     groups: [
-      { slug: "t-shirts", name: "T-shirts", dir: "refined/apparel/t-shirts" },
-      { slug: "shirts", name: "Shirts", dir: "refined/apparel/shirts" },
-      { slug: "mens-innerwear", name: "Men's innerwear", dir: "refined/apparel/mens-innerwear" },
-      { slug: "womens-innerwear", name: "Women's innerwear", dir: "refined/apparel/womens-innerwear" },
-      { slug: "socks", name: "Socks", dir: "refined/apparel/socks" },
-      { slug: "gym-wear", name: "Gym wear", dir: "refined/apparel/gym-wear" },
-      { slug: "loungewear", name: "Loungewear", dir: "refined/apparel/loungewear" },
+      { slug: "t-shirts", name: "T-shirts", dir: "stock-products/apparel/t-shirts" },
+      { slug: "shirts", name: "Shirts", dir: "stock-products/apparel/shirts" },
+      { slug: "mens-innerwear", name: "Men's innerwear", dir: "stock-products/apparel/mens-innerwear" },
+      { slug: "womens-innerwear", name: "Women's innerwear", dir: "stock-products/apparel/womens-innerwear" },
+      { slug: "socks", name: "Socks", dir: "stock-products/apparel/socks" },
+      { slug: "gym-wear", name: "Gym wear", dir: "stock-products/apparel/gym-wear" },
+      { slug: "loungewear", name: "Loungewear", dir: "stock-products/apparel/loungewear" },
     ],
   },
   {
     slug: "fabrics",
     name: "Fabrics",
-    cover: "refined/covers/fabrics.jpg",
+    cover: "stock-products/covers/fabrics.jpg",
     fabric: true,
     groups: [
-      { slug: "knitted", name: "Knitted", dir: "refined/fabrics/knitted" },
-      { slug: "woven", name: "Woven", dir: "refined/fabrics/woven" },
+      { slug: "knitted", name: "Knitted", dir: "stock-products/fabrics/knitted" },
+      { slug: "woven", name: "Woven", dir: "stock-products/fabrics/woven" },
     ],
   },
   {
@@ -55,10 +55,9 @@ export const categories = [
   {
     slug: "corporate-gifting",
     name: "Corporate gifting",
-    cover: "refined/covers/corporate-gifting.jpg",
+    cover: "stock-products/covers/corporate-gifting.jpg",
     groups: [
-      { slug: "gifting", name: "Corporate gifting", dir: "refined/corporate-gifting/gifting" },
-      { slug: "promotional", name: "Promotional products", dir: "refined/corporate-gifting/promotional" },
+      { slug: "promotional", name: "Promotional products", dir: "stock-products/corporate-gifting/promotional" },
     ],
   },
   {
@@ -89,7 +88,7 @@ export const categories = [
       { slug: "designer-pedestal-basins", name: "Designer pedestal basins", dir: "refined/ceramics/designer-pedestal-basins" },
     ],
   },
-  { slug: "paints", name: "Paints", cover: "refined/covers/paints.jpg", groups: [] },
+  { slug: "paints", name: "Paints", cover: "stock-products/covers/paints.jpg", groups: [] },
 ];
 
 // Spelling fixes keyed by the file name without extension (lower case).

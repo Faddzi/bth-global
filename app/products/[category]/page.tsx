@@ -19,8 +19,8 @@ const showcase: Record<string, { name: string; alt: string }[]> = {
     { name: "ceramics-bowls", alt: "White ceramic bowls on a wooden table" },
   ],
   paints: [
-    { name: "paints-buckets", alt: "Open paint buckets in many colours" },
-    { name: "paints-cans", alt: "Paint cans and brushes on a white surface" },
+    { name: "paints-swatches", alt: "Paint colour swatch strips" },
+    { name: "paints-roller", alt: "A paint roller laying a white coat over yellow" },
   ],
 };
 
