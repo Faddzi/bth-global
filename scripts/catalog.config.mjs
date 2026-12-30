@@ -7,7 +7,7 @@ export const categories = [
   {
     slug: "apparel",
     name: "Apparel",
-    cover: "home page/apparel.jpg",
+    cover: "refined/covers/apparel.jpg",
     groups: [
       { slug: "t-shirts", name: "T-shirts", dir: "refined/apparel/t-shirts" },
       { slug: "shirts", name: "Shirts", dir: "refined/apparel/shirts" },
@@ -21,7 +21,7 @@ export const categories = [
   {
     slug: "fabrics",
     name: "Fabrics",
-    cover: "home page/fabrics.jpg",
+    cover: "refined/covers/fabrics.jpg",
     fabric: true,
     groups: [
       { slug: "knitted", name: "Knitted", dir: "refined/fabrics/knitted" },
@@ -31,7 +31,7 @@ export const categories = [
   {
     slug: "belts",
     name: "Belts",
-    cover: "refined/belts/italian-reversible/Alaska__1.jpg",
+    cover: "refined/covers/belts.jpg",
     // Cleaned-up photos (background replaced, labels and maker's stamps removed); see docs/LOG.md.
     groups: [
       { slug: "italian-reversible", name: "Italian reversible belts", dir: "refined/belts/italian-reversible" },
@@ -44,7 +44,7 @@ export const categories = [
   {
     slug: "leather-goods",
     name: "Bags & leather goods",
-    cover: "refined/leather-goods/bags/Tan Leather Laptop Bag__1.jpg",
+    cover: "refined/covers/leather-goods.jpg",
     groups: [
       { slug: "bags", name: "Bags", dir: "refined/leather-goods/bags" },
       { slug: "wallets", name: "Men's wallets", dir: "refined/leather-goods/wallets" },
@@ -55,7 +55,7 @@ export const categories = [
   {
     slug: "corporate-gifting",
     name: "Corporate gifting",
-    cover: "home page/corp gift.jpg",
+    cover: "refined/covers/corporate-gifting.jpg",
     groups: [
       { slug: "gifting", name: "Corporate gifting", dir: "refined/corporate-gifting/gifting" },
       { slug: "promotional", name: "Promotional products", dir: "refined/corporate-gifting/promotional" },
@@ -64,13 +64,13 @@ export const categories = [
   {
     slug: "trims-labels",
     name: "Trims & labels",
-    cover: "refined/trims-labels/trims-labels/Leather Trims__1.jpg",
+    cover: "refined/covers/trims-labels.jpg",
     groups: [{ slug: "trims-labels", name: "Trims & labels", dir: "refined/trims-labels/trims-labels" }],
   },
   {
     slug: "ceramics",
     name: "Ceramics",
-    cover: "refined/ceramics/designer-table-top-basins/Milano 07__1.jpg",
+    cover: "refined/covers/ceramics.jpg",
     // Bathroom ceramics from the supplier catalogue the client sent (logo removed, by the client's choice); see docs/LOG.md.
     groups: [
       { slug: "one-piece-closets", name: "One-piece toilets", dir: "refined/ceramics/one-piece-closets" },
@@ -89,7 +89,7 @@ export const categories = [
       { slug: "designer-pedestal-basins", name: "Designer pedestal basins", dir: "refined/ceramics/designer-pedestal-basins" },
     ],
   },
-  { slug: "paints", name: "Paints", cover: "home page/paints.jpg", groups: [] },
+  { slug: "paints", name: "Paints", cover: "refined/covers/paints.jpg", groups: [] },
 ];
 
 // Spelling fixes keyed by the file name without extension (lower case).
