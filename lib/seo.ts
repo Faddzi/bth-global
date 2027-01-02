@@ -38,21 +38,34 @@ const suffix: Record<string, (n: string) => string> = {
   wallets: (n) => (/wallet/i.test(n) ? `Men's ${n}` : n),
   jackets: (n) => n,
   "trims-labels": (n) => (/label|trim/i.test(n) ? n : `Garment ${n}`),
-  "one-piece-closets": (n) => `${n} One-Piece Toilet`,
-  "wall-hung-closets": (n) => `${n} Wall-Hung Toilet`,
-  "water-closets": (n) => (/pan|w\.c|e\.w\.c/i.test(n) ? n.replace("E.W.C.", "EWC") + (/(pan|toilet)$/i.test(n) ? "" : " Toilet") : `${n} Floor-Mounted Toilet`),
-  "urinals-pans": (n) => (/urin|pan/i.test(n) ? n.replace(/Urin$/, "Urinal") : `${n} Urinal`),
-  "designer-closets": (n) => `${n} Designer Toilet`,
+  "one-piece-closets": (n) => `${n} One-Piece Western Toilet`,
+  "wall-hung-closets": (n) => `${n} Wall-Hung Western Toilet`,
+  "water-closets": (n) => (/anglo/i.test(n) ? n.replace("Anglo Indian", "Anglo-Indian Toilet") : `${n.replace("E.W.C. ", "")} Floor-Mounted Western Toilet`.replace("Concealed Floor-Mounted", "Concealed-Trap Floor-Mounted")),
+  "urinals-pans": (n) => (/pan/i.test(n) ? n.replace(/Pan( \d)?$/, "Pan Indian Toilet$1") : /urin/i.test(n) ? n : `${n} Urinal`),
+  "designer-closets": (n) => `${n} Designer Western Toilet`,
   "table-top-basins": (n) => `${n} Table-Top Wash Basin`,
   "counter-basins": (n) => `${n} Counter Wash Basin`,
   "one-piece-basins": (n) => `${n} One-Piece Wash Basin`,
   "pedestal-basins": (n) => `${n} Pedestal Wash Basin`,
   "wall-hung-basins": (n) => (/half/i.test(n) ? `${n} Pedestal Wash Basin` : /corner/i.test(n) ? `${n} Wash Basin` : `${n} Wall-Hung Wash Basin`),
-  "salon-basins": (n) => `${n} Hair Wash Basin`,
+  "salon-basins": (n) => `${n.replace("Saloon", "Salon")} Hair Wash Basin`,
   "designer-table-top-basins": (n) => `${n} Designer Table-Top Basin`,
   "designer-one-piece-basins": (n) => `${n} Designer One-Piece Basin`,
   "designer-pedestal-basins": (n) => (/set/i.test(n) ? `${n.replace(/^Set /, "")} Designer Pedestal Basin Set`.replace(/ Set (Wooden|Rustic|Double Colour) Designer Pedestal Basin Set/, " $1 Designer Pedestal Basin Set") : `${n} Designer Pedestal Basin`),
 };
+// Other names buyers use for a range, said once per page (no keyword stuffing).
+export const alsoCalled: Record<string, string> = {
+  "one-piece-closets": "Also known as a one-piece commode or EWC.",
+  "wall-hung-closets": "Also known as a wall-mounted commode.",
+  "water-closets": "Western models are also called commodes or EWCs; Anglo-Indian toilets can be used seated or squatting.",
+  "urinals-pans": "Pans are Indian-style squat toilets.",
+  "designer-closets": "A western commode in a coloured or patterned finish.",
+  "table-top-basins": "Also called a countertop or vessel basin.",
+  "wall-hung-basins": "Also called a wall-mounted washbasin.",
+  "salon-basins": "Also called a shampoo or backwash basin.",
+  "designer-table-top-basins": "Also called an art basin or vessel basin.",
+};
+
 export const productLabel = (g: Group, p: Product) => (suffix[g.slug] ?? ((n: string) => n))(p.name).replace("Leather Leather", "Leather");
 
 // What each category is, in search terms. Used in titles and descriptions.
@@ -88,8 +101,8 @@ export const categorySeo: Record<string, { title: string; description: string; n
     noun: "garment trims and labels",
   },
   ceramics: {
-    title: "Sanitaryware Supplier: Toilets & Wash Basins",
-    description: "Ceramic sanitaryware from BTH Global: one-piece and wall-hung toilets, table-top, pedestal and wall-hung wash basins, urinals and designer basins.",
+    title: "Sanitaryware Supplier: Western Toilets & Wash Basins",
+    description: "Ceramic sanitaryware from BTH Global: one-piece and wall-hung western toilets (commodes), Indian pans, table-top, pedestal and wall-hung wash basins, urinals and designer basins.",
     noun: "ceramic sanitaryware",
   },
   paints: {
@@ -103,7 +116,10 @@ export function productMeta(c: Category, g: Group, p: Product): Metadata {
   const label = productLabel(g, p);
   const title = label === p.name ? `${p.name} | ${g.name}` : label;
   const noun = categorySeo[c.slug]?.noun ?? c.name.toLowerCase();
-  const description = `${label} from BTH Global, manufacturer and exporter of ${noun}. Send an enquiry with your quantity, sizes and colours for pricing.`;
+  const aka = alsoCalled[g.slug];
+  const description = aka
+    ? `${label} from BTH Global, manufacturer and exporter of ${noun}. ${aka} Send an enquiry for pricing.`
+    : `${label} from BTH Global, manufacturer and exporter of ${noun}. Send an enquiry with your quantity, sizes and colours for pricing.`;
   return pageMeta({ title, description, path: `/products/${c.slug}/${p.slug}/`, image: abs(`/og/${c.slug}/${p.slug}.jpg`) });
 }
 

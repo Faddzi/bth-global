@@ -3534,7 +3534,7 @@
     "groups": [
       {
         "slug": "one-piece-closets",
-        "name": "One-piece toilets",
+        "name": "One-piece western toilets",
         "products": [
           {
             "slug": "one-piece-closets-asta",
@@ -3863,7 +3863,7 @@
       },
       {
         "slug": "wall-hung-closets",
-        "name": "Wall-hung toilets",
+        "name": "Wall-hung western toilets",
         "products": [
           {
             "slug": "wall-hung-closets-canon",
@@ -4350,7 +4350,7 @@
       },
       {
         "slug": "urinals-pans",
-        "name": "Urinals & pans",
+        "name": "Urinals & Indian pans",
         "products": [
           {
             "slug": "urinals-pans-acu-pan",
@@ -6862,7 +6862,7 @@
       },
       {
         "slug": "salon-basins",
-        "name": "Salon wash basins",
+        "name": "Salon hair wash basins",
         "products": [
           {
             "slug": "salon-basins-saloon-01",
