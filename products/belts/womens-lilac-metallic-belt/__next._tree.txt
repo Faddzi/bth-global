@@ -1,0 +1,10 @@
+:HL["/bth-global/_next/static/chunks/38jcny1jhhksd.css","style"]
+:HL["/bth-global/_next/static/media/cormorant_garamond_latin_500_normal-s.p.1gqhx3exnf1t4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/bth-global/_next/static/media/cormorant_garamond_latin_600_normal-s.p.3_oixxcdrfdzy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/bth-global/_next/static/media/jost_latin_400_normal-s.p.00hx68i_vv8sq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/bth-global/_next/static/media/jost_latin_500_normal-s.p.150mmae14607u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"product","t":"d","k":"womens-lilac-metallic-belt","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"category","t":"d","k":"belts","s":[]},"h":196704,"c":"$Q3"}]]
+1:[["children",{"s":"products","h":131168,"c":"$Q2"}]]
+0:{"b":"PVvqAyaBJxFibZjdzQmuq","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

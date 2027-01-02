@@ -1,0 +1,34 @@
+# BTH Global
+
+> BTH Global is a manufacturer, exporter and trader of apparel, knitted and woven fabrics, leather and non-leather belts, bags and leather goods, corporate gifts and promotional products, garment trims and labels, ceramics and paints, serving buyers around the world. Enquiries are taken through the form at https://bthglobalindia.com/contact/.
+
+## Main pages
+
+- [Home](https://bthglobalindia.com/): overview of all product categories
+- [About](https://bthglobalindia.com/about/): who BTH Global is and how an order works
+- [Send an enquiry](https://bthglobalindia.com/contact/): enquiry form for pricing, samples and orders
+
+## Product categories
+
+- [Apparel](https://bthglobalindia.com/products/apparel/): BTH Global manufactures and exports apparel: T-shirts, shirts, men's and women's innerwear, socks, gym wear and loungewear. Send an enquiry for pricing.
+- [Fabrics](https://bthglobalindia.com/products/fabrics/): Knitted and woven fabrics from BTH Global: cotton spandex, micro modal, single jersey, linen, Giza cotton, checks, prints and more. Send an enquiry.
+- [Belts](https://bthglobalindia.com/products/belts/): Italian reversible, formal and casual leather belts, women's belts and elastic, nylon and PU belts, made and exported by BTH Global. Send an enquiry.
+- [Bags & leather goods](https://bthglobalindia.com/products/leather-goods/): Leather bags, men's and women's wallets and leather jackets from BTH Global, manufacturer and exporter. Send an enquiry for pricing and details.
+- [Corporate gifting](https://bthglobalindia.com/products/corporate-gifting/): Corporate gift sets and promotional belts, wallets, cardholders, folders, keychains and watch cases from BTH Global. Send an enquiry for your order.
+- [Trims & labels](https://bthglobalindia.com/products/trims-labels/): Garment trims and labels from BTH Global: buttons, jacron labels, jeans labels and leather trims. Send an enquiry with your requirements.
+- [Ceramics](https://bthglobalindia.com/products/ceramics/): Ceramic sanitaryware from BTH Global: one-piece and wall-hung western toilets (commodes), Indian pans, table-top, pedestal and wall-hung wash basins, urinals and designer basins.
+- [Paints](https://bthglobalindia.com/products/paints/): Paints from BTH Global, supplied and exported to your requirements. Send an enquiry with the type, colours and quantity you need.
+
+## Optional
+
+- [Full product list](https://bthglobalindia.com/llms-full.txt): every product page on the site
+- [Privacy policy](https://bthglobalindia.com/privacy/)
+
+## Common questions
+
+- What does BTH Global make? Apparel, knitted and woven fabrics, belts, bags and leather goods, corporate gifts and promotional products, trims and labels, ceramics and paints.
+- Do you manufacture or trade? Both. BTH Global manufactures, exports and trades.
+- Which countries do you supply? We supply buyers around the world.
+- How do I get a price? Send an enquiry through the form on the contact page. Tell us the products, the quantity, sizes and colours, where the order is going and when you need it.
+- Can I send reference photos or designs? Yes. You can attach up to 5 files to the form, each up to 5 MB.
+- Can I ask about a product that isn't on the website? Yes. Choose "Something else" in the form and describe what you need.

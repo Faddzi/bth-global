@@ -1,0 +1,10 @@
+/* TEAM */
+Developed & maintained by: seven72
+Site: https://seven72.com?ref=bthglobal
+
+/* SITE */
+Owner: BTH Global
+Last update: 2027-01-02
+Language: English
+Standards: HTML5, CSS3, WCAG 2.2 AA
+Components: Next.js, React, Tailwind CSS
